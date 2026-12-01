@@ -116,20 +116,33 @@ def run_radar(config_path: Path, dry_run: bool = False, no_llm: bool = False) ->
 
     if llm_enabled and router.has_providers and to_summarize:
         batch = to_summarize[:max_per_run]
-        max_workers = max(1, min(int(llm_cfg.get("max_workers", 3)), len(batch)))
-        logger.info("待解读新项目 %d 个（本次处理上限 %d，并发 %d）", len(to_summarize), len(batch), max_workers)
+        batch_size = max(1, int(llm_cfg.get("batch_size", 5)))
+        logger.info("待解读新项目 %d 个（本次处理上限 %d，每批合并 %d 个）", len(to_summarize), len(batch), batch_size)
 
-        def _process_one(repo_item: dict[str, Any]) -> tuple[str, dict[str, Any]]:
-            full_name = repo_item["full_name"]
-            readme_text = fetcher.fetch_readme(full_name, max_chars=readme_max_chars)
-            result = router.summarize_repo(repo_item, readme_text)
-            result["updated_at"] = datetime.now(timezone.utc).isoformat()
-            return full_name.lower(), result
+        # 先并发拉取 README（GitHub 拉取不消耗大模型 RPM）
+        readmes: dict[str, str] = {}
+        with ThreadPoolExecutor(max_workers=6) as readme_pool:
+            future_map = {
+                readme_pool.submit(fetcher.fetch_readme, item["full_name"], readme_max_chars): item["full_name"].lower()
+                for item in batch
+            }
+            for fut in as_completed(future_map):
+                key = future_map[fut]
+                try:
+                    readmes[key] = fut.result()
+                except Exception:  # noqa: BLE001
+                    readmes[key] = ""
 
-        with ThreadPoolExecutor(max_workers=max_workers) as pool:
-            futures = [pool.submit(_process_one, item) for item in batch]
-            for fut in as_completed(futures):
-                key, summary = fut.result()
+        # 按批顺序调用大模型（大幅减少请求数，避免 429 限流）
+        total_batches = (len(batch) + batch_size - 1) // batch_size
+        for b_idx in range(0, len(batch), batch_size):
+            chunk = batch[b_idx : b_idx + batch_size]
+            logger.info("正在调用 AI 批量解读第 %d/%d 批（%d 个项目）...", b_idx // batch_size + 1, total_batches, len(chunk))
+            chunk_items = [(item, readmes.get(item["full_name"].lower(), "")) for item in chunk]
+            batch_results = router.summarize_batch(chunk_items)
+            now_iso = datetime.now(timezone.utc).isoformat()
+            for key, summary in batch_results.items():
+                summary["updated_at"] = now_iso
                 summaries[key] = summary
                 if summary.get("ai_generated"):
                     cache[key] = summary

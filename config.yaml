@@ -16,8 +16,8 @@ fetch:
   # 是否额外通过 GitHub Search API 补充近期新创建的黑马项目（合并去重）
   include_search_rising: true
   search_limit: 8
-  # 抓取 README 最大保留字符数（节省大模型 Token）
-  readme_max_chars: 3500
+  # 抓取 README 最大保留字符数（批量合并解读时 1800 字兼顾信息量与速度）
+  readme_max_chars: 1800
   # 请求超时时间（秒）
   timeout: 20
 
@@ -31,17 +31,17 @@ llm:
   # 是否启用 AI 解读（若未配置任何可用 Key，会自动降级为原始简介）
   enabled: true
   # 单次请求超时（秒）
-  timeout: 45
+  timeout: 75
   # 单个 Provider 连续失败达到此次数后，本次运行自动熔断跳过
   circuit_breaker_failures: 3
-  # 同一通道两次请求的最小间隔秒数（平滑限速，避免触发免费/体验模型 429 限流）
-  request_interval_seconds: 2.5
+  # 同一通道两次请求的最小间隔秒数（匹配免费模型 10 RPM 限速，避免 429）
+  request_interval_seconds: 6.5
   # 遇到 HTTP 429 限流时的自动退避重试次数
   rate_limit_retries: 2
-  # 解读并发数（免费/体验通道建议设为 1~2）
-  max_workers: 2
+  # 每批合并解读的项目数（5 个合并为 1 次请求，60 个项目仅需 12 次请求，全量覆盖中文解读）
+  batch_size: 5
   # 每次运行最多调用大模型解读的新项目数量（已命中缓存的不计入）
-  max_summarize_per_run: 30
+  max_summarize_per_run: 70
 
   # 多模型全能路由列表（按顺序依次尝试，失败自动降级到下一个）
   # 提示：如果在环境变量/GitHub Secrets 中设置了 LLM_PROVIDERS_JSON，将优先使用该 JSON 列表
