@@ -1,0 +1,182 @@
+{
+  "elementalsouls/claude-bughunter": {
+    "one_liner": "Claude Code漏洞挖掘与安全红队技能包",
+    "what_it_does": "通过84项技能与681个已披露报告模式，将Claude Code转化为高级漏洞挖掘助手。解决非专业开发者缺乏系统化攻防知识痛点，涵盖Web应用及企业级基础设施攻击矩阵。适合授权红队成员、安全研究人员及CTF玩家使用。",
+    "highlights": [
+      "681个真实HackerOne报告模式",
+      "覆盖24类核心漏洞与M365等基础设施",
+      "支持Burp MCP与Claude Code插件安装"
+    ],
+    "tags": [
+      "安全工具",
+      "AI Agent",
+      "渗透测试"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-11-24T02:43:37.329556+00:00"
+  },
+  "marvisak/victory": {
+    "one_liner": "在 Windows PC 上原生运行 GTA VI (Xbox 版) 的实验性项目",
+    "what_it_does": "该项目旨在绕过 Xbox 硬件限制，在 Windows 系统中直接执行 GTA VI 的 x86-64 代码。它通过即时重编译着色器和转换数据结构，解决 PC 玩家无法直接游玩主机独占游戏的核心痛点，适合希望体验最新主机大作且具备 D3D12 GPU 的硬核玩家。",
+    "highlights": [
+      "原生执行 x86-64 代码",
+      "即时重编译 GPU 着色器",
+      "支持离线本地运行"
+    ],
+    "tags": [
+      "游戏模拟",
+      "逆向工程",
+      "Rust 开发"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-11-24T02:43:38.800427+00:00"
+  },
+  "omonkeyz/xbox-emulator": {
+    "one_liner": "Rust 编写的 Xbox Series X|S 游戏运行器，让已解密的游戏包在 PC 上直接运行",
+    "what_it_does": "解决 Xbox 独占游戏无法在 PC 运行的痛点。核心功能是实现平台层（Xbox D3D12、RDNA2 着色器），将合法获得的已解密游戏作为 Windows 进程执行。适合拥有合法备份的硬核玩家及逆向工程爱好者。",
+    "highlights": [
+      "纯 Rust 实现，透明度高，支持社区贡献缺失的库函数",
+      "支持多游戏运行（如 Trackmania, Fortnite），已验证游戏性",
+      "不内置破解，仅运行用户自行获取的已解密游戏包"
+    ],
+    "tags": [
+      "游戏模拟器",
+      "Rust",
+      "Xbox 移植"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-11-24T02:43:41.591541+00:00"
+  },
+  "el4cteo/fast-anything": {
+    "one_liner": "用 AI Agent 自动将应用中 5% 的慢函数转为 Rust，无需重写整个项目。",
+    "what_it_does": "解决全量 Rust 重写成本高、编译慢的痛点，精准定位 Python/Node 等语言应用的性能热点。通过自动化代理生成单函数 Rust 模块，利用 500 次真实调用及边界用例验证行为一致性，支持一键切换与基准测试。适合希望获得 10-100 倍性能提升但不想承担大型重构风险的开发者。",
+    "highlights": [
+      "精准热点分析，仅移植 5% 慢代码",
+      "真实调用回放验证，确保行为一致性",
+      "支持主流 AI Agent，秒级编译与一键回滚"
+    ],
+    "tags": [
+      "Rust",
+      "AI Agent",
+      "性能优化"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-11-24T02:43:41.594053+00:00"
+  },
+  "xiaoyouchr/ghost-downloader-3": {
+    "one_liner": "支持多协议、跨平台的全能桌面下载管理器",
+    "what_it_does": "解决单一下载工具协议支持有限的问题，集成HTTP、BT、M3U8及YouTube/B站等流媒体抓取。提供四平台原生客户端，并支持浏览器嗅取和aria2兼容接口，适合需要管理复杂网络资源及视频剪辑素材的开发者与创作者。",
+    "highlights": [
+      "集成B站、YouTube等流媒体抓取与多段下载",
+      "浏览器插件支持无感接管与嗅探下载",
+      "aria2兼容RPC接口便于第三方集成"
+    ],
+    "tags": [
+      "下载工具",
+      "跨平台",
+      "流媒体抓取"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-11-24T02:43:45.294069+00:00"
+  },
+  "firecrawl/firecrawl": {
+    "one_liner": "开源网页数据抓取与转换基础设施，将网站转化为Markdown以增强AI Agent。",
+    "what_it_does": "解决AI Agent难以获取和解析实时网页数据的痛点，通过统一API和MCP服务器实现网站到干净Markdown的自动转换。支持本地单二进制部署或云端大规模扩展，适合需要集成实时互联网知识到LLM工作流的开发者。",
+    "highlights": [
+      "支持Local本地部署与Cloud托管两种模式",
+      "原生MCP服务器集成，无缝连接主流AI工具",
+      "550+数据源聚合与JavaScript动态渲染支持"
+    ],
+    "tags": [
+      "AI Agent",
+      "Web Scraping",
+      "MCP 服务器"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-11-24T02:43:45.621805+00:00"
+  },
+  "os6/nospeaker": {
+    "one_liner": "驱动MacBook触控板马达发声的Swift工具",
+    "what_it_does": "利用MacBook触控板的Force Touch马达高频振动（最高4kHz）产生可听声波，实现无声环境下的语音合成。核心功能是将文本转化为声音，让用户在静音模式下仍能通过玻璃面振动听到语音，适合创意演示或特殊场景沟通。",
+    "highlights": [
+      "无扬声器发声技术",
+      "支持语音合成与演奏",
+      "一行命令即可运行"
+    ],
+    "tags": [
+      "macOS工具",
+      "创意编程",
+      "音频处理"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-11-24T02:43:47.349377+00:00"
+  },
+  "zhouxiaoka/autoclip": {
+    "one_liner": "将播客或长视频自动剪辑成多平台适配的AI短视频桌面工具。",
+    "what_it_does": "解决创作者手动剪辑耗时痛点，通过粘贴视频链接与选择目标平台，自动识别高光时刻并生成适配画幅与字体的短视频。同时自动产出封面、标题及发布文案，适合需要批量分发内容的自媒体或独立创作者。",
+    "highlights": [
+      "支持抖音、B站、TikTok等多平台自动适配画幅",
+      "一键生成视频、封面及完整发布文案包",
+      "支持本地渲染与多种模型组合（含CLI/MCP接口）"
+    ],
+    "tags": [
+      "AI视频剪辑",
+      "内容自动化工具",
+      "桌面软件"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-11-24T02:43:49.289610+00:00"
+  },
+  "obra/superpowers": {
+    "one_liner": "面向AI编程助手的标准化软件开发方法论与技能框架",
+    "what_it_does": "解决AI编程工具缺乏规范流程和高质量产出标准的问题。它提供了一套可组合的“超能力”技能包，强制AI在写代码前先进行需求澄清、设计评审和TDD规划，并支持子代理并行开发与审查。适合追求工程严谨性、希望让AI代理自主完成复杂开发任务的开发者与团队。",
+    "highlights": [
+      "强制TDD与YAGNI/DRY原则",
+      "支持多代理协同开发与自动审查",
+      "广泛适配Claude Code、Cursor等主流AI代理"
+    ],
+    "tags": [
+      "AI Agent",
+      "开发工具",
+      "软件方法论"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-11-24T02:43:50.343582+00:00"
+  },
+  "jingyaogong/minimind": {
+    "one_liner": "2小时3块钱从零训练64M小模型，PyTorch原生实现",
+    "what_it_does": "解决LLM“黑盒”与学习门槛痛点，开源极简大模型全训练链路代码与数据集，让个人低成本复现。适合AI初学者、研究者快速理解原理并扩展视觉/多模态/扩散模型等",
+    "highlights": [
+      "PyTorch原生实现，不依赖第三方框架",
+      "覆盖MoE、RLHF、Tool Use全流程",
+      "兼容vLLM/Ollama等主流推理引擎"
+    ],
+    "tags": [
+      "本地大模型",
+      "AI 教程",
+      "PyTorch"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-11-24T02:43:51.353972+00:00"
+  }
+}

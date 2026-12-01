@@ -1,0 +1,105 @@
+# GitHub 星标飙升每日雷达配置文件
+# 敏感密钥（API Key、微信 Token 等）请放在 .env 或 GitHub Secrets 中，不要直接提交到公开仓库
+
+site:
+  title: "GitHub 星标飙升雷达"
+  subtitle: "每日自动追踪当天 / 7天 / 30天星级快速增长的开源项目"
+  # 开启 GitHub Pages 后填入你的访问地址，微信推送底部会自动附带直达链接
+  # 也可通过环境变量 SITE_URL 覆盖
+  url: ""
+
+fetch:
+  # 每个周期（daily / weekly / monthly）抓取的 Trending 项目上限
+  trending_limit: 20
+  # 编程语言过滤，留空列表 [] 表示全语言；例如 ["python", "typescript", "rust", "go"]
+  languages: []
+  # 是否额外通过 GitHub Search API 补充近期新创建的黑马项目（合并去重）
+  include_search_rising: true
+  search_limit: 8
+  # 抓取 README 最大保留字符数（节省大模型 Token）
+  readme_max_chars: 3500
+  # 请求超时时间（秒）
+  timeout: 20
+
+cache:
+  # AI 解读结果本地缓存天数（同一仓库在有效期内不重复消耗 Token）
+  ttl_days: 7
+  # 历史日报归档保留天数
+  history_keep_days: 90
+
+llm:
+  # 是否启用 AI 解读（若未配置任何可用 Key，会自动降级为原始简介）
+  enabled: true
+  # 单次请求超时（秒）
+  timeout: 45
+  # 单个 Provider 连续失败达到此次数后，本次运行自动熔断跳过
+  circuit_breaker_failures: 3
+  # 同一通道两次请求的最小间隔秒数（平滑限速，避免触发免费/体验模型 429 限流）
+  request_interval_seconds: 2.5
+  # 遇到 HTTP 429 限流时的自动退避重试次数
+  rate_limit_retries: 2
+  # 解读并发数（免费/体验通道建议设为 1~2）
+  max_workers: 2
+  # 每次运行最多调用大模型解读的新项目数量（已命中缓存的不计入）
+  max_summarize_per_run: 30
+
+  # 多模型全能路由列表（按顺序依次尝试，失败自动降级到下一个）
+  # 提示：如果在环境变量/GitHub Secrets 中设置了 LLM_PROVIDERS_JSON，将优先使用该 JSON 列表
+  # api_key_env 指定读取哪个环境变量作为密钥（也支持直接在私有部署中填 api_key）
+  providers:
+    - name: "Agnes-AI"
+      type: "openai_compatible"
+      base_url_env: "AGNES_BASE_URL"
+      base_url: "https://apihub.agnes-ai.com/v1"
+      api_key_env: "AGNES_API_KEY"
+      model_env: "AGNES_MODEL"
+      default_model: "agnes-3.0-flash"
+
+    - name: "Custom-Relay"
+      type: "openai_compatible"
+      base_url_env: "CUSTOM_LLM_BASE_URL"
+      api_key_env: "CUSTOM_LLM_API_KEY"
+      model_env: "CUSTOM_LLM_MODEL"
+      default_model: "gpt-4o-mini"
+
+    - name: "DeepSeek"
+      type: "openai_compatible"
+      base_url: "https://api.deepseek.com/v1"
+      api_key_env: "DEEPSEEK_API_KEY"
+      model: "deepseek-chat"
+
+    - name: "Gemini"
+      type: "gemini"
+      base_url_env: "GEMINI_BASE_URL"
+      base_url: "https://generativelanguage.googleapis.com/v1beta"
+      api_key_env: "GEMINI_API_KEY"
+      model_env: "GEMINI_MODEL"
+      default_model: "gemini-2.5-flash"
+
+    - name: "OpenAI"
+      type: "openai_compatible"
+      base_url_env: "OPENAI_BASE_URL"
+      base_url: "https://api.openai.com/v1"
+      api_key_env: "OPENAI_API_KEY"
+      model_env: "OPENAI_MODEL"
+      default_model: "gpt-4o-mini"
+
+    - name: "OpenRouter"
+      type: "openai_compatible"
+      base_url: "https://openrouter.ai/api/v1"
+      api_key_env: "OPENROUTER_API_KEY"
+      model_env: "OPENROUTER_MODEL"
+      default_model: "deepseek/deepseek-chat-v3-0324:free"
+
+    - name: "SiliconFlow"
+      type: "openai_compatible"
+      base_url: "https://api.siliconflow.cn/v1"
+      api_key_env: "SILICONFLOW_API_KEY"
+      model_env: "SILICONFLOW_MODEL"
+      default_model: "Qwen/Qwen2.5-7B-Instruct"
+
+notify:
+  # 微信推送中「今日飙升」展示的精选条数（建议 6~10 条，避免消息过长）
+  daily_top_n: 8
+  # 微信推送中「7天/30天」各展示的榜首速览条数
+  period_highlight_n: 3

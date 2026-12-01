@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub 星标飙升雷达</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand">
+          <span class="brand-icon" aria-hidden="true">📡</span>
+          <div>
+            <h1 id="site-title">GitHub 星标飙升雷达</h1>
+            <p id="site-subtitle" class="subtitle">每日自动追踪当天 / 7天 / 30天星级快速增长的开源项目</p>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <label class="date-picker" for="date-select">
+            <span>历史日报</span>
+            <select id="date-select" aria-label="选择历史日期"></select>
+          </label>
+          <button id="theme-toggle" class="icon-btn" type="button" title="切换深浅色主题">🌓</button>
+        </div>
+      </div>
+
+      <div class="stats-bar" id="stats-bar">
+        <span class="stat-pill">更新日期：<strong id="report-date">--</strong></span>
+        <span class="stat-pill">本页展示：<strong id="visible-count">0</strong> 个项目</span>
+        <span class="stat-pill" id="ai-provider-pill" hidden>AI 解读引擎：<strong id="ai-providers">--</strong></span>
+      </div>
+    </header>
+
+    <section class="controls" aria-label="榜单切换与筛选">
+      <div class="period-tabs" role="tablist">
+        <button class="tab-btn active" data-period="daily" role="tab" aria-selected="true">
+          🔥 今日飙升 <span class="tab-count" id="count-daily">0</span>
+        </button>
+        <button class="tab-btn" data-period="weekly" role="tab" aria-selected="false">
+          📈 近 7 天 <span class="tab-count" id="count-weekly">0</span>
+        </button>
+        <button class="tab-btn" data-period="monthly" role="tab" aria-selected="false">
+          🚀 近 30 天 <span class="tab-count" id="count-monthly">0</span>
+        </button>
+      </div>
+
+      <div class="filter-row">
+        <div class="search-box">
+          <input
+            id="search-input"
+            type="search"
+            placeholder="搜索项目名、中文用途、标签或语言..."
+            autocomplete="off"
+          />
+        </div>
+        <label class="checkbox-pill">
+          <input id="only-rising" type="checkbox" />
+          <span>仅看新建黑马</span>
+        </label>
+      </div>
+
+      <div class="lang-chips" id="lang-chips" aria-label="按编程语言筛选"></div>
+    </section>
+
+    <main id="repo-grid" class="repo-grid" aria-live="polite">
+      <div class="state-box">正在加载最新雷达数据...</div>
+    </main>
+
+    <footer class="footer">
+      <p>数据来源：GitHub Trending &amp; GitHub Search API · 由 GitHub Actions 每日自动构建</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
