@@ -1236,5 +1236,250 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-01T09:26:42.865943+00:00"
+  },
+  "wangdev0/ebti": {
+    "one_liner": "将Solana、Robinhood Chain及文件数据统一为带可验证证明的市场事件日志。",
+    "what_it_does": "该工具解决了不同金融平台（如Solana链、Robinhood Chain及券商文件）交易数据格式各异、难以统一审计的痛点。它能将这些异构数据读取并标准化为包含'谁、动作、资产、时间'的单一记录流，并生成可重新计算的密码学证明。适合需要跨平台金融审计或数据溯源的工程师与分析师使用。",
+    "highlights": [
+      "多源异构数据统一标准化",
+      "内置记录完整性验证机制",
+      "支持命令行即时查询与报告"
+    ],
+    "tags": [
+      "金融数据",
+      "区块链审计",
+      "数据标准化"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-02T03:03:35.921916+00:00"
+  },
+  "echostretch/kstuff-ng": {
+    "one_liner": "C语言编写的Kstuff下一代重构版本，具体功能需结合代码实现分析。",
+    "what_it_does": "由于缺乏官方README与简介，该项目目前主要特征为使用C语言开发的开源仓库。基于仓库名推测，它可能是Kstuff项目的一个下一代版本（-ng通常代表next generation）或重构分支，旨在提供C语言层面的功能优化或全新实现。适合C语言开发者进行代码审计或寻找替代方案。",
+    "highlights": [
+      "C语言原生开发",
+      "下一代或重构版本",
+      "源码结构待社区解读"
+    ],
+    "tags": [
+      "C语言",
+      "开源项目",
+      "重构开发"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-02T03:03:35.921916+00:00"
+  },
+  "stonemillkeystone33/nsp-box-emulator-x64": {
+    "one_liner": "NSP Box的Windows x64独立便携版发行包，无后台驻留服务。",
+    "what_it_does": "这是一个针对Windows 10/11 x64系统的NSP Box独立发行包，主打“即开即用”与离线操作。它预配置了运行时依赖（如Visual C++库），支持多屏高DPI显示，且去除了繁琐的后台服务与遥测代码。适合需要纯净、快速部署且不希望被后台进程干扰的桌面用户。",
+    "highlights": [
+      "无后台服务纯净运行",
+      "内置运行时依赖免安装",
+      "支持高DPI多屏适配"
+    ],
+    "tags": [
+      "Windows工具",
+      "便携式软件",
+      "系统优化"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-02T03:03:35.921916+00:00"
+  },
+  "oatraven/pro-tools-audio-x64": {
+    "one_liner": "Pro Tools Audio的Windows x64独立便携版，支持离线纯净运行。",
+    "what_it_does": "这是Pro Tools Audio在Windows 10/11 x64环境下的独立便携工作区。它通过打包运行时依赖和移除侵入性后台服务，实现了快速的离线部署。支持本地配置文件管理与高DPI多显示器显示，适合需要在不修改系统注册表的前提下快速使用或演示音频工具的用户。",
+    "highlights": [
+      "独立便携工作区部署",
+      "零遥测无后台干扰",
+      "多屏高分辨率支持"
+    ],
+    "tags": [
+      "音频工具",
+      "Windows便携包",
+      "离线应用"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-02T03:03:35.921916+00:00"
+  },
+  "wespreadjam/openaeo": {
+    "one_liner": "开源AEO工具，优化产品在ChatGPT等AI模型中的推荐表现与可见度。",
+    "what_it_does": "该项目旨在帮助创始人和产品经理解决“AI推荐盲区”，通过一套免费的AEO（AI引擎优化）审计流程，自动扫描产品在不同大模型（如ChatGPT、Claude等）中的回答准确率、提及率及声量份额。它无需API Key或付费仪表盘，提供从模拟提问到准确率校验的完整闭环工具，适合关注AI流量获取的企业。",
+    "highlights": [
+      "多AI模型全链路审计",
+      "免费开源无需API Key",
+      "提供AI回答准确率校验"
+    ],
+    "tags": [
+      "AI营销",
+      "搜索引擎优化",
+      "开源工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-02T03:03:35.921916+00:00"
+  },
+  "attilahuff/roblox-executor-x64": {
+    "one_liner": "Roblox 游戏自动化挂机与可视化辅助工具套件",
+    "what_it_does": "该工具专为 Windows 64 位 Roblox 客户端设计，提供自动刷怪、任务路由和实体雷达（ESP）等游戏辅助功能。它允许用户通过可视化界面配置自动化脚本，适合希望在游戏中实现自动化操作或视觉增强功能的玩家使用。",
+    "highlights": [
+      "支持低延迟自动挂机与任务自动路由",
+      "提供可定制的实体雷达（ESP）与传送点功能",
+      "兼容主流 Roblox 执行器（如 Solara, Synapse Z 等）"
+    ],
+    "tags": [
+      "游戏辅助",
+      "自动化脚本",
+      "Roblox",
+      "Windows 工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-02T03:03:42.285398+00:00"
+  },
+  "antfu/img-auto-parallax": {
+    "one_liner": "基于 WebGPU 的本地图片视差特效 Web 组件",
+    "what_it_does": "这是一个即插即用的 Web 组件，利用 WebGPU 技术在设备端为普通图片添加深度和视差效果，无需上传数据。开发者只需简单替换 img 标签即可让静态图片动起来，适合追求高性能、隐私安全的网页视觉效果场景。",
+    "highlights": [
+      "纯本地运行，无需服务器处理，保护隐私",
+      "基于 WebGPU 技术，渲染性能极高",
+      "支持设备陀螺仪交互，视差效果自然流畅"
+    ],
+    "tags": [
+      "Web 组件",
+      "WebGPU",
+      "前端特效",
+      "TypeScript"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-02T03:03:42.285398+00:00"
+  },
+  "egretprairie62787/solana-bot-cli": {
+    "one_liner": "Solana 链高频交易自动化与策略终端工具",
+    "what_it_does": "这是一个面向 Windows 的高频执行终端，支持 Solana 链上的 MEV 套利、动态优先级费用调整和自动化止损止盈。它提供本地加密密钥存储和模拟交易模式，适合需要执行复杂链上交易策略的量化交易者。",
+    "highlights": [
+      "支持 Jito/MEV 捆绑提交与三明治攻击防护",
+      "本地 AES-256 加密存储私钥，安全性高",
+      "提供模拟交易模式，可先测试后实盘"
+    ],
+    "tags": [
+      "加密货币",
+      "高频交易",
+      "Solana",
+      "自动化交易"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-02T03:03:42.285398+00:00"
+  },
+  "readmet3xt-lab/foxhound": {
+    "one_liner": "Xbox Series 游戏在 Windows PC 上的兼容运行层",
+    "what_it_does": "该项目是一个兼容性层，能将 Xbox Series 主机的游戏（GDK 可执行文件）原生运行在 Windows PC 上。它通过转换 Direct3D 12 和 GPU 着色器，并模拟主机内存及输入 API，让 PC 用户无需主机即可体验特定 Xbox 游戏。",
+    "highlights": [
+      "专为 NVIDIA RTX 显卡优化，支持 DLSS 超分和补帧",
+      "原生 2560x1440 分辨率运行，减少场景切换卡顿",
+      "无需构建工具，提供开箱即用的启动器程序"
+    ],
+    "tags": [
+      "游戏兼容",
+      "Xbox",
+      "Direct3D 12",
+      "Rust"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-02T03:03:42.285398+00:00"
+  },
+  "sol1560/captae": {
+    "one_liner": "跨平台本地媒体下载与管理及 AI 素材库工具",
+    "what_it_does": "这是一款支持 macOS、Windows 和 Linux 的本地媒体下载工具，支持 YouTube、B 站等平台视频及直播录制。它内置可搜索的媒体库，支持语音转文字，并通过 MCP 协议允许 AI 助手（如 Claude）直接调用其下载和转写功能。",
+    "highlights": [
+      "支持本地语音转文字（faster-whisper），不上传隐私",
+      "提供 MCP 服务器，可被 AI 助手调用进行素材处理",
+      "强大的媒体库管理，支持按字幕搜索及自动分类标签"
+    ],
+    "tags": [
+      "媒体下载",
+      "视频管理",
+      "AI 辅助",
+      "跨平台工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-02T03:03:42.285398+00:00"
+  },
+  "beautifulrem/tdl-next": {
+    "one_liner": "基于 Rust 编写的高速、支持断点续传的 Telegram 媒体下载与上传工具",
+    "what_it_does": "该工具解决了 Telegram 大文件传输不稳定且难以批量管理的问题，提供命令行和全屏 TUI 两种界面，支持并行传输、流式播放及加密存储密钥。适合需要高效管理 Telegram 媒体库的技术用户和自动化脚本开发者。",
+    "highlights": [
+      "Rust 重写引擎，多数据中心并行传输",
+      "基于 SQLite 的块级断点续传，崩溃后可精确恢复",
+      "支持本地流式播放媒体，无需完整下载即可观看",
+      "密钥使用 Argon2id 加密存储，不与数据库明文混放"
+    ],
+    "tags": [
+      "Rust",
+      "Telegram",
+      "命令行工具",
+      "媒体下载"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-02T03:03:46.938225+00:00"
+  },
+  "xcl-dev/xcl": {
+    "one_liner": "让 Windows PC 原生运行 Xbox Series 游戏的兼容性层",
+    "what_it_does": "通过重新实现主机系统库并将 GPU 着色器重编译为 DXIL，让用户无需 CPU 模拟即可在 PC 上运行 Xbox Series 独占游戏。适合拥有未加密游戏文件且希望在 PC 上体验主机 3A 大作的硬核玩家。",
+    "highlights": [
+      "无 CPU 模拟，x64 代码原生运行",
+      "RDNA2 着色器自动重编译为 PC 可用的 DXIL",
+      "独立实现 kernelx.dll 等缺失的系统库",
+      "支持 Minecraft、Unicorn Overlord 等多款游戏可玩"
+    ],
+    "tags": [
+      "游戏兼容",
+      "Windows",
+      "Xbox",
+      "系统模拟"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-02T03:03:46.938225+00:00"
+  },
+  "4lwayz/portwatch-vi": {
+    "one_liner": "追踪 GTA VI PC 移植与模拟社区进展的实时仪表盘",
+    "what_it_does": "该项目通过自动爬虫每 3 小时刷新数据，汇总社区将 GTA VI 移植到 PC 的尝试并生成可视化进度条。适合关注游戏技术破解、移植进展及想要了解相关工具链的玩家和技术爱好者。",
+    "highlights": [
+      "GitHub Pages 静态站点，支持 IndexNow 搜索推送",
+      "每 3 小时自动刷新社区移植项目数据",
+      "提供各项目的里程碑进度条与阻塞问题列表",
+      "仅追踪信息，不托管任何泄露游戏文件或密钥"
+    ],
+    "tags": [
+      "GTA VI",
+      "游戏移植",
+      "数据追踪",
+      "GitHub Pages"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-02T03:03:46.938225+00:00"
   }
 }
