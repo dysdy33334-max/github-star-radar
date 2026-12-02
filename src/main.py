@@ -38,7 +38,12 @@ def load_config(config_path: Path) -> dict[str, Any]:
     return yaml.safe_load(config_path.read_text(encoding="utf-8")) or {}
 
 
-def run_radar(config_path: Path, dry_run: bool = False, no_llm: bool = False) -> dict[str, Any]:
+def run_radar(
+    config_path: Path,
+    dry_run: bool = False,
+    no_llm: bool = False,
+    force: bool = False,
+) -> dict[str, Any]:
     load_dotenv(PROJECT_ROOT / ".env")
     cfg = load_config(config_path)
 
@@ -57,6 +62,11 @@ def run_radar(config_path: Path, dry_run: bool = False, no_llm: bool = False) ->
         ttl_days=int(cache_cfg.get("ttl_days", 7)),
         history_keep_days=int(cache_cfg.get("history_keep_days", 90)),
     )
+
+    today_history = storage.history_dir / f"{date_str}.json"
+    if not force and not dry_run and today_history.exists():
+        logger.info("今日（%s）日报已生成并推送过，跳过重复执行（如需强制重跑请加 --force）", date_str)
+        return {}
 
     languages = fetch_cfg.get("languages") or []
     trending_limit = int(fetch_cfg.get("trending_limit", 20))
@@ -216,9 +226,10 @@ def main() -> None:
     parser.add_argument("--config", type=str, default=str(PROJECT_ROOT / "config.yaml"), help="配置文件路径")
     parser.add_argument("--dry-run", action="store_true", help="仅抓取并生成网页数据，不发送微信推送")
     parser.add_argument("--no-llm", action="store_true", help="跳过大模型调用（快速测试抓取和 UI）")
+    parser.add_argument("--force", action="store_true", help="强制重新执行并推送（即使今天已推送过）")
     args = parser.parse_args()
 
-    run_radar(Path(args.config), dry_run=args.dry_run, no_llm=args.no_llm)
+    run_radar(Path(args.config), dry_run=args.dry_run, no_llm=args.no_llm, force=args.force)
 
 
 if __name__ == "__main__":

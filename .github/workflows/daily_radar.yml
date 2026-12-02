@@ -2,8 +2,11 @@ name: Daily GitHub Star Radar
 
 on:
   schedule:
-    # 每天北京时间 08:30 运行（UTC 00:30）
-    - cron: '30 0 * * *'
+    # 避开整点/半点 GitHub Actions 拥堵高峰（易被官方静默丢弃），设两个错峰时间点并配合日内去重防重发：
+    # 1) 北京时间 08:17（UTC 00:17）主触发
+    # 2) 北京时间 09:13（UTC 01:13）防漏推兜底（若 08:17 已发过则自动跳过）
+    - cron: '17 0 * * *'
+    - cron: '13 1 * * *'
   workflow_dispatch:
 
 permissions:
@@ -55,7 +58,12 @@ jobs:
           OPENROUTER_MODEL: ${{ secrets.OPENROUTER_MODEL }}
           SILICONFLOW_API_KEY: ${{ secrets.SILICONFLOW_API_KEY }}
           SILICONFLOW_MODEL: ${{ secrets.SILICONFLOW_MODEL }}
-        run: python src/main.py
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python src/main.py --force
+          else
+            python src/main.py
+          fi
 
       - name: Commit and push updated data
         run: |
