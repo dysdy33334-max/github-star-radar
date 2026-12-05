@@ -1773,5 +1773,442 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-04T01:12:03.542837+00:00"
+  },
+  "sarvarbekabdupattoyev/dictator-win": {
+    "one_liner": "Windows 版 AI 语音助手，支持跨应用打字及Telegram代理控制。",
+    "what_it_does": "解决 Windows 用户需要高效语音输入和自动化办公的痛点。它运行一个 AI Agent，能听懂你的语音并将其转换为文字输入到任意应用中，还能根据授权通过 Telegram 代理执行任务和控制电脑。适合需要多模态交互、语音优先工作流的开发者及办公人群。",
+    "highlights": [
+      "支持任意应用内语音转文字输入",
+      "基于 Hermes Agent 实现智能代理",
+      "支持多种主流大模型及本地部署"
+    ],
+    "tags": [
+      "语音识别",
+      "AI代理",
+      "Windows工具",
+      "自动化"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:58:46.397040+00:00"
+  },
+  "mattpocock/skills": {
+    "one_liner": "面向真实工程实践的AI编码助手技能集，可自定义组合。",
+    "what_it_does": "解决AI编码助手缺乏严谨工程约束和个性化流程的问题。它提供了一系列基于数十年工程经验的小而精的“技能”脚本，可灵活组合并适配任何模型，帮助开发者在Claude Code、Codex等工具中实现更可控、更少Bug的实际应用开发。适合追求代码质量和工程规范的资深开发者。",
+    "highlights": [
+      "基于真实工程经验的小模块设计",
+      "兼容多种主流AI编码助手",
+      "高度可定制且易于组合扩展"
+    ],
+    "tags": [
+      "AI编程",
+      "开发工具",
+      "工程规范",
+      "Prompt工程"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:58:46.397040+00:00"
+  },
+  "vrongithub/rustcord": {
+    "one_liner": "基于Rust开发的跨平台轻量级原生Discord客户端。",
+    "what_it_does": "解决官方Discord客户端因使用Electron技术导致内存占用高、响应缓慢的问题。它用Rust重写，没有浏览器引擎，体积小巧且运行流畅，提供与官方一致的聊天和语音体验。适合对性能敏感、追求极简直觉的Discord重度用户。",
+    "highlights": [
+      "无Electron，极低内存占用",
+      "跨Windows、Linux、macOS平台",
+      "原生体验，快速响应"
+    ],
+    "tags": [
+      "即时通讯",
+      "Discord",
+      "Rust",
+      "跨平台客户端"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:58:46.397040+00:00"
+  },
+  "rinbayconra1977/mit-institute-free-ai-api": {
+    "one_liner": "提供顶级AI模型免费调用的OpenAI兼容API端点。",
+    "what_it_does": "解决开发者使用顶级大模型成本高的痛点。它声称通过单一端点免费聚合Claude、GPT和GLM等13种顶级模型，兼容OpenAI接口标准。用户可通过简单脚本快速接入，适合需要低成本测试AI应用或进行多模型对比的开发者。",
+    "highlights": [
+      "聚合多款顶级模型，永久免费",
+      "兼容OpenAI标准接口",
+      "一行命令即可快速部署"
+    ],
+    "tags": [
+      "LLM API",
+      "免费资源",
+      "AI接口",
+      "聚合网关"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:58:46.397040+00:00"
+  },
+  "andrewyng/openworker": {
+    "one_liner": "日常办公AI协作应用及构建智能体应用的SDK框架。",
+    "what_it_does": "解决AI工具在办公场景中安全性、权限管理不足的问题。它提供桌面应用，支持用户自定义模型和权限，让AI代理在本地安全执行研究、写作、代码审查等任务；同时提供Harness SDK，供开发者构建自己的代理型应用。适合追求数据隐私和安全控制的企业及开发者。",
+    "highlights": [
+      "本地运行，支持自带模型密钥",
+      "细粒度权限审批与安全沙箱",
+      "提供构建AI应用的Harness SDK"
+    ],
+    "tags": [
+      "AI办公",
+      "桌面应用",
+      "代理框架",
+      "安全隔离"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:58:46.397040+00:00"
+  },
+  "thesysdev/openui": {
+    "one_liner": "开源通用生成式UI框架，支持多前端技术栈流式渲染",
+    "what_it_does": "OpenUI 提供了一个框架无关的核心，允许开发者让大语言模型直接输出结构化的用户界面代码，而非纯文本。它内置了 React、Vue、Svelte 和 Angular 的运行时，支持流式渲染和自定义组件库。适合希望构建智能对话界面、AI 助手或 Copilot 体验的开发者，能显著减少生成 UI 时的 Token 消耗。",
+    "highlights": [
+      "兼容 React, Vue, Svelte, Angular 等多框架",
+      "使用专用语言比 JSON 减少 67% Token 消耗",
+      "支持流式解析与渐进式 UI 渲染"
+    ],
+    "tags": [
+      "生成式AI",
+      "前端框架",
+      "UI组件",
+      "TypeScript"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:58:55.640821+00:00"
+  },
+  "tauricresearch/tradingagents": {
+    "one_liner": "基于多智能体协作的金融研究与分析终端",
+    "what_it_does": "这是一个专门用于金融研究的智能体系统，通过多智能体协作来处理复杂的市场分析和数据解读。它支持接入多种大模型（包括本地模型和主流云端 API），并能自动引用数据来源，生成带有出处标记的专业研报。适合金融分析师、投资者或研究人员使用，以自动化处理大量金融信息并辅助决策。",
+    "highlights": [
+      "支持多模型后端（Tauric, OpenAI, 本地部署等）",
+      "自动引用来源并生成 PDF/Markdown 报告",
+      "具备计划模式，先规划研究路径再执行"
+    ],
+    "tags": [
+      "金融科技",
+      "AI智能体",
+      "数据分析",
+      "研究报告"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:58:55.640821+00:00"
+  },
+  "ravindu644/droidspaces-oss": {
+    "one_liner": "在安卓和Linux上原生运行完整Linux发行版的轻量容器",
+    "what_it_does": "Droidspaces 允许在 Rooted 安卓手机或 Linux 电脑上以原生速度运行完整的 Linux 系统（如 Ubuntu, Debian 等），无需虚拟机或模拟。它支持独立的 init 系统启动、网络配置、桌面环境显示以及嵌套容器（如 Docker in Docker）。适合极客用户或开发者在移动端运行生产级 Linux 服务或开发环境。",
+    "highlights": [
+      "零性能损耗，非虚拟机或 Chroot",
+      "支持 systemd 等独立 init 系统启动",
+      "支持嵌套容器和硬件直通（GPU/USB）"
+    ],
+    "tags": [
+      "容器技术",
+      "安卓开发",
+      "Linux",
+      "Kotlin"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:58:55.640821+00:00"
+  },
+  "infisical/infisical": {
+    "one_liner": "开源全栈安全管理平台，统一管控密钥、证书及AI访问",
+    "what_it_does": "Infisical 旨在重新设计安全基础设施的体验，将秘密管理、证书管理、特权访问控制以及新兴的 AI Agent 访问权限整合在一个平台中。它支持跨环境同步密钥到 GitHub、AWS 等云平台，并提供版本控制和泄露预防功能。适合开发团队和安全工程师，用于集中管理敏感数据并保护 AI 应用的安全接入。",
+    "highlights": [
+      "统一管理密钥、证书及特权访问",
+      "支持 AI Agent 的安全接入权限管理",
+      "无缝同步至 GitHub, AWS, Vercel 等主流平台"
+    ],
+    "tags": [
+      "DevSecOps",
+      "密钥管理",
+      "身份验证",
+      "AI安全"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:58:55.640821+00:00"
+  },
+  "universidade-livre/ciencia-da-computacao": {
+    "one_liner": "巴西语开源计算机科学自学课程与资源指南",
+    "what_it_does": "该项目提供了一个结构化的计算机科学自学路径，主要面向希望系统掌握计算机基础理论而非仅学习特定编程语言的技术人员。它汇集了来自巴西各大高校和在线平台的优质开放课程，强调独立学习习惯和社区支持。适合希望从零开始或补全计算机基础理论知识的自学者。",
+    "highlights": [
+      "基于巴西高校资源的系统化课程大纲",
+      "注重计算机基础理论而非单一工具技能",
+      "提供学习技巧、组织方法及社区支持"
+    ],
+    "tags": [
+      "计算机科学",
+      "自学资源",
+      "教育",
+      "开源学习"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:58:55.640821+00:00"
+  },
+  "bitcoin/bitcoin": {
+    "one_liner": "比特币核心节点的参考实现，支持全节点验证与钱包功能",
+    "what_it_does": "这是比特币协议的核心软件，主要任务是连接到 P2P 网络下载并完整验证所有区块和交易，确保账本的安全性。它同时集成数字钱包和图形用户界面，适合想要运行全节点、贡献代码或进行深度协议研究的开发者。",
+    "highlights": [
+      "提供完整的比特币协议验证逻辑",
+      "集成开源数字钱包和 GUI 组件",
+      "采用严格的代码审查与测试流程"
+    ],
+    "tags": [
+      "加密货币",
+      "区块链",
+      "全节点",
+      "C++"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:59:06.322937+00:00"
+  },
+  "bittersecurity/decepticon": {
+    "one_liner": "自动化红队安全测试代理，模拟黑客攻击行为",
+    "what_it_does": "一款基于 AI 的自主红队代理，能够自动执行渗透测试任务，如漏洞扫描和攻击路径分析。它通过本地 Docker 或云端部署，帮助安全团队自动化执行红队演练，适合安全工程师用于攻防模拟。",
+    "highlights": [
+      "支持自主规划并执行红队攻击任务",
+      "提供本地 CLI 和云端控制台两种使用方式",
+      "集成多种安全工具如 Sliver C2 和 BloodHound"
+    ],
+    "tags": [
+      "网络安全",
+      "红队",
+      "自动化渗透测试",
+      "Python"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:59:06.322937+00:00"
+  },
+  "stablyai/orca": {
+    "one_liner": "多智能体编排平台，支持在任意设备运行 AI 代理",
+    "what_it_does": "Orca 允许用户运行一系列 AI 代理（Bots），可以连接 Claude Code 或 Codex 等模型，并在 Slack、手机或远程服务器上协同工作。它解决了 AI 代理无法在离开电脑后持续运行和协同处理复杂任务的问题，适合全栈开发者。",
+    "highlights": [
+      "支持多智能体协同编排与任务拆分",
+      "跨平台支持桌面、移动端及远程 SSH",
+      "允许用户自带 AI 订阅服务（BYOA）"
+    ],
+    "tags": [
+      "AI 代理",
+      "多智能体",
+      "开发工具",
+      "TypeScript"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:59:06.322937+00:00"
+  },
+  "voltagent/awesome-design-md": {
+    "one_liner": "品牌设计系统文档库，辅助 AI 生成高保真 UI",
+    "what_it_does": "收集了大量知名网站的设计系统分析文件（DESIGN.md），开发者可将这些文件放入项目中，让 AI 编码代理读取并生成视觉风格一致的高质量 UI。它解决了 AI 生成界面风格不统一的问题，适合前端开发和独立黑客（Vibecoders）。",
+    "highlights": [
+      "提供 130+ 个知名品牌的标准化设计文档",
+      "纯 Markdown 格式，LLM 无需特殊解析即可读取",
+      "包含设计令牌（Tokens）和视觉规则分析"
+    ],
+    "tags": [
+      "前端设计",
+      "AI 生成 UI",
+      "设计系统",
+      "资源库"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:59:06.322937+00:00"
+  },
+  "p-e-w/heretic": {
+    "one_liner": "免训练本地 LLM 修改工具，用于调整模型行为",
+    "what_it_does": "通过数学技术（如激活值引导）在推理时修改语言模型的行为，无需昂贵重训练即可去除内容审查、减少谄媚感或抑制“垃圾”输出。它让个人用户能在自己的游戏显卡上定制本地模型，适合隐私至上者或 LLM 研究者。",
+    "highlights": [
+      "零训练成本，仅需运行模型即可修改行为",
+      "支持 4-bit 量化，降低显卡显存需求",
+      "可定制多种场景如去审查、缩短回答长度"
+    ],
+    "tags": [
+      "本地 LLM",
+      "模型定制",
+      "隐私计算",
+      "Python"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:59:06.322937+00:00"
+  },
+  "anthropics/formal-math": {
+    "one_liner": "Anthropic发布的Lean 4形式化数学证明库",
+    "what_it_does": "该项目将前沿数学论文（如黎曼zeta函数零点分布、算法复杂度边界等）转化为机器可验证的Lean 4代码。它确保了数学定理的严格逻辑正确性，解决了传统数学证明难以被计算机完全验证的痛点，适合数学研究者、形式化验证专家及人工智能对齐领域的开发者使用。",
+    "highlights": [
+      "机器验证的严格数学证明",
+      "覆盖前沿算法与数论难题",
+      "遵循标准化的项目构建规范"
+    ],
+    "tags": [
+      "形式化方法",
+      "数学证明",
+      "Lean编程",
+      "科学计算"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:59:17.831906+00:00"
+  },
+  "yc-software/qm": {
+    "one_liner": "团队级多用户AI智能体协作运行框架",
+    "what_it_does": "QM是一个为团队设计的AI代理托管平台，允许每个成员拥有隔离的工作空间和持久化记忆，支持在Slack和Web端协同工作。它解决个人助手无法支持团队并行协作及数据隐私隔离的问题，适合需要自托管AI代理、使用自有模型密钥的软件开发团队或企业。",
+    "highlights": [
+      "团队级隔离工作空间",
+      "支持Slack及Web多渠道协作",
+      "自托管部署且模型供应商无关"
+    ],
+    "tags": [
+      "AI代理",
+      "团队协作",
+      "开发者工具",
+      "全栈应用"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:59:17.831906+00:00"
+  },
+  "nvidia/auto-ontology": {
+    "one_liner": "基于语义图谱的LLM增强数据查询框架",
+    "what_it_does": "该框架自动从数据模式、元数据及查询历史中构建本体论（Ontology），为LLM提供结构化的业务概念地图。它通过MCP、CLI和API向智能体提供精准上下文，解决AI在数据分析中因缺乏业务逻辑理解而导致的幻觉或错误，适合需要构建可靠Text-to-SQL及智能分析系统的数据工程师。",
+    "highlights": [
+      "自动起草并治理本体模型",
+      "提升Text-to-SQL准确率",
+      "通过MCP协议无缝集成智能体"
+    ],
+    "tags": [
+      "数据工程",
+      "LLM应用",
+      "知识图谱",
+      "语义搜索"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:59:17.831906+00:00"
+  },
+  "google/elephant-goldfish-model": {
+    "one_liner": "辅助软件架构设计与文档审查的AI插件",
+    "what_it_does": "EGM是一个开源AI助手插件，采用“大象-金鱼”隐喻模拟人类思维：先利用“大象”保持长上下文并起草规格说明，再由无偏见的“金鱼”进行独立审查。它帮助开发者消除未陈述的假设和盲点，提高软件设计文档的质量，适合使用Claude Code、Codex等工具进行软件开发的工程师。",
+    "highlights": [
+      "双角色AI设计审查机制",
+      "自动暴露架构盲点",
+      "支持多种主流编码代理集成"
+    ],
+    "tags": [
+      "软件开发",
+      "AI辅助编程",
+      "代码审查",
+      "架构设计"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:59:17.831906+00:00"
+  },
+  "zhulinsen/daily_stock_analysis": {
+    "one_liner": "LLM驱动的多市场股票智能分析推送系统",
+    "what_it_does": "该系统整合多源行情、实时新闻及基本面数据，利用LLM生成包含买卖点、风险提示及操作清单的“决策仪表盘”，并自动推送到企业微信、Slack或邮箱。它解决了投资者信息过载和分析耗时的问题，适合需要自动化监控全球股市并获取每日策略建议的个人投资者及量化分析师。",
+    "highlights": [
+      "覆盖全球六大主要证券市场",
+      "自动化决策报告与多渠道推送",
+      "支持零成本定时任务运行"
+    ],
+    "tags": [
+      "金融量化",
+      "股票分析",
+      "LLM应用",
+      "自动化交易"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:59:17.831906+00:00"
+  },
+  "nvdriver/nvdriver": {
+    "one_liner": "基于 Rust 的开源 Linux 内核驱动，替代 NVIDIA 闭源显卡驱动",
+    "what_it_does": "解决 NVIDIA 驱动在 Linux 下闭源且受限的痛点，提供完整的 CUDA 计算、图形渲染及视频输出支持。它与现有 NVIDIA 用户态库兼容，适用于需要高性能 GPU 计算和开源内核环境的技术人员及科研人员。",
+    "highlights": [
+      "完全开源的 Rust 内核驱动",
+      "兼容现有 NVIDIA 用户态库",
+      "支持 HBM2 显存超频功能"
+    ],
+    "tags": [
+      "Linux内核",
+      "GPU驱动",
+      "Rust",
+      "开源软件"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:59:23.290987+00:00"
+  },
+  "el4cteo/fast-anything": {
+    "one_liner": "智能分析应用热点，将慢速代码自动移植到 Rust 以提升性能",
+    "what_it_does": "通过性能分析定位应用中耗时最久的 5% 代码，利用 AI 代理将其自动移植为 Rust 并验证正确性，实现无缝加速。适合希望在不重写整个应用的情况下，显著提升多语言项目运行效率的开发者。",
+    "highlights": [
+      "智能识别性能瓶颈函数",
+      "一键调用 AI 代理生成 Rust 代码",
+      "支持自动验证与 A/B 性能对比"
+    ],
+    "tags": [
+      "性能优化",
+      "Rust",
+      "代码迁移",
+      "开发者工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:59:23.290987+00:00"
+  },
+  "ladybirdbrowser/ladybird": {
+    "one_liner": "完全独立且注重隐私安全的开源现代 Web 浏览器",
+    "what_it_does": "旨在提供不依赖第三方专有组件的独立浏览器体验，采用多进程沙箱架构隔离不同网站内容，增强安全性。适合关注隐私保护、追求纯净浏览体验以及对传统浏览器厂商垄断不满的用户。",
+    "highlights": [
+      "完全独立的 Web 渲染引擎",
+      "多进程沙箱架构提升安全性",
+      "跨平台支持 Linux/macOS/Windows"
+    ],
+    "tags": [
+      "Web浏览器",
+      "开源软件",
+      "多进程架构",
+      "隐私保护"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-05T07:59:23.290987+00:00"
   }
 }
