@@ -8,6 +8,12 @@ on:
     - cron: '17 0 * * *'
     - cron: '13 1 * * *'
   workflow_dispatch:
+    inputs:
+      force:
+        description: "强制重新运行并推送（即使今天已推送过）"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -59,7 +65,7 @@ jobs:
           SILICONFLOW_API_KEY: ${{ secrets.SILICONFLOW_API_KEY }}
           SILICONFLOW_MODEL: ${{ secrets.SILICONFLOW_MODEL }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          if [ "${{ inputs.force }}" = "true" ]; then
             python src/main.py --force
           else
             python src/main.py
