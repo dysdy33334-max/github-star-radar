@@ -2210,5 +2210,221 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-05T07:59:23.290987+00:00"
+  },
+  "gamingwithhomie/larp": {
+    "one_liner": "运行Xbox Series游戏于Windows的D3D12兼容性层工具",
+    "what_it_does": "该工具让Windows用户通过D3D12驱动层在PC上原生运行Xbox Series平台游戏，解决PC无法直接播放主机游戏的问题。它支持NVIDIA和AMD显卡，并包含详细的故障排除文档。适合喜欢主机游戏但在PC上游玩的硬核玩家。",
+    "highlights": [
+      "跨平台兼容（NVIDIA/AMD）",
+      "包含详尽的故障排除指南",
+      "支持鼠标键盘及手柄操作"
+    ],
+    "tags": [
+      "游戏兼容层",
+      "Xbox模拟",
+      "DirectX"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-06T07:44:18.939157+00:00"
+  },
+  "okimesem1983/blender-ai-mcp-addon": {
+    "one_liner": "为Blender提供AI助手与MCP服务的3D插件",
+    "what_it_does": "这是一个Blender插件，通过MCP协议连接AI模型，允许用户通过自然语言对话来检查场景、构建物体或调整材质。它支持多智能体工作流，适合需要提高3D制作效率的技术艺术家和设计师。",
+    "highlights": [
+      "自然语言交互操作3D场景",
+      "内置MCP服务器支持",
+      "兼容本地及云端大模型"
+    ],
+    "tags": [
+      "3D建模",
+      "AI辅助",
+      "Blender插件"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-06T07:44:18.939157+00:00"
+  },
+  "niko1221/strata": {
+    "one_liner": "支持主流硬件的一键安装本地大模型推理引擎",
+    "what_it_does": "该引擎旨在让普通消费级硬件（Intel/AMD/NVIDIA/Apple）也能轻松运行大型AI模型。它提供一键安装和多种模型包，用户无需专业配置即可在本地部署大模型。适合希望在本地电脑上运行AI的普通用户。",
+    "highlights": [
+      "兼容所有主流硬件架构",
+      "一键安装开箱即用",
+      "支持多种大模型量化包"
+    ],
+    "tags": [
+      "大模型推理",
+      "本地AI部署",
+      "多硬件支持"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-06T07:44:18.939157+00:00"
+  },
+  "gta-vl-port-pc/.github": {
+    "one_liner": "GTA6 PC版低配系统运行与安装指南",
+    "what_it_does": "该项目提供了一份针对低配置电脑运行GTA6的PC安装说明，包含针对20帧帧率的优化建议。它指导用户如何在低显存或旧硬件上解压并配置游戏。适合使用低配电脑但想体验该游戏的玩家。",
+    "highlights": [
+      "提供低配硬件优化建议",
+      "包含详细解压安装步骤",
+      "针对入门级配置调优"
+    ],
+    "tags": [
+      "游戏优化",
+      "PC移植",
+      "安装指南"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-06T07:44:18.939157+00:00"
+  },
+  "dimitrifourny/vibeos": {
+    "one_liner": "由LLM完全编写的无依赖Rust轻量级Arm64操作系统",
+    "what_it_does": "这是一个实验性项目，由LLM编写Rust代码从零构建的Arm64操作系统，包含桌面环境且无第三方依赖。它展示了AI在底层系统开发中的应用，适合对AI编程能力和Rust系统级开发感兴趣的开发者。",
+    "highlights": [
+      "全代码由LLM编写",
+      "零第三方依赖",
+      "极小的内核体积"
+    ],
+    "tags": [
+      "操作系统",
+      "Rust语言",
+      "AI编程"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-06T07:44:18.939157+00:00"
+  },
+  "alishahryar1/free-claude-code": {
+    "one_liner": "多模型AI编程工具路由层，支持免费使用主流AI编程代理",
+    "what_it_does": "该项目解决AI编程工具绑定单一模型供应商的痛点，允许用户将12种主流AI编程工具（如Claude Code、Codex）连接到不同的大模型API。它支持通过终端、IDE、手机甚至浏览器使用这些工具，并保留了原生的流式输出和工具调用能力，极大地降低了用户获取高级AI辅助编程服务的门槛。",
+    "highlights": [
+      "支持12种主流AI编程框架",
+      "兼容多种模型API接口",
+      "支持跨平台及浏览器访问"
+    ],
+    "tags": [
+      "AI编程工具",
+      "大模型API聚合",
+      "多框架支持"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-06T07:44:25.973717+00:00"
+  },
+  "unslothai/unsloth": {
+    "one_liner": "本地化LLM与扩散模型桌面端运行与微调平台",
+    "what_it_does": "面向希望在本地设备上运行和训练AI模型的用户，Unsloth提供了统一的桌面应用界面。它支持多种模型格式（如GGUF、MLX）和跨平台（Windows、macOS、Linux），并针对NVIDIA、AMD、Intel等不同硬件优化，使用户无需复杂的环境配置即可体验最前沿的AI技术。",
+    "highlights": [
+      "一体化桌面应用体验",
+      "支持多格式模型加载",
+      "跨多种硬件架构优化"
+    ],
+    "tags": [
+      "本地AI部署",
+      "模型微调",
+      "跨平台支持"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-06T07:44:25.973717+00:00"
+  },
+  "ggml-org/llama.cpp": {
+    "one_liner": "纯C/C++实现的轻量级LLM推理引擎",
+    "what_it_does": "该项目旨在解决在资源受限设备或无GPU环境下运行大语言模型的问题。通过纯C/C++实现，它允许用户在普通PC甚至嵌入式设备上以极小的资源开销运行LLM，是本地化AI部署和边缘计算场景中的核心基础库。",
+    "highlights": [
+      "纯C/C++实现无依赖",
+      "支持CPU端模型推理",
+      "支持量化模型部署"
+    ],
+    "tags": [
+      "LLM推理引擎",
+      "边缘计算",
+      "底层框架"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-06T07:44:25.973717+00:00"
+  },
+  "arnasdon/wacrm": {
+    "one_liner": "可自托管的开源WhatsApp CRM客户关系管理系统",
+    "what_it_does": "该项目为基于WhatsApp进行营销和销售的企业提供了一个免费、开源的替代方案。它集成了共享收件箱、销售管道和无代码自动化功能，并基于官方的WhatsApp Business API，允许用户自行部署和管理数据，避免了商业SaaS的订阅费用和隐私风险。",
+    "highlights": [
+      "支持自托管数据隐私",
+      "内置无代码自动化",
+      "基于官方WhatsApp API"
+    ],
+    "tags": [
+      "开源CRM",
+      "WhatsApp营销",
+      "自托管部署"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-06T07:44:25.973717+00:00"
+  },
+  "jundot/omlx": {
+    "one_liner": "针对Apple Silicon优化的本地LLM推理服务器",
+    "what_it_does": "专为Mac用户设计的本地AI推理工具，通过连续批处理和SSD/内存分层缓存技术，显著提升本地模型推理效率。它允许用户直接从macOS菜单栏管理模型运行状态，为开发者在苹果设备上使用本地LLM提供了流畅的体验。",
+    "highlights": [
+      "专为Apple Silicon优化",
+      "菜单栏直观管理",
+      "支持SSD分层缓存"
+    ],
+    "tags": [
+      "Mac本地AI",
+      "LLM推理服务",
+      "Apple Silicon"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-06T07:44:25.973717+00:00"
+  },
+  "figma/mcp-server-guide": {
+    "one_liner": "Figma MCP 服务器使用指南，帮助 AI 代理直接读写设计文件",
+    "what_it_does": "该仓库为开发者提供接入 Figma MCP 服务器的官方指引，解决 AI 代理无法直接访问 Figma 设计上下文的问题。支持 AI 在生成代码时读取设计细节，甚至直接修改画布上的组件和布局，适合希望实现设计到代码自动化流水线的开发团队。",
+    "highlights": [
+      "支持 AI 代理直接读写 Figma 画布",
+      "提供详细的速率限制与订阅计划说明",
+      "包含官方开发文档与最佳实践"
+    ],
+    "tags": [
+      "Figma 集成",
+      "MCP 服务器",
+      "开发者指南"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-06T07:44:29.350962+00:00"
+  },
+  "openai/mcpfs": {
+    "one_liner": "将 MCP 服务器映射为只读文件系统，支持用 Unix 工具直接操作",
+    "what_it_does": "该项目是一个开发者演示工具，通过 FUSE 或 virtio-fs 将 MCP 服务器挂载为本地文件系统，让用户能用常规 Unix 命令读取资源或调用工具。它降低了 MCP 服务器的访问门槛，适合需要快速调试或集成多个 MCP 服务的开发环境，但仅限测试用途。",
+    "highlights": [
+      "支持 Linux FUSE 与虚拟机的 virtio-fs 挂载",
+      "可将 MCP 工具映射为 Shell 命令或 JSON 输入",
+      "采用 Rust 编写，包含本地与虚拟机双端组件"
+    ],
+    "tags": [
+      "文件系统映射",
+      "MCP 工具",
+      "Rust 开发"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-06T07:44:29.350962+00:00"
   }
 }
