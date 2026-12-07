@@ -2426,5 +2426,208 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-06T07:44:29.350962+00:00"
+  },
+  "larpcity/larp": {
+    "one_liner": "Xbox Series游戏在Windows上原生运行的D3D12兼容层",
+    "what_it_does": "该工具允许用户将Xbox Series平台的3A大作在Windows PC上本地运行，无需模拟器。它通过提供D3D12兼容层解决Xbox独占或优化游戏无法直接移植的痛点，适合拥有游戏文件且追求原生性能的硬核玩家，社区维护活跃并提供了详细的配置指南。",
+    "highlights": [
+      "原生运行而非模拟，性能损耗极低",
+      "社区增强版（CNF Build），支持最新游戏",
+      "提供VRAM预设与NVIDIA优化配置"
+    ],
+    "tags": [
+      "游戏兼容层",
+      "D3D12",
+      "Xbox移植",
+      "Windows"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-07T08:27:47.880666+00:00"
+  },
+  "rindig/icm-architect": {
+    "one_liner": "将工作流程重构为文件夹结构的AI智能体架构设计工具",
+    "what_it_does": "这是一个AI智能体技能，用于将复杂任务或现有代码库重构为“ICM工作区”。它用文件夹层级替代传统的编排代码，通过编号文件夹表示顺序，Markdown文件承载状态，让单一大模型能像多智能体系统一样工作，适合希望简化AI代理架构或整理现有项目结构的开发者。",
+    "highlights": [
+      "开源Agent Skills格式，兼容Claude/Codex等",
+      "以文件夹结构替代代码编排，直观可解释",
+      "支持从现有目录审计重构或从零构建"
+    ],
+    "tags": [
+      "AI智能体",
+      "架构设计",
+      "Python",
+      "工作流管理"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-07T08:27:47.880666+00:00"
+  },
+  "hkuds/game-anything": {
+    "one_liner": "利用AI将任意学科知识转化为互动游戏的学习平台",
+    "what_it_does": "该平台通过“寓教于乐”的方式，帮助用户将复杂的知识点（如算法、音乐理论、法律证据）转化为可交互的游戏场景。用户不仅是在做题，而是在游戏机制中应用知识并即时获得反馈，适合教育者、学生及希望通过实践理解理论的研究者，涵盖AI、物理、生命科学等多领域。",
+    "highlights": [
+      "AI驱动的知识游戏化生成",
+      "覆盖计算机科学、物理、医学等多学科",
+      "强调即时反馈与策略实验，非被动问答"
+    ],
+    "tags": [
+      "教育科技",
+      "游戏化学习",
+      "AI应用",
+      "互动平台"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-07T08:27:47.880666+00:00"
+  },
+  "xikhar/pixelcore": {
+    "one_liner": "零依赖WebGL2引擎驱动的像素艺术生成与渲染技能",
+    "what_it_does": "这是一个供AI智能体使用的技能包，能够根据文字描述或参考图生成带有真实光照、分层结构的像素艺术（包括游戏、动画、海报）。它不依赖贴图，而是通过代码计算光影并自动映射调色板，适合独立开发者、游戏设计师或希望用AI快速产出高质量像素资产的用户。",
+    "highlights": [
+      "零依赖WebGL2引擎，实时计算光照",
+      "从提示词直接生成分层像素场景",
+      "支持无缝循环动画与静态图"
+    ],
+    "tags": [
+      "像素艺术",
+      "WebGL",
+      "AI技能",
+      "游戏开发"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-07T08:27:47.880666+00:00"
+  },
+  "google-deepmind/formal-papers": {
+    "one_liner": "基于Lean 4的机器可验证数学与CS形式化证明库",
+    "what_it_does": "该项目收集了由AI生成的、经过Lean 4内核验证的数学和计算机科学论文形式化证明。它通过PaperLib共享库解决背景理论缺失的问题，允许用户以极低成本验证复杂定理，适合形式化方法研究者、定理证明工具开发者及希望引用已验证理论的软件工程师。",
+    "highlights": [
+      "Lean 4机器检查，无sorry（未证明部分）",
+      "AI自主生成，降低形式化理论门槛",
+      "PaperLib提供可重用的通用定义库"
+    ],
+    "tags": [
+      "形式化验证",
+      "Lean 4",
+      "人工智能",
+      "数学证明"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-07T08:27:47.880666+00:00"
+  },
+  "atomsprout/vphone-windows": {
+    "one_liner": "Windows原生运行完整iOS系统的虚拟iPhone模拟器",
+    "what_it_does": "解决Windows下无法直接体验完整iOS系统的问题，通过QEMU将arm64指令翻译为x86-64执行，利用Vulkan将GPU渲染映射至主机GPU，实现窗口化应用体验。适用于想测试iOS开发、研究虚拟化技术或体验苹果生态的开发者与极客。",
+    "highlights": [
+      "纯Windows原生架构，摆脱对WSL的依赖",
+      "基于QEMU和Vulkan实现高性能图形渲染",
+      "支持现代混合架构CPU的自动核心调度"
+    ],
+    "tags": [
+      "操作系统模拟",
+      "Windows",
+      "虚拟化"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-07T08:27:53.657301+00:00"
+  },
+  "minimax-ai/mflashkv": {
+    "one_liner": "让加速卡直连NVMe SSD的高性能KV存储读写库",
+    "what_it_does": "解决大语言模型推理时KV缓存受限于显存容量的瓶颈，允许GPU和昇腾NPU通过NVMe SSD以4KiB块为单位直接进行读写，绕过CPU内存中转。专为追求极致推理性能和吞吐量的大模型工程场景设计，支持NVIDIA CUDA和Ascend 950双架构。",
+    "highlights": [
+      "支持GPU/加速卡直接读写NVMe SSD",
+      "双后端架构兼容CUDA和Ascend生态",
+      "提供内核模块接管SSD控制器的底层驱动"
+    ],
+    "tags": [
+      "高性能存储",
+      "大模型推理",
+      "底层系统"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-07T08:27:53.657301+00:00"
+  },
+  "jesdga95/basalt": {
+    "one_liner": "针对英伟达Blackwell显卡优化的本地LLM推理引擎",
+    "what_it_does": "解决新一代Blackwell显卡本地部署大模型效率不高的痛点，支持Qwen、DeepSeek等前沿开源模型，并能将超出显存容量的模型专家模块卸载至系统内存运行。适合希望在个人PC或DGX Spark上本地运行最新大模型的开发者与科研人员。",
+    "highlights": [
+      "专为Blackwell(sm_120) GPU深度优化",
+      "支持跨平台部署，涵盖x86与ARM架构",
+      "兼容OpenAI和Anthropic API协议接口"
+    ],
+    "tags": [
+      "本地推理",
+      "大语言模型",
+      "GPU优化"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-07T08:27:53.657301+00:00"
+  },
+  "kunkundi/crossdesk": {
+    "one_liner": "轻量级跨平台远程桌面与多设备集中管理软件",
+    "what_it_does": "解决传统远程桌面工具跨端体验差、无法同时管理多台设备的问题，支持从浏览器、移动端、终端及桌面端访问Win/Mac/Linux系统，并内置DeskHub提供多桌面监控墙。适合IT运维、远程办公及需要多设备协同的个人与团队。",
+    "highlights": [
+      "全平台客户端与Web端无缝接入",
+      "支持局域网直连与多设备墙式集中控制",
+      "提供CLI命令行工具及Agent自动化支持"
+    ],
+    "tags": [
+      "远程桌面",
+      "跨平台",
+      "IT管理工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-07T08:27:53.657301+00:00"
+  },
+  "ibelick/skills": {
+    "one_liner": "AI编码智能体专用的UI设计与审查技能插件库",
+    "what_it_does": "解决AI编程助手在UI开发中缺乏专业设计能力的问题，通过Markdown指令集赋予AI提取网页设计风格、生成设备模拟图、修复前端可访问性及标准化UI排版的能力。适合使用AI辅助开发前端的工程师与设计师。",
+    "highlights": [
+      "提供从设计提取到代码重建的完整工作流",
+      "支持生成软件产品级的模拟图与摄影风格图",
+      "内置UI可访问性与前端元数据自动修复功能"
+    ],
+    "tags": [
+      "AI代理",
+      "前端开发",
+      "UI设计"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-07T08:27:53.657301+00:00"
+  },
+  "futureppo/fuck_baidunetdisk": {
+    "one_liner": "一款基于Go语言开发的百度网盘本地加速下载工具，支持无限制加速。",
+    "what_it_does": "解决百度网盘会员限速痛点，通过拦截并重写客户端HTTPS请求实现不限速下载。支持本地CA证书安装和代理修改，需终止/重启百度网盘客户端，适合追求极速下载的个人用户。",
+    "highlights": [
+      "无限制加速下载",
+      "无限制加速时间",
+      "Go语言开发，跨平台兼容"
+    ],
+    "tags": [
+      "下载工具",
+      "网盘加速",
+      "逆向工程"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-07T08:27:56.194861+00:00"
   }
 }
