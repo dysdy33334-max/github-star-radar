@@ -1,249 +1,4 @@
 {
-  "wangdev0/ebti": {
-    "one_liner": "将Solana、Robinhood Chain及文件数据统一为带可验证证明的市场事件日志。",
-    "what_it_does": "该工具解决了不同金融平台（如Solana链、Robinhood Chain及券商文件）交易数据格式各异、难以统一审计的痛点。它能将这些异构数据读取并标准化为包含'谁、动作、资产、时间'的单一记录流，并生成可重新计算的密码学证明。适合需要跨平台金融审计或数据溯源的工程师与分析师使用。",
-    "highlights": [
-      "多源异构数据统一标准化",
-      "内置记录完整性验证机制",
-      "支持命令行即时查询与报告"
-    ],
-    "tags": [
-      "金融数据",
-      "区块链审计",
-      "数据标准化"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-02T03:03:35.921916+00:00"
-  },
-  "echostretch/kstuff-ng": {
-    "one_liner": "C语言编写的Kstuff下一代重构版本，具体功能需结合代码实现分析。",
-    "what_it_does": "由于缺乏官方README与简介，该项目目前主要特征为使用C语言开发的开源仓库。基于仓库名推测，它可能是Kstuff项目的一个下一代版本（-ng通常代表next generation）或重构分支，旨在提供C语言层面的功能优化或全新实现。适合C语言开发者进行代码审计或寻找替代方案。",
-    "highlights": [
-      "C语言原生开发",
-      "下一代或重构版本",
-      "源码结构待社区解读"
-    ],
-    "tags": [
-      "C语言",
-      "开源项目",
-      "重构开发"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-02T03:03:35.921916+00:00"
-  },
-  "stonemillkeystone33/nsp-box-emulator-x64": {
-    "one_liner": "NSP Box的Windows x64独立便携版发行包，无后台驻留服务。",
-    "what_it_does": "这是一个针对Windows 10/11 x64系统的NSP Box独立发行包，主打“即开即用”与离线操作。它预配置了运行时依赖（如Visual C++库），支持多屏高DPI显示，且去除了繁琐的后台服务与遥测代码。适合需要纯净、快速部署且不希望被后台进程干扰的桌面用户。",
-    "highlights": [
-      "无后台服务纯净运行",
-      "内置运行时依赖免安装",
-      "支持高DPI多屏适配"
-    ],
-    "tags": [
-      "Windows工具",
-      "便携式软件",
-      "系统优化"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-02T03:03:35.921916+00:00"
-  },
-  "oatraven/pro-tools-audio-x64": {
-    "one_liner": "Pro Tools Audio的Windows x64独立便携版，支持离线纯净运行。",
-    "what_it_does": "这是Pro Tools Audio在Windows 10/11 x64环境下的独立便携工作区。它通过打包运行时依赖和移除侵入性后台服务，实现了快速的离线部署。支持本地配置文件管理与高DPI多显示器显示，适合需要在不修改系统注册表的前提下快速使用或演示音频工具的用户。",
-    "highlights": [
-      "独立便携工作区部署",
-      "零遥测无后台干扰",
-      "多屏高分辨率支持"
-    ],
-    "tags": [
-      "音频工具",
-      "Windows便携包",
-      "离线应用"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-02T03:03:35.921916+00:00"
-  },
-  "wespreadjam/openaeo": {
-    "one_liner": "开源AEO工具，优化产品在ChatGPT等AI模型中的推荐表现与可见度。",
-    "what_it_does": "该项目旨在帮助创始人和产品经理解决“AI推荐盲区”，通过一套免费的AEO（AI引擎优化）审计流程，自动扫描产品在不同大模型（如ChatGPT、Claude等）中的回答准确率、提及率及声量份额。它无需API Key或付费仪表盘，提供从模拟提问到准确率校验的完整闭环工具，适合关注AI流量获取的企业。",
-    "highlights": [
-      "多AI模型全链路审计",
-      "免费开源无需API Key",
-      "提供AI回答准确率校验"
-    ],
-    "tags": [
-      "AI营销",
-      "搜索引擎优化",
-      "开源工具"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-02T03:03:35.921916+00:00"
-  },
-  "attilahuff/roblox-executor-x64": {
-    "one_liner": "Roblox 游戏自动化挂机与可视化辅助工具套件",
-    "what_it_does": "该工具专为 Windows 64 位 Roblox 客户端设计，提供自动刷怪、任务路由和实体雷达（ESP）等游戏辅助功能。它允许用户通过可视化界面配置自动化脚本，适合希望在游戏中实现自动化操作或视觉增强功能的玩家使用。",
-    "highlights": [
-      "支持低延迟自动挂机与任务自动路由",
-      "提供可定制的实体雷达（ESP）与传送点功能",
-      "兼容主流 Roblox 执行器（如 Solara, Synapse Z 等）"
-    ],
-    "tags": [
-      "游戏辅助",
-      "自动化脚本",
-      "Roblox",
-      "Windows 工具"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-02T03:03:42.285398+00:00"
-  },
-  "antfu/img-auto-parallax": {
-    "one_liner": "基于 WebGPU 的本地图片视差特效 Web 组件",
-    "what_it_does": "这是一个即插即用的 Web 组件，利用 WebGPU 技术在设备端为普通图片添加深度和视差效果，无需上传数据。开发者只需简单替换 img 标签即可让静态图片动起来，适合追求高性能、隐私安全的网页视觉效果场景。",
-    "highlights": [
-      "纯本地运行，无需服务器处理，保护隐私",
-      "基于 WebGPU 技术，渲染性能极高",
-      "支持设备陀螺仪交互，视差效果自然流畅"
-    ],
-    "tags": [
-      "Web 组件",
-      "WebGPU",
-      "前端特效",
-      "TypeScript"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-02T03:03:42.285398+00:00"
-  },
-  "egretprairie62787/solana-bot-cli": {
-    "one_liner": "Solana 链高频交易自动化与策略终端工具",
-    "what_it_does": "这是一个面向 Windows 的高频执行终端，支持 Solana 链上的 MEV 套利、动态优先级费用调整和自动化止损止盈。它提供本地加密密钥存储和模拟交易模式，适合需要执行复杂链上交易策略的量化交易者。",
-    "highlights": [
-      "支持 Jito/MEV 捆绑提交与三明治攻击防护",
-      "本地 AES-256 加密存储私钥，安全性高",
-      "提供模拟交易模式，可先测试后实盘"
-    ],
-    "tags": [
-      "加密货币",
-      "高频交易",
-      "Solana",
-      "自动化交易"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-02T03:03:42.285398+00:00"
-  },
-  "readmet3xt-lab/foxhound": {
-    "one_liner": "Xbox Series 游戏在 Windows PC 上的兼容运行层",
-    "what_it_does": "该项目是一个兼容性层，能将 Xbox Series 主机的游戏（GDK 可执行文件）原生运行在 Windows PC 上。它通过转换 Direct3D 12 和 GPU 着色器，并模拟主机内存及输入 API，让 PC 用户无需主机即可体验特定 Xbox 游戏。",
-    "highlights": [
-      "专为 NVIDIA RTX 显卡优化，支持 DLSS 超分和补帧",
-      "原生 2560x1440 分辨率运行，减少场景切换卡顿",
-      "无需构建工具，提供开箱即用的启动器程序"
-    ],
-    "tags": [
-      "游戏兼容",
-      "Xbox",
-      "Direct3D 12",
-      "Rust"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-02T03:03:42.285398+00:00"
-  },
-  "sol1560/captae": {
-    "one_liner": "跨平台本地媒体下载与管理及 AI 素材库工具",
-    "what_it_does": "这是一款支持 macOS、Windows 和 Linux 的本地媒体下载工具，支持 YouTube、B 站等平台视频及直播录制。它内置可搜索的媒体库，支持语音转文字，并通过 MCP 协议允许 AI 助手（如 Claude）直接调用其下载和转写功能。",
-    "highlights": [
-      "支持本地语音转文字（faster-whisper），不上传隐私",
-      "提供 MCP 服务器，可被 AI 助手调用进行素材处理",
-      "强大的媒体库管理，支持按字幕搜索及自动分类标签"
-    ],
-    "tags": [
-      "媒体下载",
-      "视频管理",
-      "AI 辅助",
-      "跨平台工具"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-02T03:03:42.285398+00:00"
-  },
-  "beautifulrem/tdl-next": {
-    "one_liner": "基于 Rust 编写的高速、支持断点续传的 Telegram 媒体下载与上传工具",
-    "what_it_does": "该工具解决了 Telegram 大文件传输不稳定且难以批量管理的问题，提供命令行和全屏 TUI 两种界面，支持并行传输、流式播放及加密存储密钥。适合需要高效管理 Telegram 媒体库的技术用户和自动化脚本开发者。",
-    "highlights": [
-      "Rust 重写引擎，多数据中心并行传输",
-      "基于 SQLite 的块级断点续传，崩溃后可精确恢复",
-      "支持本地流式播放媒体，无需完整下载即可观看",
-      "密钥使用 Argon2id 加密存储，不与数据库明文混放"
-    ],
-    "tags": [
-      "Rust",
-      "Telegram",
-      "命令行工具",
-      "媒体下载"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-02T03:03:46.938225+00:00"
-  },
-  "xcl-dev/xcl": {
-    "one_liner": "让 Windows PC 原生运行 Xbox Series 游戏的兼容性层",
-    "what_it_does": "通过重新实现主机系统库并将 GPU 着色器重编译为 DXIL，让用户无需 CPU 模拟即可在 PC 上运行 Xbox Series 独占游戏。适合拥有未加密游戏文件且希望在 PC 上体验主机 3A 大作的硬核玩家。",
-    "highlights": [
-      "无 CPU 模拟，x64 代码原生运行",
-      "RDNA2 着色器自动重编译为 PC 可用的 DXIL",
-      "独立实现 kernelx.dll 等缺失的系统库",
-      "支持 Minecraft、Unicorn Overlord 等多款游戏可玩"
-    ],
-    "tags": [
-      "游戏兼容",
-      "Windows",
-      "Xbox",
-      "系统模拟"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-02T03:03:46.938225+00:00"
-  },
-  "4lwayz/portwatch-vi": {
-    "one_liner": "追踪 GTA VI PC 移植与模拟社区进展的实时仪表盘",
-    "what_it_does": "该项目通过自动爬虫每 3 小时刷新数据，汇总社区将 GTA VI 移植到 PC 的尝试并生成可视化进度条。适合关注游戏技术破解、移植进展及想要了解相关工具链的玩家和技术爱好者。",
-    "highlights": [
-      "GitHub Pages 静态站点，支持 IndexNow 搜索推送",
-      "每 3 小时自动刷新社区移植项目数据",
-      "提供各项目的里程碑进度条与阻塞问题列表",
-      "仅追踪信息，不托管任何泄露游戏文件或密钥"
-    ],
-    "tags": [
-      "GTA VI",
-      "游戏移植",
-      "数据追踪",
-      "GitHub Pages"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-02T03:03:46.938225+00:00"
-  },
   "wrong-nebula/forma": {
     "one_liner": "专为AI代理设计的纯Rust轻量化3D建模引擎",
     "what_it_does": "该工具旨在取代笨重的Blender无头环境，通过极小的体积和极高的执行效率解决AI代理在生成3D模型时的资源占用和延迟痛点。它提供声明式管道语言、精确的布尔运算和MCP服务器支持，非常适合需要快速调用3D建模能力的自动化工作流或智能体开发。",
@@ -2085,5 +1840,280 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-08T11:00:33.138017+00:00"
+  },
+  "ritonchain/awesome-claude-trading": {
+    "one_liner": "基于Claude AI的系统化交易学习地图与开源策略代码包",
+    "what_it_does": "为量化交易新手和开发者提供从基础概念到实盘风控的完整学习路径，包含44种策略解读及13个可运行的Python回测代码。特别整合了Claude AI的工作流提示词，帮助使用者利用大模型辅助编写策略、进行回测分析及风险管控。",
+    "highlights": [
+      "提供30天量化学习地图及检查点",
+      "内置13个无前瞻偏差的Python回测示例",
+      "集成Claude AI提示词库与MCP工作流"
+    ],
+    "tags": [
+      "量化交易",
+      "AI辅助开发",
+      "学习资源"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-09T11:37:14.230325+00:00"
+  },
+  "hindsightai/hindsight": {
+    "one_liner": "让AI智能体具备长期记忆与自我学习能力的内存系统",
+    "what_it_does": "解决传统RAG仅能回忆对话历史的问题，Hindsight通过“保留-回忆-反思”机制帮助智能体随时间积累经验并自我进化。它提供了优于知识图谱的长期记忆性能，适合需要构建具有持续学习能力的长期运行智能体系统的开发者。",
+    "highlights": [
+      "超越RAG的长期记忆学习机制",
+      "提供嵌入式Python库及MCP服务器集成",
+      "MIT开源协议且支持多种客户端接入"
+    ],
+    "tags": [
+      "智能体记忆",
+      "长期记忆系统",
+      "AI基础设施"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-09T11:37:14.230325+00:00"
+  },
+  "qwinkletee/fastsh": {
+    "one_liner": "Windows下加速AI编码智能体运行的原生Rust命令引擎",
+    "what_it_does": "针对AI智能体在Windows上执行命令缓慢的痛点，通过单一驻留进程替代每次调用新建Shell的方式，消除进程启动延迟和管道挂起问题。内置59种常用开发工具且支持64MB内存缓存，使Windows下的AI编码速度接近Linux体验。",
+    "highlights": [
+      "消除Windows Shell启动与管道等待延迟",
+      "Rust编写单文件.exe无需依赖环境",
+      "内置rg/jq/awk等工具支持实时缓存"
+    ],
+    "tags": [
+      "开发工具",
+      "性能优化",
+      "Windows系统工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-09T11:37:14.230325+00:00"
+  },
+  "shengshu-ai/vidu-s3": {
+    "one_liner": "支持实时交互、视频编辑及代码驱动游戏的开源视频模型",
+    "what_it_does": "提供基于文本提示或参考图像对实时摄像头流或录制视频进行改写的实时1080p视频编辑能力。同时支持数字人 Avatar 的唇形同步与身体动作驱动，适用于构建实时互动视频应用或代码驱动的游戏场景，支持多张消费级GPU部署。",
+    "highlights": [
+      "实时1080p视频流编辑与数字人驱动",
+      "支持Pro与Mini两种骨干网络及精调器",
+      "提供推理代码、浏览器客户端及服务端"
+    ],
+    "tags": [
+      "视频生成",
+      "实时交互",
+      "数字人技术"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-09T11:37:14.230325+00:00"
+  },
+  "bunnymarcus/nano-banana-3-api": {
+    "one_liner": "调用Gemini Nano Banana系列图像模型的Python/Node客户端",
+    "what_it_does": "封装了Runblob托管的Nano Banana系列API，允许开发者通过简单的Python或Node.js脚本进行文生图、图像编辑及多图合成。支持输出透明PNG、SVG及8K分辨率，提供按量计费模式，方便快速集成高质量图像生成能力。",
+    "highlights": [
+      "支持Nano Banana 3/Pro/2.1多版本切换",
+      "支持透明背景、SVG输出及8K分辨率",
+      "提供Python、Node.js及cURL完整示例"
+    ],
+    "tags": [
+      "图像生成",
+      "API客户端",
+      "多模态开发"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-09T11:37:14.230325+00:00"
+  },
+  "purpledoubled/locally-uncensored": {
+    "one_liner": "无需Docker的本地一体化AI桌面工作台",
+    "what_it_does": "专为不想折腾终端和配置文件的用户设计，支持聊天、图像视频生成及代码代理功能。所有模型本地运行，保护隐私，仅占用少量内存，也可选配云端加速，适合追求隐私和便捷的全民AI用户。",
+    "highlights": [
+      "纯本地运行，零配置零终端依赖",
+      "支持多模态生成与代码智能体",
+      "提供多平台安装包及可选云端服务"
+    ],
+    "tags": [
+      "本地AI",
+      "桌面应用",
+      "多模态生成",
+      "代码代理"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-09T11:37:24.833695+00:00"
+  },
+  "langbot-app/langbot": {
+    "one_liner": "多平台AI聊天机器人生产级开发框架",
+    "what_it_does": "解决快速在Slack、微信、Telegram等平台构建和部署AI代理机器人的痛点。提供可视化工作流编排、知识库接入及完善的监控限流机制，适合需要构建企业级或高可用性聊天机器人的开发者与团队。",
+    "highlights": [
+      "支持几乎所有主流IM与协作平台",
+      "内置RAG知识库及多模态支持",
+      "提供可视化画布编排固定工作流"
+    ],
+    "tags": [
+      "多平台集成",
+      "智能机器人",
+      "生产级开发",
+      "工作流编排"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-09T11:37:24.833695+00:00"
+  },
+  "ethanplusai/sellbird": {
+    "one_liner": "嵌入现有AI助手的开源获客冷邮件系统",
+    "what_it_does": "专为销售和业务拓展设计，利用现有Claude或ChatGPT订阅，自动查找目标客户、验证邮箱并撰写个性化冷邮件。默认需人工审批发送，确保安全性，适合自由职业者、B2B销售团队寻找线索并自动跟进回复。",
+    "highlights": [
+      "深度集成Claude Code或Codex等智能体",
+      "自动化查找客户并验证邮箱准确性",
+      "人工审核机制保障冷邮件安全合规"
+    ],
+    "tags": [
+      "自动化营销",
+      "销售获客",
+      "冷邮件发送",
+      "开源工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-09T11:37:24.833695+00:00"
+  },
+  "xiaomingx/ai-money-maker-handbook": {
+    "one_liner": "AI副业赚钱案例与工具避坑指南大全",
+    "what_it_does": "系统收集并整理了利用AI技术赚取额外收入的真实案例与实操经验。提供从内容创作引流到工具变现的多路径指南及避坑策略，适合希望探索AI副业、提升收入的独立开发者、自媒体人及创业者参考。",
+    "highlights": [
+      "提供内容引流与卖工具的变现策略",
+      "包含大量真实可操作的副业项目案例",
+      "附赠创投财务及出海独立开发资源"
+    ],
+    "tags": [
+      "副业变现",
+      "AI赚钱指南",
+      "开源资讯",
+      "实操案例"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-09T11:37:24.833695+00:00"
+  },
+  "mksglu/context-mode": {
+    "one_liner": "大幅压缩编码代理上下文窗口的本地插件",
+    "what_it_does": "解决AI编码助手因工具输出过多导致上下文溢出和注意力涣散的问题。在本地使用SQLite建立索引搜索机制，精准喂送数据给代理，减少99%的字节消耗，且数据不上云，适用于各类AI编码助手及重度编程场景。",
+    "highlights": [
+      "支持包括Claude Code在内11款主流代理",
+      "通过沙箱与数据库技术极致压缩上下文",
+      "纯本地运行，确保隐私且完全免费"
+    ],
+    "tags": [
+      "AI编程助手",
+      "上下文优化",
+      "本地插件",
+      "性能提升"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-09T11:37:24.833695+00:00"
+  },
+  "tt-a1i/archify": {
+    "one_liner": "将想法或代码库转化为交互式图表或视频演示的AI代理工具。",
+    "what_it_does": "解决复杂概念可视化难的问题。它将任何计划、想法或代码库转化为可交互的HTML图表或单页解答，支持10种图表类型。还能生成1080p视频故事和PR解读，适合开发者、团队进行架构诊断、知识分享及演示汇报。",
+    "highlights": [
+      "一键生成10种交互式图表与单页可视化答案",
+      "支持生成1080p故事视频与PR/MR代码走查",
+      "无缝集成Claude Code、Cursor等主流AI代理环境"
+    ],
+    "tags": [
+      "数据可视化",
+      "AI代理技能",
+      "架构分析"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-09T11:37:29.946915+00:00"
+  },
+  "asymptote-labs/agent-beacon": {
+    "one_liner": "跨平台AI编码代理的记忆层，将工作流转化为可复用知识。",
+    "what_it_does": "解决AI代理“失忆”痛点，它跨Claude、Cursor等20多个工具捕获会话历史，提取调试模式和修正方案转化为可复用知识。支持通过MCP协议共享代理记忆，让开发者实现跨工具的知识沉淀与积累，避免重复学习。",
+    "highlights": [
+      "跨20+主流编码工具统一捕获与管理会话历史",
+      "自动提取调试模式与纠正方法转化为可复用知识",
+      "本地优先设计，数据持久化且无平台锁定限制"
+    ],
+    "tags": [
+      "AI记忆系统",
+      "MCP协议",
+      "开发者工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-09T11:37:29.946915+00:00"
+  },
+  "nightly-labs/openbot": {
+    "one_liner": "本地优先的桌面AI代理工作站，支持多Agent协作管理。",
+    "what_it_does": "为开发者提供本地桌面级的AI代理集中管理环境。支持同时运行Codex、Claude、Grok等多个AI代理，并提供独立工作区、任务队列、文件共享及代理间通信功能，适合需要多AI协同、高并发任务处理的重度开发场景。",
+    "highlights": [
+      "多AI代理独立工作区并行运行与任务队列管理",
+      "内置浏览器控制与代理间(Agent-to-Agent)通信",
+      "本地优先架构，支持Ollama等本地模型服务检测"
+    ],
+    "tags": [
+      "桌面应用",
+      "多Agent协作",
+      "本地优先"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-09T11:37:29.946915+00:00"
+  },
+  "4lwayz/portwatch-vi": {
+    "one_liner": "追踪GTA VI移植至PC社区努力进度的GitHub Pages站点。",
+    "what_it_does": "专门追踪社区将GTA VI（Xbox版）重编译、模拟或移植到PC的所有严肃努力。通过“侦察兵”机制每3小时自动更新进度数据，以进度条、里程碑阶梯、资源工具集等直观展示各项目的阻塞点与成果，不托管任何泄露文件。",
+    "highlights": [
+      "每3小时自动刷新各移植项目的进度与阻塞点数据",
+      "提供项目里程碑阶梯与底层基础资源工具集清单",
+      "纯静态站设计，支持IndexNow推送与搜索引擎SEO"
+    ],
+    "tags": [
+      "游戏移植",
+      "进度追踪",
+      "开源社区"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-09T11:37:29.946915+00:00"
+  },
+  "microsoft/freehand": {
+    "one_liner": "极简AI代理运行时，将决策权完全交给大模型自身。",
+    "what_it_does": "专为前沿大模型设计的轻量级代理框架。仅提供约200字系统提示词、单一bash工具及模型自主管理的上下文，省去了传统框架的繁琐预设工作流。在前沿模型测试中，它比主流框架跑得更快、更便宜、得分更高，适合追求极致效率的开发者。",
+    "highlights": [
+      "极简设计，仅提供单bash工具与约200字提示词",
+      "大模型自主管理上下文，避免弱模型预设工作流拖累",
+      "在前沿模型测试中性能、成本与速度全面优于主流框架"
+    ],
+    "tags": [
+      "AI代理框架",
+      "微软开源",
+      "性能优化"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-09T11:37:29.946915+00:00"
   }
 }
