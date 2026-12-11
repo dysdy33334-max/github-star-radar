@@ -1,296 +1,4 @@
 {
-  "wrong-nebula/forma": {
-    "one_liner": "专为AI代理设计的纯Rust轻量化3D建模引擎",
-    "what_it_does": "该工具旨在取代笨重的Blender无头环境，通过极小的体积和极高的执行效率解决AI代理在生成3D模型时的资源占用和延迟痛点。它提供声明式管道语言、精确的布尔运算和MCP服务器支持，非常适合需要快速调用3D建模能力的自动化工作流或智能体开发。",
-    "highlights": [
-      "体积仅约1.7MB，比Blender小530倍",
-      "启动与评估速度比传统方案快约77倍",
-      "内置MCP服务器，原生适配AI代理交互"
-    ],
-    "tags": [
-      "Rust",
-      "3D建模",
-      "AI代理",
-      "MCP"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-04T01:11:42.041752+00:00"
-  },
-  "mxhm11cr/wsm": {
-    "one_liner": "在Windows桌面直接运行macOS应用的原生子系统",
-    "what_it_does": "WSM旨在让Windows用户无需安装虚拟机即可运行macOS应用，解决了跨平台使用Mac特有软件的环境配置难题。它通过后台虚拟化运行时将Mac应用以独立窗口形式集成到Windows任务栏和系统中，支持共享剪贴板和GPU加速，适合需要在Windows下体验Safari等Mac应用的场景。",
-    "highlights": [
-      "将macOS应用无缝集成到Windows任务栏",
-      "支持GPU加速以提供Metal图形支持",
-      "空闲时自动暂停运行时以降低资源占用"
-    ],
-    "tags": [
-      "跨平台",
-      "macOS",
-      "Windows",
-      "虚拟化"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-04T01:11:42.041752+00:00"
-  },
-  "paipiange/uncensored-nsfw-ai-zh": {
-    "one_liner": "多语言无审查AI图像视频工具导航与教程库",
-    "what_it_does": "该项目为创作者和开发者提供了一份涵盖54款无审查AI工具的导航指南，解决了寻找高质量、无限制AI创作资源及本地部署教程的信息碎片化痛点。它支持八种语言切换，包含8款主流模型的保姆级教程，适合需要快速上手AI绘画或视频生成的用户。",
-    "highlights": [
-      "收录54款无审查工具及8款模型教程",
-      "支持八国语言切换及阿拉伯语RTL布局",
-      "纯静态零依赖，支持30秒内自部署上线"
-    ],
-    "tags": [
-      "AI工具",
-      "多语言",
-      "资源导航",
-      "开源"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-04T01:11:42.041752+00:00"
-  },
-  "luka0x12/lyra": {
-    "one_liner": "单卡低显存环境下从零训练的小型LLM全流程示例",
-    "what_it_does": "Lyra展示了如何在消费级显卡（RTX 3060 Ti）上从零开始训练一个3.26亿参数的大语言模型，解决了初学者在硬件受限情况下难以体验完整LLM训练流程的问题。它提供了从预训练、监督微调到现场推理的完整代码，非常适合学生或独立开发者学习大模型开发细节。",
-    "highlights": [
-      "仅需单张8GB显存显卡即可完成全流程",
-      "包含完整的预训练与SFT微调代码管道",
-      "提供终端聊天界面及HuggingFace权重"
-    ],
-    "tags": [
-      "Python",
-      "LLM",
-      "机器学习",
-      "小模型"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-04T01:11:42.041752+00:00"
-  },
-  "kenzamn/lily": {
-    "one_liner": "基于HTML的前端项目或模板（具体功能未知）",
-    "what_it_does": "由于缺乏官方简介和详细文档，该项目推测为一个基于HTML构建的Web前端应用或页面模板。它主要解决静态页面的展示或基础交互需求，适合需要快速搭建简单Web页面的开发者或作为前端练习的示例。",
-    "highlights": [
-      "纯HTML实现，技术栈轻量",
-      "无明确业务描述，推测为通用前端模板",
-      "源码开源，便于二次开发或参考"
-    ],
-    "tags": [
-      "HTML",
-      "Web前端",
-      "开源"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-04T01:11:42.041752+00:00"
-  },
-  "gta-vi-port-download/.github": {
-    "one_liner": "疑似用于传播《GTA 6》非官方资源的违规页面",
-    "what_it_does": "该仓库内容伪装成游戏安装指引，提供密码解压说明并包含大量宣传文本。其实际目的是诱导用户下载可能含有恶意代码或侵权内容的文件，并非正规的技术开源项目。",
-    "highlights": [
-      "包含可疑的下载引导与密码验证",
-      "内容涉及未发布游戏的非官方资源",
-      "高风险，可能违反服务条款或包含恶意软件"
-    ],
-    "tags": [
-      "疑似诈骗/病毒",
-      "游戏资源",
-      "高风险"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-04T01:11:51.456929+00:00"
-  },
-  "minimax-ai/minimax-m4": {
-    "one_liner": "MiniMax 推出的大规模开源多模态 MoE 模型",
-    "what_it_does": "这是一个拥有 2.74 万亿总参数的混合专家（MoE）大模型，支持 100 万 token 上下文窗口。它针对硬件极限进行了模型-系统协同设计，并引入稀疏注意力机制以优化推理效率，适合需要高性能开源基础模型的研究者和开发者。",
-    "highlights": [
-      "2.74T 参数规模的开源权重模型",
-      "支持 1M 长上下文窗口",
-      "针对加速器优化的高推理吞吐量"
-    ],
-    "tags": [
-      "大语言模型",
-      "多模态",
-      "MoE架构"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-04T01:11:51.456929+00:00"
-  },
-  "rx-003/g1-multiline-research": {
-    "one_liner": "Google One 多商品订阅链路的技术研究与排错笔记",
-    "what_it_does": "该项目整理了 Google Play 多商品订阅（基础+附加项）的链路研究过程，提供了可执行的 AI 操作手册和详细的踩坑清单。主要帮助开发者或研究人员理解订阅生效机制及故障排查，仅适用于合规的个人账号研究。",
-    "highlights": [
-      "包含 AI 可执行的操作手册",
-      "详细的故障现象与根因对照表",
-      "明确强调仅限合规使用场景"
-    ],
-    "tags": [
-      "技术文档",
-      "API研究",
-      "订阅系统"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-04T01:11:51.456929+00:00"
-  },
-  "lobomfz/victory-xmem": {
-    "one_liner": "在 Linux/AMD GPU 上运行 VIctory 游戏的补丁工具",
-    "what_it_does": "这是一个针对 AMD 显卡的 Linux 游戏运行环境项目，通过修补 RADV 驱动将游戏内存直接映射到 GPU，避免每帧数据拷贝。它提供了自动化脚本用于构建环境和运行游戏，适合拥有合法游戏副本的 Linux 技术用户。",
-    "highlights": [
-      "支持 AMD GPU 的内存直连优化",
-      "自动化构建与运行脚本",
-      "基于 Proton/Wine 的跨平台运行方案"
-    ],
-    "tags": [
-      "Linux游戏",
-      "AMD驱动",
-      "性能优化"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-04T01:11:51.456929+00:00"
-  },
-  "gokayfem/glsl-studies": {
-    "one_liner": "基于 GLSL 的 454 个程序化图形着色器研究集合",
-    "what_it_does": "该项目收录了 454 个针对 WebGL2 的 GLSL 着色器示例，涵盖布料、毛发、地形、体积渲染等多种程序化图形技术。每个案例均包含源码和渲染预览，是图形编程学习和参考的高质量资源库。",
-    "highlights": [
-      "454 个分类清晰的 GLSL 研究案例",
-      "覆盖从基础材质到复杂光学的广泛主题",
-      "提供源码与预览，便于学习与复现"
-    ],
-    "tags": [
-      "图形编程",
-      "着色器",
-      "WebGL2"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-04T01:11:51.456929+00:00"
-  },
-  "zizc3/vi-patch": {
-    "one_liner": "PS5版《GTA VI》游戏补丁包，用于解锁帧率与修复Bug",
-    "what_it_does": "该工具针对PlayStation 5平台上的《侠盗猎车手6》提供一系列实用补丁。核心功能包括解锁60/120帧率、降低渲染分辨率以换取流畅度、修复天气系统Bug以及支持超宽屏显示。适合希望提升PS5版GTA6画面表现或解决游戏Bug的玩家使用。",
-    "highlights": [
-      "支持解锁60/120FPS及调整分辨率",
-      "修复天气系统卡死Bug",
-      "支持PS5 Pro专属优化预设"
-    ],
-    "tags": [
-      "游戏破解",
-      "PS5",
-      "补丁工具"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-04T01:11:56.471349+00:00"
-  },
-  "jiwoochris/artex-global": {
-    "one_liner": "基于LLM多智能体的自主渗透测试框架全球版",
-    "what_it_does": "这是一个由大型语言模型驱动的多智能体自动渗透测试系统，后端使用Go，前端使用Next.js。它支持从侦察到数据提取的自动化攻击流程，主要用于防御方理解AI攻击手段及构建检测能力。支持多语言界面，仅限授权环境下的防御性使用。",
-    "highlights": [
-      "LLM多智能体自主渗透测试",
-      "支持多语言界面及报告生成",
-      "Go后端结合Next.js前端架构"
-    ],
-    "tags": [
-      "安全测试",
-      "LLM应用",
-      "渗透测试"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-04T01:11:56.471349+00:00"
-  },
-  "hut-hzf/ung220z-tool": {
-    "one_liner": "光猫凭据一键提取与多厂商适配工具箱",
-    "what_it_does": "针对UNG220Z光猫及中兴、华为等多厂商设备，通过Telnet通道直接读取配置库，帮助用户找回遗忘的管理密码或进行安全自查。具备固件指纹识别能力，能自动分发至对应引擎处理，支持Windows、Linux及Android平台运行。",
-    "highlights": [
-      "支持多品牌光猫自动识别",
-      "Telnet直连提取实时有效凭据",
-      "跨平台支持含Android Termux"
-    ],
-    "tags": [
-      "网络工具",
-      "光猫管理",
-      "凭据提取"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-04T01:11:56.471349+00:00"
-  },
-  "krisgfx9/wireless-device-battery-monitor": {
-    "one_liner": "Windows任务栏无线设备电量监控轻量级应用",
-    "what_it_does": "在Windows 10/11任务栏直接显示鼠标、键盘、耳机及手柄等无线设备的电量。无需安装厂商软件即可查询大多数品牌设备，体积仅350KB且占用内存极低。支持Logitech、Razer、PS5、Xbox等多品牌设备。",
-    "highlights": [
-      "无需厂商软件直接读电量",
-      "支持Logitech/Razer/PS等品牌",
-      "轻量级仅占用2MB内存"
-    ],
-    "tags": [
-      "系统工具",
-      "Windows",
-      "硬件监控"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-04T01:11:56.471349+00:00"
-  },
-  "pithings/unkernel": {
-    "one_liner": "编译为WebAssembly的真实Linux内核",
-    "what_it_does": "将真实Linux内核编译为Wasm模块，在浏览器中1秒内启动Shell。它不是模拟内核行为，而是编译后的原生代码，支持运行未修改的aarch64二进制文件。用户可在本地获得具备完整文件系统、网络和持久化磁盘的Linux环境。",
-    "highlights": [
-      "真实内核编译为Wasm非模拟",
-      "1秒内启动Alpine Shell",
-      "支持运行未修改的arm64程序"
-    ],
-    "tags": [
-      "操作系统",
-      "WebAssembly",
-      "内核技术"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-04T01:11:56.471349+00:00"
-  },
-  "jakeschincariol/replica-skill": {
-    "one_liner": "让Claude通过11个技能逆向重建App功能并修复用户痛点的工具",
-    "what_it_does": "解决开发者克隆竞品应用功能的痛点，通过逆向工程、重建、测试和修复等11个技能实现功能级克隆而非代码级复制。适合独立开发者和创业者快速构建可销售的应用产品。",
-    "highlights": [
-      "11个Claude技能：逆向、重建、测试、修复、品牌化",
-      "无需API Key或注册，纯Python 3.8+即可运行",
-      "Clean-room式功能重建，避免直接复制代码或内容"
-    ],
-    "tags": [
-      "AI Agent",
-      "开发工具",
-      "逆向工程"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-04T01:12:03.542837+00:00"
-  },
   "sarvarbekabdupattoyev/dictator-win": {
     "one_liner": "Windows 版 AI 语音助手，支持跨应用打字及Telegram代理控制。",
     "what_it_does": "解决 Windows 用户需要高效语音输入和自动化办公的痛点。它运行一个 AI Agent，能听懂你的语音并将其转换为文字输入到任意应用中，还能根据授权通过 Telegram 代理执行任务和控制电脑。适合需要多模态交互、语音优先工作流的开发者及办公人群。",
@@ -2372,5 +2080,275 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-10T14:34:36.082638+00:00"
+  },
+  "51bodila/all-uncensored-ai": {
+    "one_liner": "本地部署无限制AI助手的一键自动化工具",
+    "what_it_does": "解决云端AI审查严格且侵犯隐私的痛点，通过一条命令自动检测本地硬件（GPU/RAM），智能匹配并安装最适合的Ollama无限制模型。适合追求离线隐私、希望获得无过滤回复且不想手动配置模型参数的用户。",
+    "highlights": [
+      "自动探测硬件并选择最优模型",
+      "本地离线运行保护隐私",
+      "自动调整上下文长度防遗忘"
+    ],
+    "tags": [
+      "本地大模型",
+      "无限制AI",
+      "自动化部署"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:19:26.306722+00:00"
+  },
+  "qwenlm/qwen-svg": {
+    "one_liner": "利用统一代码表示生成视觉、语言和音频的多模态技术",
+    "what_it_does": "旨在解决多模态数据语义对齐难题，提出用SVG代码统一表达图像、文本和声音。通过代码绘制图形、布局文字及合成音频，实现单一文件渲染完整视听场景。适合研究多模态表征及希望探索代码驱动多媒体生成的场景。",
+    "highlights": [
+      "SVG代码统一表示三种模态",
+      "可解释的隐式语义桥接",
+      "单文件实现视听同步渲染"
+    ],
+    "tags": [
+      "多模态",
+      "视觉生成",
+      "音频合成"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:19:26.306722+00:00"
+  },
+  "anshpay/simbox": {
+    "one_liner": "在Linux上高速运行苹果生态系统模拟器",
+    "what_it_does": "解决在Linux开发Apple应用依赖Mac硬件的痛点，无需macOS虚拟机即可运行iOS/iPadOS等模拟器和SwiftUI构建。通过KVM和虚拟GPU加速，实现原生级速度，适合无Mac设备的跨平台开发团队。",
+    "highlights": [
+      "零VM架构运行苹果系统",
+      "免Mac进行SwiftUI开发",
+      "即时唤醒KVM降低延迟"
+    ],
+    "tags": [
+      "Linux开发",
+      "苹果生态",
+      "应用模拟器"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:19:26.306722+00:00"
+  },
+  "ritonchain/awesome-free-ai-apis": {
+    "one_liner": "汇总各类免费AI接口的权威使用指南",
+    "what_it_does": "解决开发者寻找免费AI API难且易过期的痛点，收录89家服务商和458个免费模型，提供API端点、额度限制及可直接复制的代码示例。适合希望零成本接入AI能力或为项目配置备用路由的开发者。",
+    "highlights": [
+      "人工验证89家免费服务商",
+      "覆盖458个免费模型",
+      "支持主流开发框架集成"
+    ],
+    "tags": [
+      "免费API",
+      "资源聚合",
+      "开发工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:19:26.306722+00:00"
+  },
+  "dietrichgebert/ponytail": {
+    "one_liner": "提升AI代码生成效率与精度的精简插件",
+    "what_it_does": "模拟极简主义资深开发者的思维模式，强制AI Agent生成最少必要代码。在不牺牲安全性和测试覆盖率的前提下，显著降低Token消耗、成本和耗时。适合使用代码助手团队优化开发成本和效率的场景。",
+    "highlights": [
+      "大幅降低Token消耗",
+      "精简代码保留核心逻辑",
+      "提升测试覆盖率"
+    ],
+    "tags": [
+      "AI编程",
+      "代码优化",
+      "Agent"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:19:26.306722+00:00"
+  },
+  "xtool-org/xtool": {
+    "one_liner": "跨平台 iOS 开发工具，替代 Xcode 在 Linux/Windows 上构建应用",
+    "what_it_does": "解决开发者必须在 macOS 上安装 Xcode 才能开发 iOS 应用的痛点，支持在非 macOS 系统上通过 SwiftPM 构建、签名并部署 iOS 应用。它提供了类似 Xcode 的核心功能，适合希望打破平台限制的 iOS 开发者或需要自动化 CI 流程的团队。",
+    "highlights": [
+      "支持 Linux 和 Windows 环境",
+      "集成 Apple 开发者服务交互",
+      "2.0 版本支持热重载与 macOS 应用编译"
+    ],
+    "tags": [
+      "iOS 开发",
+      "跨平台构建",
+      "Swift 工具链"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:19:31.399804+00:00"
+  },
+  "cloudflare/security-audit-skill": {
+    "one_liner": "代码智能体安全审计技能包，提供多阶段漏洞检测与验证",
+    "what_it_does": "将 AI 编码代理转变为安全审计员，自动扫描整个代码库并在 CI 中审查变更。它采用多阶段工作流，通过隔离代理在沙箱中复现漏洞并独立验证，生成机器可读的报告，适合需要集成自动化安全扫描的 DevSecOps 团队。",
+    "highlights": [
+      "多阶段独立验证机制",
+      "机器可读的审计结果",
+      "支持 CI 流程集成"
+    ],
+    "tags": [
+      "安全审计",
+      "自动化 DevSecOps",
+      "AI 代理技能"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:19:31.399804+00:00"
+  },
+  "kkkkhazix/khazix-skills": {
+    "one_liner": "开源 AI 代理技能合集，包含多模型协作与磁盘分析等实用工具",
+    "what_it_does": "提供一组遵循 Agent Skills 标准的结构化指令集，支持多模型协作、任务分解、磁盘清理及 AI 资讯查询等功能。适合经常使用 Claude Code、Cursor 等 AI 编码助手的开发者，通过加载这些技能增强代理在实际工作中的自动化与协作能力。",
+    "highlights": [
+      "多模型协作指挥",
+      "跨平台磁盘分析清理",
+      "兼容 40+ AI 代理工具"
+    ],
+    "tags": [
+      "AI 代理技能",
+      "开发者效率工具",
+      "开源工作流"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:19:31.399804+00:00"
+  },
+  "weave-os/router": {
+    "one_liner": "AI 模型路由代理，根据请求动态匹配最优模型以降低成本",
+    "what_it_does": "作为 AI 代理系统的前置代理，在 50ms 内根据提示词将请求路由到合适的模型。支持 Anthropic、OpenAI 和 Gemini API，通过智能策略降低 40-70% 的推理成本，适合需要多模型兼容且注重成本控制的应用开发者。",
+    "highlights": [
+      "动态模型选择策略",
+      "显著降低 API 成本",
+      "支持流式与视觉输入"
+    ],
+    "tags": [
+      "AI 模型路由",
+      "成本优化",
+      "API 代理"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:19:31.399804+00:00"
+  },
+  "mervinpraison/praisonai": {
+    "one_liner": "离线运行的开源 Python AI 代理框架，支持本地部署与多平台集成",
+    "what_it_does": "允许用户在自己的计算机上完全离线运行 AI 代理，解决数据隐私和对云端依赖的痛点。提供团队工作流、内存管理、MCP 集成及微调功能，适合银行、保险等受监管行业或希望掌控数据隐私的企业及个人用户。",
+    "highlights": [
+      "完全离线本地运行",
+      "支持 MCP 与多种聊天平台",
+      "面向受监管行业的私有化部署"
+    ],
+    "tags": [
+      "AI 代理框架",
+      "本地部署",
+      "数据隐私安全"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:19:31.399804+00:00"
+  },
+  "pathofbuildingcommunity/pathofbuilding-poe2": {
+    "one_liner": "《流放之路2》专用离线BD规划器，提供全面伤害与防御数值计算。",
+    "what_it_does": "专为《流放之路2》设计的构建规划工具，解决玩家在线索搭配与数值预估上的痛点。它不仅支持技能伤害、DOT、护甲及能量盾的精确计算，还内置了完整的天赋树规划与物品词缀规划功能。适合追求极致数据平衡和深度BD构筑的硬核玩家使用。",
+    "highlights": [
+      "离线计算技能有效DPS与生存能力",
+      "支持天赋树导入与多路径追踪",
+      "覆盖所有技能、辅助宝石及词缀"
+    ],
+    "tags": [
+      "游戏工具",
+      "数据计算",
+      "流放之路"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:19:43.431244+00:00"
+  },
+  "dmtrkovalenko/fframes": {
+    "one_liner": "基于Rust的极速程序化视频渲染框架，支持AI代码生成与实时预览。",
+    "what_it_does": "该框架旨在通过代码生成视频，解决了传统视频渲染速度慢和难以与AI协作的痛点。它允许开发者编写Rust函数来生成SVG树结构，从而渲染出视频画面，并宣称比同类方案快30倍以上。非常适合希望利用AI智能体快速迭代视频创意和技术美术团队使用。",
+    "highlights": [
+      "渲染速度比Remotion快30倍以上",
+      "通过SVG宏实现代码化视频制作",
+      "专为AI代理快速迭代设计"
+    ],
+    "tags": [
+      "视频处理",
+      "Rust",
+      "AI开发"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:19:43.431244+00:00"
+  },
+  "hut-hzf/ung220z-tool": {
+    "one_liner": "光猫设备管理密码找回工具，支持多厂商识别与安全自查。",
+    "what_it_does": "针对中兴、华为、烽火等品牌光猫设计的凭据提取工具，解决因运营商TR-069协议定期轮换密码导致用户无法访问管理界面的问题。工具通过Telnet通道读取配置数据库，一键获取当前的有效密码。适用于需要自行管理宽带配置、迁移设置或进行安全自查的设备拥有者。",
+    "highlights": [
+      "自动识别设备固件家族并分发引擎",
+      "直接读取配置库获取最新有效密码",
+      "跨平台运行，支持Windows及Termux"
+    ],
+    "tags": [
+      "网络运维",
+      "设备管理",
+      "安全工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:19:43.431244+00:00"
+  },
+  "eynnzerr/telemetrycleaner": {
+    "one_liner": "基于Shizuku的安卓隐私清理工具，免Root移除预装系统组件。",
+    "what_it_does": "专为国行安卓设备开发的隐私保护工具，旨在清除预装的SystemHelper等后台静默采集数据的系统组件。它利用Shizuku或Root权限绕过常规限制，实现对运营商预装模块的检测、卸载和恢复。适合关注个人隐私安全、希望深度清理系统冗余服务的极客用户。",
+    "highlights": [
+      "免Root环境下通过Shizuku卸载系统包",
+      "针对国行固件中特定运营商组件优化",
+      "支持组件权限查看与批量管理"
+    ],
+    "tags": [
+      "安卓系统",
+      "隐私保护",
+      "系统工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:19:43.431244+00:00"
+  },
+  "arjun988/blender-skills": {
+    "one_liner": "包含95项技能的Blender AI插件包，通过MCP驱动AI进行全流程制作。",
+    "what_it_does": "这是一组专门针对Blender艺术家的AI技能包，可将Cursor或Claude Code等AI工具转化为资深技术美术团队。它利用MCP技术，让AI自动执行从模型搭建到引擎导出的完整生产流水线。适合希望将AI引入3D内容制作工作流、提升产能的独立开发者和技术美术。",
+    "highlights": [
+      "提供95项涵盖建模与管线的专业技能",
+      "通过MCP协议驱动AI代理执行",
+      "支持多种主流AI代码编辑器集成"
+    ],
+    "tags": [
+      "3D建模",
+      "AI工具",
+      "Blender"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-11T15:19:43.431244+00:00"
   }
 }
