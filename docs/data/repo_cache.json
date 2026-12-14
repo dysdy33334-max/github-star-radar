@@ -1,207 +1,4 @@
 {
-  "larpcity/larp": {
-    "one_liner": "Xbox Series游戏在Windows上原生运行的D3D12兼容层",
-    "what_it_does": "该工具允许用户将Xbox Series平台的3A大作在Windows PC上本地运行，无需模拟器。它通过提供D3D12兼容层解决Xbox独占或优化游戏无法直接移植的痛点，适合拥有游戏文件且追求原生性能的硬核玩家，社区维护活跃并提供了详细的配置指南。",
-    "highlights": [
-      "原生运行而非模拟，性能损耗极低",
-      "社区增强版（CNF Build），支持最新游戏",
-      "提供VRAM预设与NVIDIA优化配置"
-    ],
-    "tags": [
-      "游戏兼容层",
-      "D3D12",
-      "Xbox移植",
-      "Windows"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-07T08:27:47.880666+00:00"
-  },
-  "rindig/icm-architect": {
-    "one_liner": "将工作流程重构为文件夹结构的AI智能体架构设计工具",
-    "what_it_does": "这是一个AI智能体技能，用于将复杂任务或现有代码库重构为“ICM工作区”。它用文件夹层级替代传统的编排代码，通过编号文件夹表示顺序，Markdown文件承载状态，让单一大模型能像多智能体系统一样工作，适合希望简化AI代理架构或整理现有项目结构的开发者。",
-    "highlights": [
-      "开源Agent Skills格式，兼容Claude/Codex等",
-      "以文件夹结构替代代码编排，直观可解释",
-      "支持从现有目录审计重构或从零构建"
-    ],
-    "tags": [
-      "AI智能体",
-      "架构设计",
-      "Python",
-      "工作流管理"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-07T08:27:47.880666+00:00"
-  },
-  "hkuds/game-anything": {
-    "one_liner": "利用AI将任意学科知识转化为互动游戏的学习平台",
-    "what_it_does": "该平台通过“寓教于乐”的方式，帮助用户将复杂的知识点（如算法、音乐理论、法律证据）转化为可交互的游戏场景。用户不仅是在做题，而是在游戏机制中应用知识并即时获得反馈，适合教育者、学生及希望通过实践理解理论的研究者，涵盖AI、物理、生命科学等多领域。",
-    "highlights": [
-      "AI驱动的知识游戏化生成",
-      "覆盖计算机科学、物理、医学等多学科",
-      "强调即时反馈与策略实验，非被动问答"
-    ],
-    "tags": [
-      "教育科技",
-      "游戏化学习",
-      "AI应用",
-      "互动平台"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-07T08:27:47.880666+00:00"
-  },
-  "xikhar/pixelcore": {
-    "one_liner": "零依赖WebGL2引擎驱动的像素艺术生成与渲染技能",
-    "what_it_does": "这是一个供AI智能体使用的技能包，能够根据文字描述或参考图生成带有真实光照、分层结构的像素艺术（包括游戏、动画、海报）。它不依赖贴图，而是通过代码计算光影并自动映射调色板，适合独立开发者、游戏设计师或希望用AI快速产出高质量像素资产的用户。",
-    "highlights": [
-      "零依赖WebGL2引擎，实时计算光照",
-      "从提示词直接生成分层像素场景",
-      "支持无缝循环动画与静态图"
-    ],
-    "tags": [
-      "像素艺术",
-      "WebGL",
-      "AI技能",
-      "游戏开发"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-07T08:27:47.880666+00:00"
-  },
-  "google-deepmind/formal-papers": {
-    "one_liner": "基于Lean 4的机器可验证数学与CS形式化证明库",
-    "what_it_does": "该项目收集了由AI生成的、经过Lean 4内核验证的数学和计算机科学论文形式化证明。它通过PaperLib共享库解决背景理论缺失的问题，允许用户以极低成本验证复杂定理，适合形式化方法研究者、定理证明工具开发者及希望引用已验证理论的软件工程师。",
-    "highlights": [
-      "Lean 4机器检查，无sorry（未证明部分）",
-      "AI自主生成，降低形式化理论门槛",
-      "PaperLib提供可重用的通用定义库"
-    ],
-    "tags": [
-      "形式化验证",
-      "Lean 4",
-      "人工智能",
-      "数学证明"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-07T08:27:47.880666+00:00"
-  },
-  "atomsprout/vphone-windows": {
-    "one_liner": "Windows原生运行完整iOS系统的虚拟iPhone模拟器",
-    "what_it_does": "解决Windows下无法直接体验完整iOS系统的问题，通过QEMU将arm64指令翻译为x86-64执行，利用Vulkan将GPU渲染映射至主机GPU，实现窗口化应用体验。适用于想测试iOS开发、研究虚拟化技术或体验苹果生态的开发者与极客。",
-    "highlights": [
-      "纯Windows原生架构，摆脱对WSL的依赖",
-      "基于QEMU和Vulkan实现高性能图形渲染",
-      "支持现代混合架构CPU的自动核心调度"
-    ],
-    "tags": [
-      "操作系统模拟",
-      "Windows",
-      "虚拟化"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-07T08:27:53.657301+00:00"
-  },
-  "minimax-ai/mflashkv": {
-    "one_liner": "让加速卡直连NVMe SSD的高性能KV存储读写库",
-    "what_it_does": "解决大语言模型推理时KV缓存受限于显存容量的瓶颈，允许GPU和昇腾NPU通过NVMe SSD以4KiB块为单位直接进行读写，绕过CPU内存中转。专为追求极致推理性能和吞吐量的大模型工程场景设计，支持NVIDIA CUDA和Ascend 950双架构。",
-    "highlights": [
-      "支持GPU/加速卡直接读写NVMe SSD",
-      "双后端架构兼容CUDA和Ascend生态",
-      "提供内核模块接管SSD控制器的底层驱动"
-    ],
-    "tags": [
-      "高性能存储",
-      "大模型推理",
-      "底层系统"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-07T08:27:53.657301+00:00"
-  },
-  "jesdga95/basalt": {
-    "one_liner": "针对英伟达Blackwell显卡优化的本地LLM推理引擎",
-    "what_it_does": "解决新一代Blackwell显卡本地部署大模型效率不高的痛点，支持Qwen、DeepSeek等前沿开源模型，并能将超出显存容量的模型专家模块卸载至系统内存运行。适合希望在个人PC或DGX Spark上本地运行最新大模型的开发者与科研人员。",
-    "highlights": [
-      "专为Blackwell(sm_120) GPU深度优化",
-      "支持跨平台部署，涵盖x86与ARM架构",
-      "兼容OpenAI和Anthropic API协议接口"
-    ],
-    "tags": [
-      "本地推理",
-      "大语言模型",
-      "GPU优化"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-07T08:27:53.657301+00:00"
-  },
-  "kunkundi/crossdesk": {
-    "one_liner": "轻量级跨平台远程桌面与多设备集中管理软件",
-    "what_it_does": "解决传统远程桌面工具跨端体验差、无法同时管理多台设备的问题，支持从浏览器、移动端、终端及桌面端访问Win/Mac/Linux系统，并内置DeskHub提供多桌面监控墙。适合IT运维、远程办公及需要多设备协同的个人与团队。",
-    "highlights": [
-      "全平台客户端与Web端无缝接入",
-      "支持局域网直连与多设备墙式集中控制",
-      "提供CLI命令行工具及Agent自动化支持"
-    ],
-    "tags": [
-      "远程桌面",
-      "跨平台",
-      "IT管理工具"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-07T08:27:53.657301+00:00"
-  },
-  "ibelick/skills": {
-    "one_liner": "AI编码智能体专用的UI设计与审查技能插件库",
-    "what_it_does": "解决AI编程助手在UI开发中缺乏专业设计能力的问题，通过Markdown指令集赋予AI提取网页设计风格、生成设备模拟图、修复前端可访问性及标准化UI排版的能力。适合使用AI辅助开发前端的工程师与设计师。",
-    "highlights": [
-      "提供从设计提取到代码重建的完整工作流",
-      "支持生成软件产品级的模拟图与摄影风格图",
-      "内置UI可访问性与前端元数据自动修复功能"
-    ],
-    "tags": [
-      "AI代理",
-      "前端开发",
-      "UI设计"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-07T08:27:53.657301+00:00"
-  },
-  "futureppo/fuck_baidunetdisk": {
-    "one_liner": "一款基于Go语言开发的百度网盘本地加速下载工具，支持无限制加速。",
-    "what_it_does": "解决百度网盘会员限速痛点，通过拦截并重写客户端HTTPS请求实现不限速下载。支持本地CA证书安装和代理修改，需终止/重启百度网盘客户端，适合追求极速下载的个人用户。",
-    "highlights": [
-      "无限制加速下载",
-      "无限制加速时间",
-      "Go语言开发，跨平台兼容"
-    ],
-    "tags": [
-      "下载工具",
-      "网盘加速",
-      "逆向工程"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-07T08:27:56.194861+00:00"
-  },
   "magnitudedev/magnitude": {
     "one_liner": "将大模型分散在显卡、内存和硬盘上运行的开源推理引擎",
     "what_it_does": "解决普通电脑显存不足无法运行大模型的痛点。通过将模型分片存储并调度使用GPU、RAM和SSD资源，让Apple Silicon、NVIDIA、AMD等日常设备也能流畅运行。支持一键连接Pi、Codex等智能体应用，适合希望在本地私有化部署模型的开发者。",
@@ -2152,5 +1949,244 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-13T13:34:58.198994+00:00"
+  },
+  "heygen-com/hyperframes": {
+    "one_liner": "开源AI视频编辑器，支持用HTML写代码并渲染为MP4视频",
+    "what_it_does": "该工具将HTML和CSS转化为确定性的MP4视频，允许用户通过编写代码或让AI代理（如Claude Code）生成视频。它解决传统视频编辑依赖复杂软件的问题，适合开发者、创意人员及希望用代码控制视频细节的场景。",
+    "highlights": [
+      "通过编写HTML代码生成视频",
+      "支持AI编程助手作为渲染核心",
+      "输出结果具有确定性"
+    ],
+    "tags": [
+      "视频生成",
+      "代码化编辑",
+      "开源工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:24:20.596185+00:00"
+  },
+  "huami1314/facet": {
+    "one_liner": "iOS系统定制工具，支持钱包卡片、状态栏及图标深度美化",
+    "what_it_does": "Facet是一款iOS系统级定制工具，允许用户修改钱包卡面、自定义应用图标、更改状态栏显示内容（如运营商名称、网络类型）等。它适合希望深度个性化iPhone外观与系统细节且支持iOS 16.0至27.3 RC的用户。",
+    "highlights": [
+      "支持钱包卡片与状态栏深度定制",
+      "可替换应用图标并自动隐藏原应用",
+      "提供一键恢复系统默认设置功能"
+    ],
+    "tags": [
+      "iOS定制",
+      "系统美化",
+      "桌面环境"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:24:20.596185+00:00"
+  },
+  "hejingzhouai/geminidock": {
+    "one_liner": "将macOS Gemini应用转为后台MCP子代理，供AI编码工具调用",
+    "what_it_does": "该工具利用macOS辅助功能API将本机的Gemini应用封装为无窗口的后台CLI与MCP代理服务。它让Claude Code、Codex等AI代理可以将任务（如代码修改、写测试）派给Gemini处理，且全程不抢占前台，适合Apple Silicon架构用户。",
+    "highlights": [
+      "后台运行零弹窗，不干扰用户操作",
+      "支持作为MCP子代理被主流AI编程工具调用",
+      "仅依赖本机官方客户端，无中间反代"
+    ],
+    "tags": [
+      "MCP协议",
+      "AI代理",
+      "macOS自动化"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:24:20.596185+00:00"
+  },
+  "lovisdotio/cloud-lab": {
+    "one_liner": "基于WebGL 2的实时体积云渲染引擎，支持自定义光照与气流",
+    "what_it_does": "Cloud Lab是一个用于在浏览器中渲染体积云的开源引擎，支持种子生成、气流动画及实时光照管线。它允许开发者通过简单的JavaScript集成到静态网站中，适合需要为Web应用添加逼真天空背景或视觉效果的开发者。",
+    "highlights": [
+      "基于WebGL 2实现实时体积渲染",
+      "无构建步骤，零依赖直接集成",
+      "支持多种云层家族与光照设置"
+    ],
+    "tags": [
+      "WebGL",
+      "3D渲染",
+      "前端图形"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:24:20.596185+00:00"
+  },
+  "alishahryar1/free-claude-code": {
+    "one_liner": "聚合多模型代理，让终端和IDE免费使用Claude Code及多种AI编程工具",
+    "what_it_does": "该项目通过聚合多家AI提供商，让Claude Code、Codex、Cursor等12种编程工具能够免费调用不同模型。它解决了单一模型限制的问题，让用户在终端、IDE甚至浏览器中以合规方式获得大量免费Token，适合预算有限的开发者。",
+    "highlights": [
+      "支持12种AI编程工具与多家模型提供商",
+      "保留原生流式传输与工具调用能力",
+      "提供超过13亿免费Token额度"
+    ],
+    "tags": [
+      "AI编程工具",
+      "模型聚合",
+      "终端代理"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:24:20.596185+00:00"
+  },
+  "genymobile/scrcpy": {
+    "one_liner": "基于C语言的高性能安卓设备投屏与远程控制工具。",
+    "what_it_does": "解决用户需要在电脑上查看和控制安卓手机的需求，它通过USB或无线网络将手机屏幕画面和声音实时镜像到电脑上，并允许用键鼠操作手机。特别适合需要频繁调试、录屏或演示手机内容的开发者和高级用户。",
+    "highlights": [
+      "极低延迟与快速启动，秒级显示画面",
+      "无需ROOT权限或安装额外应用，对手机无侵入",
+      "支持音频转发、游戏手柄及虚拟显示等高级功能"
+    ],
+    "tags": [
+      "安卓工具",
+      "屏幕镜像",
+      "远程控制",
+      "开源软件"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:24:26.054084+00:00"
+  },
+  "horizon-rust/horizon": {
+    "one_liner": "用Rust语言完全重写的高性能《我的世界》客户端。",
+    "what_it_does": "为追求极致画质的玩家提供更流畅的生存与创造体验，支持无缝连接原版服务器与现有存档。它通过底层语言优化大幅提升帧率和减少内存消耗，适合受限于硬件或追求高帧率的玩家及服务器开发者。",
+    "highlights": [
+      "底层用Rust重写，性能与内存表现显著优化",
+      "支持超远视距渲染、HDR及独立的高性能服务器端",
+      "拥有自研模组系统与着色器包支持"
+    ],
+    "tags": [
+      "游戏客户端",
+      "Rust",
+      "高性能优化",
+      "Minecraft"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:24:26.054084+00:00"
+  },
+  "openai/skills": {
+    "one_liner": "为AI代理（如Codex）提供标准化技能与指令包的目录。",
+    "what_it_does": "将特定的任务流程封装成“技能”，让AI代理能像调用工具一样直接获取并执行复杂指令。目前已标记为弃用，旨在引导开发者转向最新的OpenAI Plugins规范，适合希望自动化特定AI工作流程的开发者。",
+    "highlights": [
+      "采用“一次编写，随处使用”的可复用技能架构",
+      "包含官方精选与实验性技能库",
+      "提供标准化的指令与脚本打包规范"
+    ],
+    "tags": [
+      "AI代理",
+      "技能模块",
+      "OpenAI",
+      "自动化"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:24:26.054084+00:00"
+  },
+  "openai/openai-cookbook": {
+    "one_liner": "基于Jupyter Notebook的OpenAI API官方实战示例库。",
+    "what_it_does": "通过可执行的代码示例，直观地展示如何调用OpenAI API实现各种常见任务（如数据分析、文本生成）。它为开发者提供了从API密钥配置到复杂提示词工程的完整指南，非常适合需要快速上手API的AI应用开发者。",
+    "highlights": [
+      "提供在线交互式的Notebook运行环境",
+      "涵盖大量常见应用场景的即用型代码片段",
+      "概念可平移，适合跨语言参考学习"
+    ],
+    "tags": [
+      "API示例",
+      "机器学习",
+      "开发指南",
+      "OpenAI"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:24:26.054084+00:00"
+  },
+  "qbittorrent/qbittorrent": {
+    "one_liner": "基于Qt和libtorrent开发的高性能跨平台BT下载客户端。",
+    "what_it_does": "提供一个快速、稳定且功能丰富的BitTorrent下载客户端，支持完整的Unicode及高级下载管理。它集成了国家IP解析和完整的PGP签名验证，适合追求稳定、安全且无广告干扰的大数据量下载需求。",
+    "highlights": [
+      "基于C++/Qt开发，跨平台且运行稳定",
+      "支持深度功能与IP国家归属地解析",
+      "官方提供数字签名以保证下载安全"
+    ],
+    "tags": [
+      "下载工具",
+      "P2P",
+      "C++",
+      "BitTorrent"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:24:26.054084+00:00"
+  },
+  "rindig/icm-architect": {
+    "one_liner": "基于文件夹结构的智能体架构设计技能库",
+    "what_it_does": "该项目提供了一种“可解释上下文方法论”（ICM），通过特定的文件夹结构来替代复杂的代码编排，让单一智能体按步骤读取文件即可完成工作。它支持将现有的项目或想法重构为标准的智能体工作区，适用于希望简化多智能体框架开发、追求高透明度和易维护性的开发者或团队。",
+    "highlights": [
+      "以文件夹结构替代代码编排",
+      "支持多种主流AI智能体平台",
+      "提供构建与重构双模式"
+    ],
+    "tags": [
+      "智能体架构",
+      "提示词工程",
+      "自动化工作流"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:24:38.187847+00:00"
+  },
+  "jesdga95/basalt": {
+    "one_liner": "针对NVIDIA Blackwell显卡优化的本地大模型推理引擎",
+    "what_it_does": "Basalt是一款专为新一代Blackwell架构GPU（如DGX Spark、RTX 40/50系列新卡）优化的本地LLM推理引擎。它通过高效利用显存和系统内存（处理混合专家模型），实现了高性能的本地部署，并兼容OpenAI和Anthropic的API接口，适合希望在消费级或工作站硬件上运行最新大模型的用户。",
+    "highlights": [
+      "深度优化Blackwell架构性能",
+      "支持混合专家模型内存卸载",
+      "兼容OpenAI与Anthropic API"
+    ],
+    "tags": [
+      "本地推理",
+      "GPU优化",
+      "大模型部署"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:24:38.187847+00:00"
+  },
+  "larpcity/larp": {
+    "one_liner": "Windows下运行Xbox Series游戏的兼容层修改版",
+    "what_it_does": "LarpCity是名为VIctory的兼容层的修改版本，旨在让Xbox Series游戏能够在Windows系统上原生运行。它不包含游戏本体，需要用户自备游戏文件，主要解决了跨平台游戏兼容性难题，适合希望在PC上体验主机独占或首发游戏内容的玩家。",
+    "highlights": [
+      "基于VIctory兼容层开发",
+      "支持Windows原生运行Xbox游戏",
+      "社区维护且不含游戏资产"
+    ],
+    "tags": [
+      "游戏兼容层",
+      "Windows开发",
+      "跨平台游戏"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-14T14:24:38.187847+00:00"
   }
 }
