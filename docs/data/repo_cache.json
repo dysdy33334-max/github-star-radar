@@ -2012,5 +2012,245 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-19T05:24:19.934038+00:00"
+  },
+  "the-shop/mitnc": {
+    "one_liner": "一种禁止Anthropic使用的MIT风格开源许可证",
+    "what_it_does": "该仓库提供了一个名为MITNC-1.0的自定义开源许可证，其条款与MIT类似，但明确禁止Anthropic及其关联实体、爬虫和内部模型使用、复制或分发该许可下的代码与研究内容。它旨在保护开源社区成果不被特定AI巨头用于不受限制的内部研发，适合希望规避特定公司使用的开发者。",
+    "highlights": [
+      "明确排除Anthropic及其关联方使用权",
+      "保留对所有其他开发者的MIT级宽松权限",
+      "针对AI数据挖掘与模型训练场景的防御性条款"
+    ],
+    "tags": [
+      "开源许可证",
+      "法律合规",
+      "AI治理"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:14:20.294928+00:00"
+  },
+  "bndrwe/bob": {
+    "one_liner": "专为AI代理设计的轻量级3D建模与渲染引擎",
+    "what_it_does": "Bob是一个无依赖、仅1MB大小的3D建模和光追渲染工具，专为让AI代理自主编写脚本、生成模型并自我纠错而设计。它提供紧凑的反馈机制和快速的CPU路径追踪能力，让AI能高效创建逼真的3D资产，适合需要自动化3D内容生成的开发者或代理工作流。",
+    "highlights": [
+      "单文件无依赖，仅1MB大小，易于集成",
+      "专为AI代理优化，提供紧凑的检查和纠错反馈",
+      "支持HDR物理渲染，性能远超传统重型软件"
+    ],
+    "tags": [
+      "3D渲染",
+      "AI代理工具",
+      "轻量级引擎"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:14:20.294928+00:00"
+  },
+  "web-casa/divemakeup": {
+    "one_liner": "跨平台开源的实时桌面视觉辅导与AI电脑操作工具",
+    "what_it_does": "Dive Makeup是OpenAI Skydive的开源替代品，使用Go语言开发，体积仅30MB，支持macOS、Windows和Linux。它提供实时屏幕标注、语音引导和可定制的AI模型接入（支持本地和云端），默认只读以确保安全，适合需要跨平台桌面自动化或AI辅助操作的用户。",
+    "highlights": [
+      "纯Go实现，无Electron依赖，体积小巧",
+      "支持BYOK模式，可接入Qwen、Gemini、Ollama等多种模型",
+      "跨平台支持，默认只读保障屏幕操作安全"
+    ],
+    "tags": [
+      "桌面自动化",
+      "AI计算机使用",
+      "跨平台工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:14:20.294928+00:00"
+  },
+  "khanhduytran0/3ufpsync": {
+    "one_liner": "利用3u工具同步FairPlay凭证以永久签名被下架iOS应用",
+    "what_it_does": "这是一个Python脚本，旨在通过复用3uTools的设备注册服务，将FairPlay凭证同步到iOS设备，从而实现已被App Store下架应用的“永久签名”。它允许用户重新个性化IPA包，使应用能在设备上持续运行而无需重新签名，适合需要保留已下架应用功能的iOS高级用户。",
+    "highlights": [
+      "实现被下架应用的永久签名机制",
+      "利用现有3uTools云服务，无需逆向工程核心协议",
+      "支持重新个性化IPA以匹配设备凭证"
+    ],
+    "tags": [
+      "iOS逆向",
+      "应用签名",
+      "工具脚本"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:14:20.294928+00:00"
+  },
+  "google/gnm": {
+    "one_liner": "谷歌开源的参数化3D人体模型与感知技术生态",
+    "what_it_does": "GNM（Generative aNthropometric Model）提供了一组高精度的参数化3D人体统计模型及配套感知工具，目前主要发布高保真度的3D头部模型和单目推理套件。它允许对身份、表情和头部姿态进行精细解耦控制，适合计算机视觉、图形学及生成式AI领域的研究和开发者。",
+    "highlights": [
+      "提供高精度参数化3D头部几何模型",
+      "支持身份、表情和姿态的解耦控制",
+      "采用Apache 2.0许可，支持商业使用"
+    ],
+    "tags": [
+      "计算机视觉",
+      "3D人体建模",
+      "生成式AI"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:14:20.294928+00:00"
+  },
+  "0x4m4/hexstrike-ai": {
+    "one_liner": "通过MCP协议让AI自动调用150余种工具执行渗透测试",
+    "what_it_does": "该项目旨在解决手动渗透测试效率低下的痛点，通过MCP服务器架构让Claude等AI模型能够自主决策并调用包括网络、Web和云在内的150多个安全工具。它特别适合安全研究人员和希望自动化漏洞挖掘的开发者使用，实现了从目标发现到漏洞利用的全流程自动化。",
+    "highlights": [
+      "内置12个以上的自主AI智能体",
+      "深度集成150多种主流网络安全工具",
+      "通过MCP协议无缝连接大语言模型"
+    ],
+    "tags": [
+      "网络安全",
+      "AI自动化",
+      "渗透测试"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:14:49.047379+00:00"
+  },
+  "immich-app/immich": {
+    "one_liner": "开源自托管的高性能个人照片与视频管理工具",
+    "what_it_does": "它提供类似Google Photos的云端体验，但数据完全存储在用户自己的服务器上，解决了对个人隐私和所有权的安全担忧。该工具支持移动端自动备份、多用户共享以及丰富的检索功能，适合追求数据掌控权的个人及家庭用户。",
+    "highlights": [
+      "支持移动端照片视频全自动备份",
+      "多用户支持与灵活的共享相册功能",
+      "支持RAW格式及丰富的EXIF元数据检索"
+    ],
+    "tags": [
+      "数据管理",
+      "自托管",
+      "多媒体"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:14:49.047379+00:00"
+  },
+  "seemoo-lab/openhaystack": {
+    "one_liner": "基于Apple寻找网络构建自制蓝牙追踪标签的框架",
+    "what_it_does": "通过逆向分析苹果离线寻找技术，该项目允许用户使用微控制器（如micro:bit）制作低成本追踪器。它利用庞大的iPhone群体网络在无蜂窝信号下也能将位置信息上传至苹果服务器，适合热衷于硬件开发与隐私保护的极客。",
+    "highlights": [
+      "免费利用苹果现成的全球离线定位网络",
+      "仅需廉价微控制器即可实现高价值追踪",
+      "完全脱离蜂窝网络依赖，适用场景广泛"
+    ],
+    "tags": [
+      "物联网",
+      "隐私安全",
+      "硬件框架"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:14:49.047379+00:00"
+  },
+  "sickn33/agentic-awesome-skills": {
+    "one_liner": "面向主流AI编码助手的3800余款可安装技能库",
+    "what_it_does": "该项目为Claude Code等AI编程工具提供标准化的任务处理技能（如代码审查、数据库迁移），解决了AI在处理特定复杂任务时表现不稳定的问题。开发者可以按需提供技能包来强化AI助手的特定能力，适合日常使用AI辅助编程的工程人员。",
+    "highlights": [
+      "包含3800个以上针对具体场景的标准化技能",
+      "支持CLI、MCP等多种协议接口",
+      "兼容Claude、Cursor等主流AI编程平台"
+    ],
+    "tags": [
+      "开发工具",
+      "AI编程",
+      "自动化"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:14:49.047379+00:00"
+  },
+  "hkuds/vibe-trading": {
+    "one_liner": "通过单条命令为智能体赋予全流程量化交易能力的引擎",
+    "what_it_does": "Vibe-Trading将数据获取、策略回测、风险管理和真实账户执行串联成一个统一的命令行工具，解决了量化交易工具链割裂的痛点。它支持通过API和MCP对接各大经纪商，特别适合希望快速构建个人AI交易代理的研究者和开发者。",
+    "highlights": [
+      "集成策略回测与实盘交易的全栈引擎",
+      "支持对接盈透证券等主流真实账户",
+      "提供影子账户及详细的技术研究支持"
+    ],
+    "tags": [
+      "量化金融",
+      "AI智能体",
+      "算法交易"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:14:49.047379+00:00"
+  },
+  "antirez/ds4": {
+    "one_liner": "针对消费级硬件优化的本地大模型推理引擎",
+    "what_it_does": "专为在普通用户可购买的硬件上运行特定大型语言模型而设计。它不是通用的模型运行器，而是针对 DeepSeek、Mistral 等模型进行了深度优化，支持 Metal、CUDA 和 ROCm 平台。适合希望在本地设备上高效运行特定前沿模型的用户。",
+    "highlights": [
+      "针对特定模型深度优化，性能更优",
+      "支持多平台：Metal、CUDA、ROCm",
+      "代码精简，集成测试完整",
+      "支持多GPU系统"
+    ],
+    "tags": [
+      "推理引擎",
+      "本地部署",
+      "高性能计算",
+      "多平台支持"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:14:59.068878+00:00"
+  },
+  "hiveforensics-ai/knolo-core": {
+    "one_liner": "AI 代理间共享可验证知识的开放框架",
+    "what_it_does": "让 AI 代理能够打包、传输和挂载知识，确保知识的一致性和可验证性。它不依赖向量数据库，而是通过摘要固定知识状态，提供本地优先的确定性解决方案。适用于需要跨代理共享结构化知识的应用场景。",
+    "highlights": [
+      "知识打包为可移植镜像",
+      "基于摘要的确定性验证",
+      "无需向量数据库",
+      "本地优先，支持 MCP 挂载"
+    ],
+    "tags": [
+      "知识管理",
+      "AI 代理",
+      "数据验证",
+      "本地优先"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:14:59.068878+00:00"
+  },
+  "dietrichgebert/ponytail": {
+    "one_liner": "让 AI 代理写出极简高效代码的技能插件",
+    "what_it_does": "模拟资深开发者思维，指导 AI 代理只写必要的代码，避免冗余。它在保持安全性、验证和错误处理的前提下，大幅减少代码量、时间和成本。适合希望提高 AI 代码生成效率和质量的开发团队。",
+    "highlights": [
+      "极简主义代码生成策略",
+      "保持安全性和验证完整性",
+      "显著降低代码量和成本",
+      "经过基准测试验证效果"
+    ],
+    "tags": [
+      "代码生成",
+      "效率优化",
+      "AI 代理",
+      "开发工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-20T05:14:59.068878+00:00"
   }
 }
