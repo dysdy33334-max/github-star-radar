@@ -1,459 +1,4 @@
 {
-  "anomalyco/tear": {
-    "one_liner": "用于发现并发、状态及协议缺陷的确定性测试工具",
-    "what_it_does": "通过驱动真实应用执行成千上万种操作序列，结合属性测试精准定位竞态条件与逻辑错误，支持多语言集成及最小化失败用例，适合追求高可靠性系统的开发者",
-    "highlights": [
-      "驱动真实代码进行确定性模拟",
-      "支持并发调度与多语言属性测试",
-      "自动收缩至最小可复现失败用例"
-    ],
-    "tags": [
-      "软件测试",
-      "并发安全",
-      "类型安全"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:26.692552+00:00"
-  },
-  "ace-music/ace-music-v1-flash": {
-    "one_liner": "可在本地电脑快速生成整首完整歌曲的开源模型",
-    "what_it_does": "基于 Qwen3.5 2B 改造，在普通硬件上实现比播放速度更快的实时音乐流式生成，支持编辑乐谱与多语言输出，适合本地部署及音乐创作",
-    "highlights": [
-      "支持 8GB 显存本地快速推理",
-      "边生成边流式播放完整歌曲",
-      "支持编辑乐谱与多语言输出"
-    ],
-    "tags": [
-      "音乐生成",
-      "本地大模型",
-      "开源音频"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:26.692552+00:00"
-  },
-  "twobirdsfly/hentai-park": {
-    "one_liner": "跨平台成人内容聚合管理与播放客户端",
-    "what_it_does": "整合多源动漫、影视、小说等资源，提供搜索、阅读、播放、离线下载及隐私保护功能，适合需要跨端管理并追踪特定成人内容的成年用户",
-    "highlights": [
-      "多类型成人资源聚合检索",
-      "支持离线下载与隐私保护",
-      "跨多端阅读播放与追更管理"
-    ],
-    "tags": [
-      "聚合应用",
-      "成人内容",
-      "多媒体"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:26.692552+00:00"
-  },
-  "anomalyco/blood": {
-    "one_liner": "零不安全代码且自带编译器的安全系统语言",
-    "what_it_does": "通过类型化效果和所有权机制实现零内存漏洞的系统编程，附带高性能 CLI 工具，适合开发高可靠性底层系统组件及追求极致性能的用户",
-    "highlights": [
-      "零 unsafe 安全系统语言",
-      "纯语言编写的高性能 CLI 工具",
-      "自带编译器与类型化效果"
-    ],
-    "tags": [
-      "编程语言",
-      "系统安全",
-      "高性能"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:26.692552+00:00"
-  },
-  "51bodila/awesome-chatgpt-trading": {
-    "one_liner": "从零学习量化交易至多智能体实盘交易方案",
-    "what_it_does": "提供量化学习路线、代码回测及基于 AI 智能体的实盘交易团队架构，适合希望利用大模型进行金融学习或直接进行模拟、实盘交易的开发者",
-    "highlights": [
-      "零起点量化交易教学路线",
-      "基于多智能体实盘交易架构",
-      "支持回测与 AI 策略生成"
-    ],
-    "tags": [
-      "量化交易",
-      "AI 金融",
-      "教程资源"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:26.692552+00:00"
-  },
-  "petergpt/cpp-3d-styles": {
-    "one_liner": "基于C++代码生成3D动画风格的开源素材库",
-    "what_it_does": "该项目提供630种3D动画风格及15部短片，利用AI代理和C++代码实现场景建模、光照与渲染。适合需要生成特定视觉风格3D内容或学习代码驱动动画的开发者，支持通过修改代码快速调整镜头。",
-    "highlights": [
-      "包含630种风格与15部完整短片",
-      "代码即场景，支持精准微调动画",
-      "提供C++源码与渲染配方"
-    ],
-    "tags": [
-      "图形学",
-      "动画生成",
-      "C++",
-      "开源素材"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:35.610343+00:00"
-  },
-  "shintokosei/opusetta": {
-    "one_liner": "Android设备地区与环境伪装守卫模块",
-    "what_it_does": "基于LSPosed API 102的Kotlin模块，用于对Android设备进行细粒度的地区、网络、定位及硬件信息伪装。专为应对Claude等对环境信号敏感的AI客户端设计，支持启动前断网熔断与实时热重载，适合需要保护隐私或进行多环境测试的高级用户。",
-    "highlights": [
-      "细粒度Hook支持按应用独立覆写",
-      "启动前断网熔断与多源地图选点",
-      "双UI引擎支持Miuix与Material 3"
-    ],
-    "tags": [
-      "Android",
-      "隐私保护",
-      "LSPosed",
-      "环境伪装"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:35.610343+00:00"
-  },
-  "alexsjones/llmfit": {
-    "one_liner": "评估硬件可运行开源大模型的工具",
-    "what_it_does": "llmfit自动检测CPU、GPU及内存配置，计算本地硬件能流畅运行的LLM模型及量化格式。支持集群模式规划Kubernetes资源，并允许用户上传实测数据以优化全局估算，适合部署本地AI服务前的硬件选型。",
-    "highlights": [
-      "自动检测多品牌GPU与统一内存",
-      "支持Kubernetes集群资源规划",
-      "社区实测数据共享机制"
-    ],
-    "tags": [
-      "LLM",
-      "工具",
-      "硬件评估",
-      "Rust"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:35.610343+00:00"
-  },
-  "abhinavxd/libredesk": {
-    "one_liner": "单二进制自托管客户支持系统",
-    "what_it_does": "轻量级的开源客服软件，支持邮件、即时聊天与WhatsApp集成，分发为单一Go二进制文件。内置AI助手、知识库及SLA管理，可作为Intercom等商业软件的廉价替代，适合中小企业自建支持平台。",
-    "highlights": [
-      "单二进制文件极速部署",
-      "集成AI助手与知识库回答",
-      "多通道支持含WhatsApp"
-    ],
-    "tags": [
-      "客服系统",
-      "自托管",
-      "Go",
-      "开源"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:35.610343+00:00"
-  },
-  "keygraphhq/shannon": {
-    "one_liner": "自动执行漏洞利用的AI渗透测试工具",
-    "what_it_does": "Shannon是面向Web应用与API的自主AI安全代理，通过静态分析与动态执行真实漏洞利用来发现安全缺陷。支持CI/CD集成，强调无实际利用不生成报告，适合开发团队在代码上线前进行自动化安全验证。",
-    "highlights": [
-      "自动分析源码并执行真实Exploit",
-      "支持Git worktree与K8s环境扫描",
-      "交互式命令行启动器"
-    ],
-    "tags": [
-      "安全",
-      "AI",
-      "渗透测试",
-      "DevSecOps"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:35.610343+00:00"
-  },
-  "shiyu-coder/kronos": {
-    "one_liner": "首个专为金融K线设计的开源基础大模型，支持预测与量化分析。",
-    "what_it_does": "Kronos 针对金融数据的高噪声特性，通过分层离散化K线数据训练自回归Transformer。它解决通用时序模型在金融场景下效果不佳的痛点，适合量化研究者进行策略开发与市场分析。",
-    "highlights": [
-      "专为K线OHLCV数据优化",
-      "覆盖全球45+交易所数据训练",
-      "支持微调适配具体任务"
-    ],
-    "tags": [
-      "金融AI",
-      "基础模型",
-      "量化分析"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:40.019511+00:00"
-  },
-  "antoniaci/blackbird": {
-    "one_liner": "强大的OSINT工具，跨600+平台搜索用户名和邮箱并生成AI画像。",
-    "what_it_does": "Blackbird 通过命令行快速搜索社交平台账号，结合AI分析用户行为特征，大幅降低误报率。适合网络安全专家、调查记者用于背景调查和用户溯源。",
-    "highlights": [
-      "整合600+社交平台搜索",
-      "免费AI驱动用户画像",
-      "支持PDF/CSV专业导出"
-    ],
-    "tags": [
-      "OSINT",
-      "安全工具",
-      "身份溯源"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:40.019511+00:00"
-  },
-  "stablyai/orca": {
-    "one_liner": "在IDE中运行Agent集群的开源框架，支持多端远程协同。",
-    "what_it_does": "Orca 允许用户通过Slack或手机调度本地/远程机器上的Claude或Codex等AI代理。它解决开发任务自动化与移动办公痛点，适合希望实现全自动化代码生成的开发者。",
-    "highlights": [
-      "支持多Agent集群编排",
-      "手机/Slack远程控制",
-      "兼容多种IDE与模型"
-    ],
-    "tags": [
-      "AI代理",
-      "开发工具",
-      "远程协同"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:40.019511+00:00"
-  },
-  "niko1221/strata": {
-    "one_liner": "一键安装的跨平台本地AI推理引擎，适配消费级硬件。",
-    "what_it_does": "Strata 让普通Windows/Linux/Mac用户无需复杂配置即可在本地运行大模型。它解决消费级显卡算力不足和部署繁琐的问题，适合追求数据隐私的个人和开发者。",
-    "highlights": [
-      "支持全品牌硬件（Intel/AMD/Nvidia/Apple）",
-      "提供不同显存优化模型包",
-      "本地运行无需联网"
-    ],
-    "tags": [
-      "本地AI",
-      "模型推理",
-      "跨平台"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:40.019511+00:00"
-  },
-  "skuza-oss/vodka": {
-    "one_liner": "高性能Windows D3D12兼容层，让Xbox Series游戏在PC上流畅运行。",
-    "what_it_does": "VODKA 是一个独立的高性能游戏兼容层，通过替换HLSL和帧率优化，让Xbox独占游戏在Windows PC上运行。它适合希望用PC体验主机游戏的玩家。",
-    "highlights": [
-      "针对RTX显卡深度优化",
-      "独立运行无需原游戏代码",
-      "实验性支持AMD显卡"
-    ],
-    "tags": [
-      "游戏兼容",
-      "图形渲染",
-      "Windows"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:40.019511+00:00"
-  },
-  "voltagent/awesome-design-md": {
-    "one_liner": "知名品牌设计系统MD文件合集，供AI生成统一风格UI",
-    "what_it_does": "该仓库提供一系列从知名网站提取的DESIGN.md文件，作为纯文本设计系统规范。开发者将这些文件放入项目后，AI编码代理即可根据其中的视觉令牌和规则，生成高度一致且美观的用户界面，解决了AI生成UI风格杂乱无章的痛点。",
-    "highlights": [
-      "基于真实品牌的设计深度分析",
-      "纯Markdown格式，LLM原生可读",
-      "支持任意AI编码代理即时理解"
-    ],
-    "tags": [
-      "前端设计",
-      "AI提示工程",
-      "设计系统"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:52.116828+00:00"
-  },
-  "thesysdev/openui": {
-    "one_liner": "跨框架生成式UI开放标准，支持流式渲染多端组件",
-    "what_it_does": "OpenUI是一个框架无关的生成式UI框架，核心是一种紧凑的流式语言，允许模型直接生成结构化UI组件。它支持React、Vue、SwiftUI等多种运行时，并能将输出渲染为Slack、Discord等聊天平台的原生消息，极大降低了构建动态界面的复杂度。",
-    "highlights": [
-      "OpenUI Lang比JSON少用67%令牌",
-      "支持跨Web、移动端及聊天平台",
-      "内置图表、表单等即用型组件库"
-    ],
-    "tags": [
-      "生成式UI",
-      "跨平台框架",
-      "LLM应用"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:52.116828+00:00"
-  },
-  "bittersecurity/decepticon": {
-    "one_liner": "自主红队网络攻防Agent，集成终端与漏洞分析",
-    "what_it_does": "Decepticon是一个开源的自主黑客代理，旨在自动化红队攻防测试。它集成了终端、浏览器、Ghidra等工具，支持在本地Docker环境中运行，能够自主执行渗透测试任务并生成报告，适合安全研究人员进行自动化漏洞挖掘。",
-    "highlights": [
-      "全自主红队代理，非简单脚本",
-      "集成Ghidra与BloodHound分析引擎",
-      "提供自托管Web工作区实时观测"
-    ],
-    "tags": [
-      "网络安全",
-      "渗透测试",
-      "自动化Agent"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:52.116828+00:00"
-  },
-  "unslothai/unsloth": {
-    "one_liner": "本地运行与微调LLM及扩散模型的桌面应用工具",
-    "what_it_does": "Unsloth是首个支持本地运行和训练大型模型的桌面应用，兼容Windows、macOS和Linux。它支持GGUF、MLX等多种格式及NVIDIA/AMD显卡，显著降低了普通用户和开发者本地部署及微调Qwen、DeepSeek等前沿模型的技术门槛。",
-    "highlights": [
-      "支持多GPU及NVIDIA/AMD/Intel",
-      "兼容GGUF、MLX及NVFP4格式",
-      "提供跨平台原生桌面安装体验"
-    ],
-    "tags": [
-      "大模型训练",
-      "本地推理",
-      "桌面工具"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:52.116828+00:00"
-  },
-  "andrewyng/openworker": {
-    "one_liner": "Andrew Ng团队出品的AI桌面工作Agent与SDK",
-    "what_it_does": "OpenWorker是一款运行在本地桌面的AI工作助手，可协助完成研究、写作及代码审查等日常任务。它支持接入云端或本地模型，提供细粒度的权限控制和安全沙箱机制，同时开放SDK供开发者构建自定义的Agent应用。",
-    "highlights": [
-      "本地运行，支持Ollama及自定义模型",
-      "内置NVIDIA OpenShell安全沙箱",
-      "提供WorkerBots终端及开发SDK"
-    ],
-    "tags": [
-      "桌面Agent",
-      "AI办公",
-      "开发者工具"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:52.116828+00:00"
-  },
-  "infisical/infisical": {
-    "one_liner": "开源安全基础设施平台，统一管理密钥、证书及AI智能体访问。",
-    "what_it_does": "解决团队分散管理敏感信息的问题，提供一体化的密钥、证书及特权访问管理。支持将密钥同步至GitHub、AWS等云平台，并针对AI智能体提供专门的访问控制，适合需要强化应用安全与合规性的开发及运维团队。",
-    "highlights": [
-      "统一管理平台内的密钥、证书及AI智能体访问",
-      "支持同步至主流云服务商及DevOps工具",
-      "内置密钥版本控制与防泄漏机制"
-    ],
-    "tags": [
-      "密钥管理",
-      "零信任",
-      "DevSecOps"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:58.198994+00:00"
-  },
-  "jundot/omlx": {
-    "one_liner": "专为Apple Silicon优化的LLM推理服务器，支持菜单栏管理。",
-    "what_it_does": "解决Mac本地运行大模型时资源调度不灵活的问题，通过连续批处理和SSD分层缓存优化推理性能。允许用户通过菜单栏直观管理模型加载与内存占用，适合在Mac上部署本地LLM进行编程辅助或日常使用的开发者。",
-    "highlights": [
-      "针对Apple Silicon深度优化的KV缓存策略",
-      "macOS菜单栏直观管理模型生命周期",
-      "支持自动换入换出模型以平衡内存占用"
-    ],
-    "tags": [
-      "本地LLM",
-      "Apple Silicon",
-      "推理加速"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:58.198994+00:00"
-  },
-  "nvdriver/nvdriver": {
-    "one_liner": "基于Rust的NVIDIA显卡开源内核驱动，替代专有闭源驱动。",
-    "what_it_does": "解决NVIDIA专有驱动许可限制和闭源问题，提供功能完整的开源替代方案。支持CUDA计算、3D图形及桌面输出，兼容未修改的NVIDIA用户态库，适合追求开源自由或需要定制驱动行为的高级用户。",
-    "highlights": [
-      "纯Rust编写的no_std内核模块",
-      "无缝兼容CUDA、Vulkan及PyTorch等生态",
-      "支持从Maxwell到Blackwell的全系GPU"
-    ],
-    "tags": [
-      "开源驱动",
-      "Linux内核",
-      "GPU加速"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:58.198994+00:00"
-  },
-  "p-e-w/heretic": {
-    "one_liner": "无训练LLM修改工具，移除审查并减少谄媚回复。",
-    "what_it_does": "解决普通用户无法自由定制大模型行为的问题，通过数学技术在无训练情况下改变模型输出风格。可在消费级显卡上快速移除模型审查限制、减少废话或调整情感倾向，适合希望个性化本地LLM行为的用户。",
-    "highlights": [
-      "无需昂贵训练即可修改模型行为",
-      "支持4位量化以降低显存需求",
-      "可配置多种预设如去审查、去谄媚等"
-    ],
-    "tags": [
-      "LLM对齐",
-      "无训练修改",
-      "模型定制"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:58.198994+00:00"
-  },
-  "ladybirdbrowser/ladybird": {
-    "one_liner": "独立开发的现代Web浏览器，拥有自研渲染引擎。",
-    "what_it_does": "解决对现有浏览器内核依赖的问题，提供完全独立且基于Web标准的浏览器体验。采用多进程架构增强安全性与稳定性，适合关注隐私保护、系统轻量化及技术极客人群使用。",
-    "highlights": [
-      "完全独立的Web渲染引擎LibWeb",
-      "多进程沙箱架构提升安全性",
-      "支持Linux、macOS及Windows (WSL2)"
-    ],
-    "tags": [
-      "Web浏览器",
-      "开源软件",
-      "独立引擎"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-13T13:34:58.198994+00:00"
-  },
   "heygen-com/hyperframes": {
     "one_liner": "开源AI视频编辑器，支持用HTML写代码并渲染为MP4视频",
     "what_it_does": "该工具将HTML和CSS转化为确定性的MP4视频，允许用户通过编写代码或让AI代理（如Claude Code）生成视频。它解决传统视频编辑依赖复杂软件的问题，适合开发者、创意人员及希望用代码控制视频细节的场景。",
@@ -2252,5 +1797,351 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-20T05:14:59.068878+00:00"
+  },
+  "chipbeeregister/lossless-scaling-2026": {
+    "one_liner": "一款用于图片和视频无损缩放的跨平台桌面工具",
+    "what_it_does": "解决图像和视频在调整分辨率时容易出现模糊或伪影的痛点。支持多种格式与算法，确保在任意分辨率下都保持清晰度。适合需要高质量素材处理的摄影师、视频编辑及平面设计师，无需安装复杂环境，解压即用。",
+    "highlights": [
+      "支持多格式多算法",
+      "保证任意分辨率下的清晰度",
+      "轻量级解压即用，无独立卸载器"
+    ],
+    "tags": [
+      "图像处理",
+      "视频增强",
+      "无损缩放"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-21T05:50:48.494534+00:00"
+  },
+  "sudhendra/pretrain-index": {
+    "one_liner": "基于 Markdown 的大模型预训练技术知识图谱与索引",
+    "what_it_does": "解决 AI 研究人员和工程师在探索前沿预训练技术时，难以快速获取结构化知识和对比各家实验室方案的痛点。包含 354 份技术规格、1450 条图谱边关系以及 24 个前沿实验室的算力追踪。适合做大模型研究的学者、AI 架构师及前沿技术追踪者。",
+    "highlights": [
+      "提供包含 354 份核心规格的技术图谱",
+      "追踪 24 个前沿实验室的最新算力集群配置",
+      "提供 REST API、MCP 接口及 Hugging Face 数据集"
+    ],
+    "tags": [
+      "大模型",
+      "知识库",
+      "技术图谱",
+      "AI研究"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-21T05:50:48.494534+00:00"
+  },
+  "ritonchain/opentick": {
+    "one_liner": "基于 Rattle 开发的轻量级本地 TradingView 替代品",
+    "what_it_does": "解决用户在使用 TradingView 等在线看盘软件时，面临注册繁琐、依赖网络或涉及 API 密钥的痛点。提供一个单文件二进制，具备 8 种时间框架和 11 种绘图工具。适合追求极致隐私、喜欢自托管且需要极低资源占用的加密货币或股票交易者。",
+    "highlights": [
+      "130KB 终端界面，4个市场数据仅占 8MB 内存",
+      "零依赖单文件，无注册免 API 密钥",
+      "内置 8 种时间框架、指标及模拟交易功能"
+    ],
+    "tags": [
+      "K线图表",
+      "金融交易",
+      "轻量级",
+      "自托管"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-21T05:50:48.494534+00:00"
+  },
+  "testingspecialist999/global-ai-api-gateway-rankings": {
+    "one_liner": "对比全球 84 家 AI API 中转站价格与性价比的排行榜",
+    "what_it_does": "解决国内开发者及企业无法直接支付或调用海外 AI 大模型（如 OpenAI、Claude）官方 API 的痛点。收录 84 家中转站，基于模型真实性、缓存命中率和用户评分进行多维度价格对比。适合需要寻找低倍率、低成本稳定调用大模型 API 的开发者与团队。",
+    "highlights": [
+      "对比 84 家中转站 GPT 与 Claude 的 Token 单价",
+      "引入缓存命中率与模型真实性作为核心分级指标",
+      "支持按美元/百万Token直观对比各家性价比"
+    ],
+    "tags": [
+      "API中转",
+      "大模型",
+      "成本对比",
+      "开源榜单"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-21T05:50:48.494534+00:00"
+  },
+  "debpalash/voicestudio": {
+    "one_liner": "开源且完全本地运行的 ElevenLabs 替代声音工作室",
+    "what_it_does": "解决隐私敏感场景下使用云端 AI 语音工具不便的痛点。支持在本地设备上完成语音克隆、语音设计、视频配音、听写及有声书朗读等功能。适合内容创作者、独立游戏开发者以及对个人隐私和离线工作流有强需求的语音工作者。",
+    "highlights": [
+      "支持 646 种语言的本地语音克隆与生成",
+      "内置视频自动配音、听写和有声书制作工作流",
+      "提供本地 API、MCP 协议接口及自动化批处理"
+    ],
+    "tags": [
+      "语音合成",
+      "本地部署",
+      "AI配音",
+      "语音克隆"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-21T05:50:48.494534+00:00"
+  },
+  "openhackai/openhack": {
+    "one_liner": "本地化AI驱动的代码审计与Web渗透测试工具",
+    "what_it_does": "它通过AI自动分析源码漏洞并扫描运行中的Web应用，生成可复现的安全报告。所有数据保存在本地，无需注册账号，适合需要高隐私安全性的开发者和安全团队。",
+    "highlights": [
+      "自动化的漏洞挖掘与证明",
+      "本地运行保障数据安全",
+      "支持源码和运行应用双模式"
+    ],
+    "tags": [
+      "安全审计",
+      "渗透测试",
+      "AI工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-21T05:50:58.325046+00:00"
+  },
+  "google-research/harness2": {
+    "one_liner": "用于递归优化AI智能体运行环境的开源框架",
+    "what_it_does": "它不修改模型权重，而是通过递归优化智能体的提示词和工具调用逻辑。框架能自动适应新任务，显著提升了复杂任务中模型的执行成功率，适合研究智能体框架的开发者。",
+    "highlights": [
+      "双层级递归优化机制",
+      "支持OpenCode和Codex执行器",
+      "显著提升专业任务成功率"
+    ],
+    "tags": [
+      "AI智能体",
+      "框架优化",
+      "研究工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-21T05:50:58.325046+00:00"
+  },
+  "snailsploit/claude-red": {
+    "one_liner": "为Claude模型定制的渗透测试专家知识库",
+    "what_it_does": "它通过即插即用的技能文件，赋予Claude专家级的红队攻击方法论，涵盖SQL注入到漏洞利用等。按需加载机制避免了上下文浪费，适合授权安全研究和漏洞赏金分析。",
+    "highlights": [
+      "结构化的领域专业知识",
+      "按需加载节省上下文",
+      "覆盖广泛的攻击面"
+    ],
+    "tags": [
+      "红队攻防",
+      "提示工程",
+      "AI安全"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-21T05:50:58.325046+00:00"
+  },
+  "1jehuang/jcode": {
+    "one_liner": "基于Rust的高性能多智能体代码开发工具",
+    "what_it_does": "它专为重度代码开发场景设计，通过后台共享进程实现多智能体并行工作，大幅降低内存占用。支持视频输入和终端交互，适合需要高效处理复杂开发任务的工程师。",
+    "highlights": [
+      "Rust编写性能卓越",
+      "多智能体共享内存",
+      "支持视频输入分析"
+    ],
+    "tags": [
+      "代码助手",
+      "多智能体",
+      "Rust"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-21T05:50:58.325046+00:00"
+  },
+  "ag-ui-protocol/ag-ui": {
+    "one_liner": "连接AI智能体与前端应用的开放交互协议",
+    "what_it_does": "它标准化了AI智能体与用户界面的双向事件流通信，解决了不同框架流式输出的兼容性问题。让同一个智能体能无缝接入网页、移动端或终端，适合需要集成多端AI功能的应用开发团队。",
+    "highlights": [
+      "双向事件流协议",
+      "跨框架标准化通信",
+      "提供多语言SDK支持"
+    ],
+    "tags": [
+      "开放协议",
+      "前后端集成",
+      "AI应用"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-21T05:50:58.325046+00:00"
+  },
+  "stablyai/orca": {
+    "one_liner": "一款支持多端运行和远程编排的个人AI开发代理与机器人管理平台",
+    "what_it_does": "Orca 允许用户在 IDE、桌面、移动端甚至远程服务器上运行和管理多个 AI 智能体（如 Claude Code、Codex）。它可以将复杂的开发任务分解并分发给不同的智能体协同工作，并支持通过 Slack、移动端 App 等方式随时介入和审查代码，适合需要跨设备、多任务管理 AI 辅助编程工作流的开发团队。",
+    "highlights": [
+      "支持接入多种主流 AI 编码智能体",
+      "具备任务拆解与多智能体协同编排能力",
+      "覆盖桌面、移动、SSH 及云服务器的全场景运行"
+    ],
+    "tags": [
+      "AI开发工具",
+      "多智能体",
+      "IDE增强"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-21T05:51:10.960773+00:00"
+  },
+  "twobirdsfly/hentai-park": {
+    "one_liner": "一款支持多平台使用的成人向多媒体内容聚合客户端",
+    "what_it_does": "Hentai Park 是一款跨平台的 18+ 内容聚合应用，集成了漫画、视频、小说、游戏等多种资源的检索与播放功能。它支持多网站统一搜索、订阅追更、离线下载以及隐私保护，适合需要在一处集中管理、浏览和离线观看多种类型多媒体资源的成年用户。",
+    "highlights": [
+      "一站式聚合多种类型的多媒体内容",
+      "支持跨平台安装与多站点聚合检索",
+      "具备离线下载、阅读进度记录及隐私防护功能"
+    ],
+    "tags": [
+      "聚合客户端",
+      "多媒体阅读",
+      "跨平台工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-21T05:51:10.960773+00:00"
+  },
+  "bittersecurity/decepticon": {
+    "one_liner": "一款用于网络安全的自动化红队渗透测试智能体工具",
+    "what_it_does": "Decepticon 是一个开源的自主黑客（红队）代理，利用 AI 自动执行网络渗透测试、漏洞挖掘和安全评估等复杂任务，输出测试报告。它为安全研究人员和红队提供了持续性的自动化攻防验证工具，适合用于企业内网安全审计和防御体系测试。",
+    "highlights": [
+      "提供 AI 驱动的自动化渗透测试能力",
+      "支持通过命令行及 Docker 部署运行",
+      "具备从漏洞发现到安全评估的自动化流程"
+    ],
+    "tags": [
+      "网络安全",
+      "红队工具",
+      "AI自动化"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-21T05:51:10.960773+00:00"
+  },
+  "abhinavxd/libredesk": {
+    "one_liner": "单文件自托管的轻量级全渠道客户支持系统",
+    "what_it_does": "LibreDesk 是一款开源且可完全自托管的客户支持软件，支持统一管理邮件、网站在线聊天及 WhatsApp 等多渠道沟通。它内置了帮助文档、AI 辅助客服、任务自动分配和 SLA 管理等功能，是寻求替代 Zendesk 等商业软件的中小型团队或个人的轻量级解决方案。",
+    "highlights": [
+      "单文件发布，自托管部署简单",
+      "打通邮件、网页聊天与 WhatsApp 渠道",
+      "内置 AI 辅助回答和工单自动分配规则"
+    ],
+    "tags": [
+      "客户支持",
+      "自托管",
+      "轻量级工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-21T05:51:10.960773+00:00"
+  },
+  "shiyu-coder/kronos": {
+    "one_liner": "首个专为金融市场 K 线数据设计的开源基础大模型",
+    "what_it_does": "Kronos 是一个专门针对金融市场 K 线（OHLCV）序列进行预训练的 Transformer 基础模型。它通过独特的双阶段框架将高频噪声的金融数据转化为离散词元，能够统一应用于多种量化金融任务，适合需要基于 K 线序列进行数据分析和预测的量化开发者。",
+    "highlights": [
+      "专为 K 线序列定制的高信噪比 tokenizer",
+      "使用全球 45 家交易所数据进行预训练",
+      "提供开源模型权重及微调脚本支持"
+    ],
+    "tags": [
+      "量化金融",
+      "大语言模型",
+      "时间序列"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-21T05:51:10.960773+00:00"
+  },
+  "skuza-oss/vodka": {
+    "one_liner": "高性能Windows下的Xbox Series游戏兼容性运行层。",
+    "what_it_does": "针对Xbox Series游戏在PC上运行帧率低、显存不稳、配置复杂等痛点，提供独立的D3D12兼容层与桌面启动器。它支持手动替换HLSL着色器以提升性能，适合拥有NVIDIA RTX或AMD RX 6000+显卡且自带游戏副本的硬核PC玩家。",
+    "highlights": [
+      "基于larp的高性能独立分支",
+      "专注于提升渲染帧率与显存稳定性",
+      "内置手动替换的HLSL着色器优化"
+    ],
+    "tags": [
+      "游戏兼容性",
+      "DirectX 12",
+      "Windows"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-21T05:51:20.186339+00:00"
+  },
+  "voltagent/awesome-design-md": {
+    "one_liner": "知名品牌设计系统提取的DESIGN.md文件合集。",
+    "what_it_does": "解决AI生成UI缺乏品牌视觉一致性痛点，提供纯Markdown格式的设计规范文档。开发者只需将文件放入项目，即可让AI编程智能体生成风格匹配的界面，适合依赖AI构建Web界面的开发者与设计师。",
+    "highlights": [
+      "纯Markdown格式无需额外工具",
+      "包含深度分析的设计模式与令牌",
+      "支持向AI智能体注入视觉一致性"
+    ],
+    "tags": [
+      "UI设计",
+      "AI编程",
+      "设计系统"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-21T05:51:20.186339+00:00"
+  },
+  "p-e-w/heretic": {
+    "one_liner": "免训练修改本地语言模型行为特性的Python工具。",
+    "what_it_does": "解决普通用户无法修改LLM行为（如审查、谄媚）的痛点，使用数学技术引导模型输出而非重新训练。只需在个人游戏PC上运行，即可移除审查或抑制废话，适合希望在本地运行自定义行为LLM的普通用户。",
+    "highlights": [
+      "无需高成本训练即可修改模型",
+      "支持在消费级显卡上运行4位量化",
+      "可抑制谄媚、审查及调整情感"
+    ],
+    "tags": [
+      "大语言模型",
+      "行为修改",
+      "本地运行"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-21T05:51:20.186339+00:00"
+  },
+  "ladybirdbrowser/ladybird": {
+    "one_liner": "采用多进程架构的真正独立现代Web浏览器。",
+    "what_it_does": "提供独立于Chromium和WebKit的浏览器引擎，解决现有浏览器隐私和架构限制痛点。采用多进程沙盒隔离网站内容和渲染，适合关注隐私安全、希望使用非主流独立浏览器的Linux、macOS和Windows用户。",
+    "highlights": [
+      "完全独立的新创Web标准引擎",
+      "多进程架构与严格的沙盒隔离",
+      "支持Linux、macOS和Windows(WSL2)"
+    ],
+    "tags": [
+      "Web浏览器",
+      "开源",
+      "Rust"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-21T05:51:20.186339+00:00"
   }
 }
