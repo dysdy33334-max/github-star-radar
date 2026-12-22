@@ -1,243 +1,4 @@
 {
-  "heygen-com/hyperframes": {
-    "one_liner": "开源AI视频编辑器，支持用HTML写代码并渲染为MP4视频",
-    "what_it_does": "该工具将HTML和CSS转化为确定性的MP4视频，允许用户通过编写代码或让AI代理（如Claude Code）生成视频。它解决传统视频编辑依赖复杂软件的问题，适合开发者、创意人员及希望用代码控制视频细节的场景。",
-    "highlights": [
-      "通过编写HTML代码生成视频",
-      "支持AI编程助手作为渲染核心",
-      "输出结果具有确定性"
-    ],
-    "tags": [
-      "视频生成",
-      "代码化编辑",
-      "开源工具"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-14T14:24:20.596185+00:00"
-  },
-  "huami1314/facet": {
-    "one_liner": "iOS系统定制工具，支持钱包卡片、状态栏及图标深度美化",
-    "what_it_does": "Facet是一款iOS系统级定制工具，允许用户修改钱包卡面、自定义应用图标、更改状态栏显示内容（如运营商名称、网络类型）等。它适合希望深度个性化iPhone外观与系统细节且支持iOS 16.0至27.3 RC的用户。",
-    "highlights": [
-      "支持钱包卡片与状态栏深度定制",
-      "可替换应用图标并自动隐藏原应用",
-      "提供一键恢复系统默认设置功能"
-    ],
-    "tags": [
-      "iOS定制",
-      "系统美化",
-      "桌面环境"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-14T14:24:20.596185+00:00"
-  },
-  "hejingzhouai/geminidock": {
-    "one_liner": "将macOS Gemini应用转为后台MCP子代理，供AI编码工具调用",
-    "what_it_does": "该工具利用macOS辅助功能API将本机的Gemini应用封装为无窗口的后台CLI与MCP代理服务。它让Claude Code、Codex等AI代理可以将任务（如代码修改、写测试）派给Gemini处理，且全程不抢占前台，适合Apple Silicon架构用户。",
-    "highlights": [
-      "后台运行零弹窗，不干扰用户操作",
-      "支持作为MCP子代理被主流AI编程工具调用",
-      "仅依赖本机官方客户端，无中间反代"
-    ],
-    "tags": [
-      "MCP协议",
-      "AI代理",
-      "macOS自动化"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-14T14:24:20.596185+00:00"
-  },
-  "lovisdotio/cloud-lab": {
-    "one_liner": "基于WebGL 2的实时体积云渲染引擎，支持自定义光照与气流",
-    "what_it_does": "Cloud Lab是一个用于在浏览器中渲染体积云的开源引擎，支持种子生成、气流动画及实时光照管线。它允许开发者通过简单的JavaScript集成到静态网站中，适合需要为Web应用添加逼真天空背景或视觉效果的开发者。",
-    "highlights": [
-      "基于WebGL 2实现实时体积渲染",
-      "无构建步骤，零依赖直接集成",
-      "支持多种云层家族与光照设置"
-    ],
-    "tags": [
-      "WebGL",
-      "3D渲染",
-      "前端图形"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-14T14:24:20.596185+00:00"
-  },
-  "alishahryar1/free-claude-code": {
-    "one_liner": "聚合多模型代理，让终端和IDE免费使用Claude Code及多种AI编程工具",
-    "what_it_does": "该项目通过聚合多家AI提供商，让Claude Code、Codex、Cursor等12种编程工具能够免费调用不同模型。它解决了单一模型限制的问题，让用户在终端、IDE甚至浏览器中以合规方式获得大量免费Token，适合预算有限的开发者。",
-    "highlights": [
-      "支持12种AI编程工具与多家模型提供商",
-      "保留原生流式传输与工具调用能力",
-      "提供超过13亿免费Token额度"
-    ],
-    "tags": [
-      "AI编程工具",
-      "模型聚合",
-      "终端代理"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-14T14:24:20.596185+00:00"
-  },
-  "genymobile/scrcpy": {
-    "one_liner": "基于C语言的高性能安卓设备投屏与远程控制工具。",
-    "what_it_does": "解决用户需要在电脑上查看和控制安卓手机的需求，它通过USB或无线网络将手机屏幕画面和声音实时镜像到电脑上，并允许用键鼠操作手机。特别适合需要频繁调试、录屏或演示手机内容的开发者和高级用户。",
-    "highlights": [
-      "极低延迟与快速启动，秒级显示画面",
-      "无需ROOT权限或安装额外应用，对手机无侵入",
-      "支持音频转发、游戏手柄及虚拟显示等高级功能"
-    ],
-    "tags": [
-      "安卓工具",
-      "屏幕镜像",
-      "远程控制",
-      "开源软件"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-14T14:24:26.054084+00:00"
-  },
-  "horizon-rust/horizon": {
-    "one_liner": "用Rust语言完全重写的高性能《我的世界》客户端。",
-    "what_it_does": "为追求极致画质的玩家提供更流畅的生存与创造体验，支持无缝连接原版服务器与现有存档。它通过底层语言优化大幅提升帧率和减少内存消耗，适合受限于硬件或追求高帧率的玩家及服务器开发者。",
-    "highlights": [
-      "底层用Rust重写，性能与内存表现显著优化",
-      "支持超远视距渲染、HDR及独立的高性能服务器端",
-      "拥有自研模组系统与着色器包支持"
-    ],
-    "tags": [
-      "游戏客户端",
-      "Rust",
-      "高性能优化",
-      "Minecraft"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-14T14:24:26.054084+00:00"
-  },
-  "openai/skills": {
-    "one_liner": "为AI代理（如Codex）提供标准化技能与指令包的目录。",
-    "what_it_does": "将特定的任务流程封装成“技能”，让AI代理能像调用工具一样直接获取并执行复杂指令。目前已标记为弃用，旨在引导开发者转向最新的OpenAI Plugins规范，适合希望自动化特定AI工作流程的开发者。",
-    "highlights": [
-      "采用“一次编写，随处使用”的可复用技能架构",
-      "包含官方精选与实验性技能库",
-      "提供标准化的指令与脚本打包规范"
-    ],
-    "tags": [
-      "AI代理",
-      "技能模块",
-      "OpenAI",
-      "自动化"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-14T14:24:26.054084+00:00"
-  },
-  "openai/openai-cookbook": {
-    "one_liner": "基于Jupyter Notebook的OpenAI API官方实战示例库。",
-    "what_it_does": "通过可执行的代码示例，直观地展示如何调用OpenAI API实现各种常见任务（如数据分析、文本生成）。它为开发者提供了从API密钥配置到复杂提示词工程的完整指南，非常适合需要快速上手API的AI应用开发者。",
-    "highlights": [
-      "提供在线交互式的Notebook运行环境",
-      "涵盖大量常见应用场景的即用型代码片段",
-      "概念可平移，适合跨语言参考学习"
-    ],
-    "tags": [
-      "API示例",
-      "机器学习",
-      "开发指南",
-      "OpenAI"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-14T14:24:26.054084+00:00"
-  },
-  "qbittorrent/qbittorrent": {
-    "one_liner": "基于Qt和libtorrent开发的高性能跨平台BT下载客户端。",
-    "what_it_does": "提供一个快速、稳定且功能丰富的BitTorrent下载客户端，支持完整的Unicode及高级下载管理。它集成了国家IP解析和完整的PGP签名验证，适合追求稳定、安全且无广告干扰的大数据量下载需求。",
-    "highlights": [
-      "基于C++/Qt开发，跨平台且运行稳定",
-      "支持深度功能与IP国家归属地解析",
-      "官方提供数字签名以保证下载安全"
-    ],
-    "tags": [
-      "下载工具",
-      "P2P",
-      "C++",
-      "BitTorrent"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-14T14:24:26.054084+00:00"
-  },
-  "rindig/icm-architect": {
-    "one_liner": "基于文件夹结构的智能体架构设计技能库",
-    "what_it_does": "该项目提供了一种“可解释上下文方法论”（ICM），通过特定的文件夹结构来替代复杂的代码编排，让单一智能体按步骤读取文件即可完成工作。它支持将现有的项目或想法重构为标准的智能体工作区，适用于希望简化多智能体框架开发、追求高透明度和易维护性的开发者或团队。",
-    "highlights": [
-      "以文件夹结构替代代码编排",
-      "支持多种主流AI智能体平台",
-      "提供构建与重构双模式"
-    ],
-    "tags": [
-      "智能体架构",
-      "提示词工程",
-      "自动化工作流"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-14T14:24:38.187847+00:00"
-  },
-  "jesdga95/basalt": {
-    "one_liner": "针对NVIDIA Blackwell显卡优化的本地大模型推理引擎",
-    "what_it_does": "Basalt是一款专为新一代Blackwell架构GPU（如DGX Spark、RTX 40/50系列新卡）优化的本地LLM推理引擎。它通过高效利用显存和系统内存（处理混合专家模型），实现了高性能的本地部署，并兼容OpenAI和Anthropic的API接口，适合希望在消费级或工作站硬件上运行最新大模型的用户。",
-    "highlights": [
-      "深度优化Blackwell架构性能",
-      "支持混合专家模型内存卸载",
-      "兼容OpenAI与Anthropic API"
-    ],
-    "tags": [
-      "本地推理",
-      "GPU优化",
-      "大模型部署"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-14T14:24:38.187847+00:00"
-  },
-  "larpcity/larp": {
-    "one_liner": "Windows下运行Xbox Series游戏的兼容层修改版",
-    "what_it_does": "LarpCity是名为VIctory的兼容层的修改版本，旨在让Xbox Series游戏能够在Windows系统上原生运行。它不包含游戏本体，需要用户自备游戏文件，主要解决了跨平台游戏兼容性难题，适合希望在PC上体验主机独占或首发游戏内容的玩家。",
-    "highlights": [
-      "基于VIctory兼容层开发",
-      "支持Windows原生运行Xbox游戏",
-      "社区维护且不含游戏资产"
-    ],
-    "tags": [
-      "游戏兼容层",
-      "Windows开发",
-      "跨平台游戏"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-14T14:24:38.187847+00:00"
-  },
   "walidboulanouar/freefall": {
     "one_liner": "macOS 语音屏幕智能体，支持任意模型实现边说边操作",
     "what_it_does": "这是 OpenAI Skydive 的开源替代方案，专为 macOS 设计。它允许用户通过语音和屏幕流与电脑交互，支持在说话的同时立即执行操作。兼容 OpenAI、Anthropic、Gemini 等主流模型或本地模型，适合需要高效语音控制桌面应用的开发者。",
@@ -2143,5 +1904,266 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-21T05:51:20.186339+00:00"
+  },
+  "soci-art/3ufpsync-ios": {
+    "one_liner": "iOS 原生应用，用于安装 3uTools 加密 IPA 及内置无线回环隧道。",
+    "what_it_does": "解决 iOS 设备无法直接安装 3uTools 签名应用的问题，通过内置回环隧道和 3u 授权机制，让用户能在一台手机上完成配对、授权和安装。适合需要分发或测试 3u 签名应用且希望避免依赖外部 VPN 工具的用户。",
+    "highlights": [
+      "内置回环隧道，无需额外安装 LocalDevVPN",
+      "自动处理 3u 授权与 FairPlay 凭证匹配",
+      "支持批量安装及从其他 App 直接打开 IPA"
+    ],
+    "tags": [
+      "iOS开发",
+      "应用分发",
+      "签名工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T06:49:16.809634+00:00"
+  },
+  "lexuge/robotic": {
+    "one_liner": "网络层工具，用于屏蔽来自 Anthropic 源 IP 的网络流量。",
+    "what_it_does": "通过识别并拦截 Anthropic 服务的已知源网络地址，阻止相关流量。适用于需要屏蔽特定 AI 服务商连接、或进行网络访问控制与安全测试的场景，主要面向网络安全研究人员或网络管理员。",
+    "highlights": [
+      "针对性屏蔽 Anthropic 源网络",
+      "基于源 IP 识别机制",
+      "适用于网络访问控制场景"
+    ],
+    "tags": [
+      "网络安全",
+      "网络过滤",
+      "流量拦截"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T06:49:16.809634+00:00"
+  },
+  "whstudio123/chipcell": {
+    "one_liner": "单芯片 LTE 基站项目，使用 ESP32-S31 为手机提供 4G 网页服务。",
+    "what_it_does": "探索 LTE 基站的极简形态，将无线收发、用户鉴权与 Web 服务集成在单个 ESP32-S31 芯片上。适合嵌入式通信研究者、RF 硬件爱好者及需要验证 LTE 协议栈底层实现的人员，必须在屏蔽实验室中使用。",
+    "highlights": [
+      "单芯片集成射频、基带与鉴权功能",
+      "支持 5G TDD 2500MHz 频段测试",
+      "已在 iPhone 与 Android 真机上完成注册验证"
+    ],
+    "tags": [
+      "嵌入式通信",
+      "LTE基站",
+      "射频硬件"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T06:49:16.809634+00:00"
+  },
+  "nvidia/garak": {
+    "one_liner": "LLM 漏洞扫描器，用于检测大型语言模型应用的安全与可靠性弱点。",
+    "what_it_does": "提供 190 多种探针，模拟恶意提示、幻觉、数据泄露等攻击场景，评估 LLM 应用的安全边界。适合 AI 安全团队、红队测试人员及 LLM 应用开发者在上线前进行系统性压力测试。",
+    "highlights": [
+      "覆盖提示注入、越狱、毒性生成等攻击",
+      "支持静态、动态与自适应多种探针策略",
+      "类似 nmap 的 LLM 安全评估框架"
+    ],
+    "tags": [
+      "LLM安全",
+      "红队测试",
+      "AI评估"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T06:49:16.809634+00:00"
+  },
+  "affaan-m/ecc": {
+    "one_liner": "AI 代理性能优化系统，为 Claude Code 等工具提供技能与记忆增强。",
+    "what_it_does": "通过集成技能库、直觉模式、记忆机制与安全模块，提升 LLM 编码代理在复杂开发任务中的表现。适合使用 Claude Code、Codex 等 AI 编程工具的高级用户，用于优化工作流和增强代理决策能力。",
+    "highlights": [
+      "支持多编码代理平台统一增强",
+      "内置安全与记忆机制优化",
+      "开源核心与 Pro 托管版结合"
+    ],
+    "tags": [
+      "AI代理",
+      "编码工具",
+      "性能优化"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T06:49:16.809634+00:00"
+  },
+  "21ar/open-ui": {
+    "one_liner": "收录2500+真实应用UI交互模式的开源参考库，辅助设计与AI开发",
+    "what_it_does": "解决设计师和开发者缺乏高质量交互参考的痛点，提供从500多个真实应用中提取的UI动效与交互模式库。通过提供设计指南和代码片段，支持设计师直接借鉴，也允许AI代理读取模式数据以自动生成适配项目的交互逻辑。",
+    "highlights": [
+      "包含2500+个经过验证的UI交互案例",
+      "提供AI代理可读取的结构化设计指南",
+      "支持从真实应用录屏到代码实现的完整参考"
+    ],
+    "tags": [
+      "UI/UX设计",
+      "前端开发",
+      "交互参考",
+      "AI辅助开发"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T06:49:44.688459+00:00"
+  },
+  "deepseek-ai/3fs": {
+    "one_liner": "面向AI训练与推理场景的高性能分布式文件存储系统",
+    "what_it_does": "解决传统文件系统无法满足大规模AI模型数据读取和存储需求的痛点。通过结合现代SSD与RDMA网络，提供共享存储层，简化分布式应用开发。适用于需要高效数据准备、快速数据加载及模型检查点存储的AI工程团队。",
+    "highlights": [
+      "采用CRAQ架构实现强一致性数据读写",
+      "提供FUSE及用户态高性能I/O接口",
+      "支持纠删码与KV缓存客户端提升存储效率"
+    ],
+    "tags": [
+      "分布式存储",
+      "AI基础设施",
+      "高性能计算",
+      "文件系统"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T06:49:44.688459+00:00"
+  },
+  "anomalyco/rune": {
+    "one_liner": "支持多平台的Rust原生GPU渲染UI框架",
+    "what_it_does": "解决跨平台原生应用开发中渲染性能与一致性难以兼顾的痛点。提供独立的渲染、文本与布局引擎，支持在macOS、Windows、iOS、Android及Web上运行。特别支持无头模式，允许AI代理通过脚本驱动UI并生成测试截图，适合追求极致性能与自动化测试的开发者。",
+    "highlights": [
+      "基于Rust语言，零外部依赖",
+      "支持所有主流平台与Web端",
+      "内置无头渲染模式支持自动化测试"
+    ],
+    "tags": [
+      "GUI框架",
+      "Rust",
+      "跨平台开发",
+      "GPU渲染"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T06:49:44.688459+00:00"
+  },
+  "huskerminion/techo5": {
+    "one_liner": "为Echo智能屏刷入Alpine Linux并接入Home Assistant的固件",
+    "what_it_does": "解决智能音箱依赖亚马逊云服务及隐私泄露的问题。通过替换原Android/Fire OS系统，将Echo Show等设备转变为支持本地语音唤醒的Home Assistant卫星节点。用户可获得SSH权限、私有化语音控制及无云依赖的屏幕功能，适合注重隐私的智能家居极客。",
+    "highlights": [
+      "完全去除亚马逊云服务依赖，支持离线运行",
+      "提供SSH访问与A/B双分区空中升级",
+      "支持双唤醒词与本地化语音助手定制"
+    ],
+    "tags": [
+      "智能家居",
+      "开源固件",
+      "Home Assistant",
+      "Linux"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T06:49:44.688459+00:00"
+  },
+  "zhulinsen/daily_stock_analysis": {
+    "one_liner": "基于LLM的多市场股票智能分析与自动推送系统",
+    "what_it_does": "解决投资者处理多市场数据滞后及人工分析效率低下的痛点。利用大模型聚合A股、美股等七大市场数据与实时新闻，生成包含评分与买卖点位的决策仪表盘。支持零成本定时运行并自动推送到企业微信或邮件，适合需要每日量化辅助的股民与投研人员。",
+    "highlights": [
+      "覆盖A股/美股/港股等七大市场多源数据",
+      "生成包含风险提示与操作清单的AI决策报告",
+      "支持多种IM平台与企业邮箱的自动化推送"
+    ],
+    "tags": [
+      "量化金融",
+      "LLM应用",
+      "股票分析",
+      "自动化推送"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T06:49:44.688459+00:00"
+  },
+  "scenario-labs/skills": {
+    "one_liner": "让AI编程助手直接产出可用图像、视频及3D素材的技能包",
+    "what_it_does": "解决AI编程助手无法稳定生成高质量多模态内容的痛点。它通过MCP协议让Agent调用Scenario服务生成资产，并包含驱动Blender、Unreal等软件的专家团队，帮助开发者在游戏和创意项目中批量产出生产级素材。",
+    "highlights": [
+      "兼容Claude Code等70多种AI编程工具",
+      "内置Blender、Maya等DCC软件操控专家团",
+      "支持角色一致性校验及生成前价格预估"
+    ],
+    "tags": [
+      "MCP协议",
+      "AI多模态生成",
+      "游戏开发工具",
+      "编程智能体"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T06:49:53.555900+00:00"
+  },
+  "horizon-rust/horizon": {
+    "one_liner": "用Rust重写的高性能《我的世界》兼容客户端",
+    "what_it_does": "解决原版Minecraft客户端性能瓶颈问题。采用Rust从头重写引擎，支持直接读取原有存档并连接主流服务器，大幅降低内存占用并提升渲染性能，适合追求极致流畅体验的玩家及Mod开发者。",
+    "highlights": [
+      "完全兼容现有存档和Java版服务器",
+      "支持超视距渲染、HDR及动态光源",
+      "提供高性能低内存的专用服务器"
+    ],
+    "tags": [
+      "游戏引擎",
+      "Rust",
+      "高性能客户端",
+      "Minecraft"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T06:49:53.555900+00:00"
+  },
+  "guangyiding/oppo-pad-mini-macos-release": {
+    "one_liner": "在OPPO小平板上运行原生macOS的固件与指南",
+    "what_it_does": "解决ARM安卓平板无法运行macOS的限制。通过裸金属技术让骁龙8 Gen 5设备运行原生ARM64 macOS 27.3，保留iPad级触控交互与全血桌面功能，满足用户在小尺寸设备上体验macOS生产力的需求。",
+    "highlights": [
+      "支持Android与macOS无损双系统",
+      "适配144Hz高刷屏与主动式触控笔",
+      "实现原生AirDrop与AV1硬件解码"
+    ],
+    "tags": [
+      "系统移植",
+      "macOS",
+      "双系统",
+      "固件"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T06:49:53.555900+00:00"
+  },
+  "lemomo-ai/lemo-opuscar": {
+    "one_liner": "让AI编程助手用代码生成99种风格影片的插件",
+    "what_it_does": "解决缺乏视频生成模型时制作影片素材的难题。提供99种现成风格及纯代码演示，引导编程智能体在本地通过生成像素和帧来“制作”电影，无需依赖耗时的外部视频模型，适合快速生成创意演示。",
+    "highlights": [
+      "提供99种开箱即用的影片风格",
+      "完全基于代码生成，不依赖视频模型",
+      "支持自定义风格并保留配置"
+    ],
+    "tags": [
+      "视频生成",
+      "编程智能体",
+      "创意工具",
+      "代码生成"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-22T06:49:53.555900+00:00"
   }
 }
