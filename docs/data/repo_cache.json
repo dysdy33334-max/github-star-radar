@@ -1,406 +1,4 @@
 {
-  "lymvista/deskdive": {
-    "one_liner": "基于 Rust 的轻量级开源本地桌面自动化与 AI 交互工具",
-    "what_it_does": "DeskDive 是一个仅 16MB 的本地应用程序，旨在替代 OpenAI Skydive。它通过毫秒级响应支持跨平台（Linux/Windows/macOS）的屏幕捕获和桌面操作，并允许用户接入任意大语言模型（如 DeepSeek、Ollama）或 MCP 服务器。适合需要高效、隐私安全且低延迟的桌面自动化或 AI 代理交互场景。",
-    "highlights": [
-      "超小体积：编译后仅 16.3 MB 的原生 Rust 二进制文件，无 Electron 依赖",
-      "毫秒级延迟：屏幕捕获低于 6ms，点击操作 10-15ms，响应极快",
-      "模型无关：支持 DeepSeek、Gemini、Ollama 及任意 OpenAI 兼容 API",
-      "MCP 集成：可直接连接 Claude Code、Cursor 等编码代理"
-    ],
-    "tags": [
-      "桌面自动化",
-      "Rust",
-      "AI Agent",
-      "MCP"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:10.917388+00:00"
-  },
-  "azakhary/humanoit": {
-    "one_liner": "浏览器端的开源 3D 角色编辑器，支持身体、面部、毛发及服装制作",
-    "what_it_does": "Humanoit 将 MetaHuman、Ornatrix 和 Marvelous Designer 的核心功能整合在一个浏览器标签页中，允许用户雕刻角色身体面部、梳理发丝以及设计并模拟服装。它无需 AI 账户，适合独立开发者、游戏设计师或艺术家在本地环境中快速创建和迭代 3D 角色资产。",
-    "highlights": [
-      "一体化工作流：在单一编辑器中完成身体雕刻、发丝整理和服装模拟",
-      "纯浏览器运行：基于 Chrome/Edge，无需安装重型 3D 软件",
-      "本地化部署：通过 Companion 工具在本地处理文件，保护隐私且无需云端"
-    ],
-    "tags": [
-      "3D建模",
-      "WebGL",
-      "角色设计",
-      "前端开发"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:10.917388+00:00"
-  },
-  "shanraisshan/claude-code-best-practice": {
-    "one_liner": "Claude Code 最佳实践指南，涵盖子代理、命令及高级工作流配置",
-    "what_it_does": "该仓库提供了从“直觉编码”到“代理工程”的系统化实践资料，详解了 Claude Code 的子代理、自定义命令、Skills、Hooks 及 MCP 服务器等高级功能。适合希望最大化利用 Claude Code 进行复杂工程化开发的开发者，帮助构建更规范、高效的 AI 辅助编程工作流。",
-    "highlights": [
-      "系统化教程：涵盖 Agents, Commands, Skills 等核心概念与配置",
-      "工程化思维：指导用户从简单提示词向结构化代理工程转型",
-      "丰富示例：包含单仓与多仓场景的 Skills 实践及工作流编排"
-    ],
-    "tags": [
-      "AI 编程",
-      "最佳实践",
-      "Claude Code",
-      "开发工作流"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:10.917388+00:00"
-  },
-  "vanwayplus/open_solved_jepa": {
-    "one_liner": "对 “Solved JEPA” 论文的第三方独立复现与基准测试审计工具",
-    "what_it_does": "此项目并非官方代码，而是基于作者过往开源组件（如 SADL/INTACT-JEPA）对近期病毒式传播的 “I Have Solved JEPA” 说法进行独立复现和压力测试。它提供了一套独立的基准测试套件，用于验证零模板中心化 CKA 对齐机制的有效性，适合机器学习研究人员验证特定声明。",
-    "highlights": [
-      "独立审计：针对未发布的官方声明进行第三方压力测试",
-      "完整基准：包含官方 40 项 LIBERO 任务及 3D 双向反转测试",
-      "透明复现：基于零手写模板，使用纯居中对齐进行端到端重建"
-    ],
-    "tags": [
-      "机器学习",
-      "JEPA",
-      "代码复现",
-      "基准测试"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:10.917388+00:00"
-  },
-  "ds-kimi/keytremor": {
-    "one_liner": "利用 MacBook 内置运动传感器读取用户键盘输入的安全研究工具",
-    "what_it_does": "keytremor 展示了如何通过 macOS 的加速度计和陀螺仪数据，在无需麦克风或键盘记录器的情况下推断用户正在输入的字符。它提供了一个浏览器游戏演示、完整评估数据集及防御策略，揭示了本地硬件侧信道的隐私风险，适合安全研究员和隐私保护专家研究。",
-    "highlights": [
-      "硬件侧信道：利用 800Hz 采样的运动传感器数据识别按键振动特征",
-      "高准确率：在未见过的会话中，结合语言模型可达 93% 字符恢复率",
-      "无需权限：演示了 macOS 中无需用户提示即可获取传感器数据的风险"
-    ],
-    "tags": [
-      "信息安全",
-      "隐私保护",
-      "侧信道攻击",
-      "Python"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:10.917388+00:00"
-  },
-  "nexu-io/opentv": {
-    "one_liner": "开源AI短剧与动态漫画制作平台，支持本地化低成本全球分发",
-    "what_it_does": "针对AI视频制作成本高、工作流复杂的痛点，提供200+可一键混搭的短剧与漫画模板。支持本地优先运行，通过MCP协议集成多种编码智能体，以十分之一的成本生成多语言视频并适配TikTok等全球平台，适合独立创作者及中小团队。",
-    "highlights": [
-      "210+可复用短剧工作流",
-      "本地运行零登录支持BYOK",
-      "一键多语言口型同步生成"
-    ],
-    "tags": [
-      "AI视频生成",
-      "短剧制作",
-      "开源工具"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:21.261525+00:00"
-  },
-  "identitycop/car-negotiation-skill": {
-    "one_liner": "基于Claude的购车邮件谈判技能包，批量询价打破信息差",
-    "what_it_does": "解决购车时因信息不对称导致的高价问题，将传统4S店面对面谈判转化为邮件批量询价。自动解析VIN码识别库存，同时联系多家经销商进行价格博弈，通过书面报价评分卡确保最终交易透明且具备法律效力，适合计划购买汽车的消费者。",
-    "highlights": [
-      "批量邮件询价替代人工谈判",
-      "自动解析工厂激励与库存利息",
-      "书面报价全流程追踪评分"
-    ],
-    "tags": [
-      "生活技能",
-      "AI代理",
-      "购物指南"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:21.261525+00:00"
-  },
-  "zaneris/passenger": {
-    "one_liner": "跨平台C#/.NET开源IDE，内置逆向调试器与热重载功能",
-    "what_it_does": "为C#和.NET开发者提供免费的跨平台IDE环境，核心解决调试难和性能分析痛点。支持运行时逆向查看变量值、热重载代码修改及CPU内存分析，内置数据库工具和MCP服务让编码智能体也能操作，适合追求高效开发体验的工程师。",
-    "highlights": [
-      "支持逆向调试回溯变量值",
-      "内置CPU与内存分析器",
-      "支持AI智能体MCP接口"
-    ],
-    "tags": [
-      "IDE",
-      "调试工具",
-      ".NET开发"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:21.261525+00:00"
-  },
-  "jamwithai/production-agentic-rag-course": {
-    "one_liner": "生产级RAG系统实战课程，从零构建arXiv论文助手",
-    "what_it_does": "针对RAG开发停留在理论层的痛点，通过构建arXiv论文助手项目落地工程实践。课程强调先夯实BM25关键词检索基础再结合向量混合搜索，涵盖Docker部署、数据管道及Langfuse监控，帮助开发者掌握企业级AI系统开发标准流程。",
-    "highlights": [
-      "生产级RAG系统全栈实战",
-      "混合检索与数据管道构建",
-      "本地LLM与监控集成"
-    ],
-    "tags": [
-      "AI教学",
-      "RAG系统",
-      "Python项目"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:21.261525+00:00"
-  },
-  "aquasecurity/trivy": {
-    "one_liner": "多目标安全漏洞扫描器，覆盖容器、代码及云环境",
-    "what_it_does": "提供全面的安全扫描能力，解决软件供应链中的漏洞配置及敏感信息泄露痛点。支持扫描容器镜像、Kubernetes集群及Git仓库，识别CVE漏洞、IaC配置错误及软件许可证问题，集成于CI/CD流水线，适合安全团队及DevOps工程师使用。",
-    "highlights": [
-      "多目标统一安全扫描",
-      "深度检测敏感信息泄露",
-      "丰富生态与CI/CD集成"
-    ],
-    "tags": [
-      "安全扫描",
-      "DevOps",
-      "漏洞检测"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:21.261525+00:00"
-  },
-  "gofiber/fiber": {
-    "one_liner": "基于Go语言的高性能Web框架，灵感源自Express",
-    "what_it_does": "解决Go开发Web应用时的性能与开发效率痛点，提供极简的API设计和零内存分配特性。它非常适合构建高并发的REST API和微服务，让开发者能以类似Node.js Express的快速节奏享受Go的极致性能。",
-    "highlights": [
-      "基于Fasthttp引擎，性能极高",
-      "零内存分配设计",
-      "支持QUIC协议"
-    ],
-    "tags": [
-      "Web框架",
-      "高性能",
-      "Go语言"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:25.725709+00:00"
-  },
-  "vllm-project/vllm-ascend": {
-    "one_liner": "vLLM在华为昇腾NPU上的社区维护硬件插件",
-    "what_it_does": "解决大模型推理在国产硬件生态下的适配问题，让vLLM框架能够高效运行在华为Ascend芯片上。它适合希望利用国产算力部署LLM推理服务，同时保持vLLM高性能特性的企业和技术团队。",
-    "highlights": [
-      "支持华为Ascend NPU",
-      "vLLM官方硬件插件",
-      "社区活跃维护"
-    ],
-    "tags": [
-      "大模型推理",
-      "国产硬件",
-      "vLLM"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:25.725709+00:00"
-  },
-  "hindsightai/hindsight": {
-    "one_liner": "赋予AI智能体“学习”能力的长期记忆系统",
-    "what_it_does": "超越传统RAG和知识图谱，让AI智能体不仅“记住”对话历史，更能通过“保留、回忆、反思”机制实现长期学习与进化。它适合需要构建具有持续进化能力的复杂AI助手或智能体应用的开发者。",
-    "highlights": [
-      "超越RAG的长期记忆",
-      "支持智能体学习机制",
-      "MIT开源协议"
-    ],
-    "tags": [
-      "AI记忆",
-      "智能体",
-      "长期学习"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:25.725709+00:00"
-  },
-  "mksglu/context-mode": {
-    "one_liner": "本地插件，通过沙箱和搜索极大压缩编程AI上下文",
-    "what_it_does": "解决编程AI Agent在处理大量工具输出时上下文窗口溢出和成本过高的问题。它将工具输出存储在本地SQLite中，只向AI返回必要片段，支持Claude Code等11种编程Agent，实现99%的上下文字节节省。",
-    "highlights": [
-      "99%上下文字节节省",
-      "支持11种编程Agent",
-      "本地零遥测隐私安全"
-    ],
-    "tags": [
-      "编程助手",
-      "上下文管理",
-      "本地插件"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:25.725709+00:00"
-  },
-  "langbot-app/langbot": {
-    "one_liner": "将AI智能体嵌入各类聊天软件的开源平台",
-    "what_it_does": "解决AI能力无法直接应用于日常沟通工具的痛点，支持将GPT、Dify等AI后端接入Slack、微信、Discord、Telegram等10余种聊天应用。它适合需要搭建多平台AI客服、社区管理或自动化工作流的用户和开发者。",
-    "highlights": [
-      "支持10余种聊天平台",
-      "集成多种AI模型",
-      "可视化工作流构建"
-    ],
-    "tags": [
-      "AI聊天机器人",
-      "多平台集成",
-      "自动化"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:25.725709+00:00"
-  },
-  "purpledoubled/locally-uncensored": {
-    "one_liner": "无需Docker和云端，在本地桌面一键运行聊天、绘图、视频生成及编程代理的全能AI应用。",
-    "what_it_does": "解决用户希望使用AI但不想配置终端、Docker或上传数据到云端的痛点。它将聊天、图像/视频生成和代码代理集成在一个应用中，支持Windows、macOS、Linux甚至Android，适合追求隐私和离线体验的普通用户及开发者。",
-    "highlights": [
-      "零配置部署，无需Docker和命令行",
-      "集成多模态AI功能与编程代理",
-      "完全本地运行，数据私有化"
-    ],
-    "tags": [
-      "本地AI",
-      "桌面应用",
-      "全栈工具"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:33.718368+00:00"
-  },
-  "lostfnm/hotd0g": {
-    "one_liner": "iOS 15至27.3系统的沙盒逃逸漏洞利用工具，可突破系统限制访问敏感目录。",
-    "what_it_does": "针对iOS系统的安全研究人员工具，利用siriactionsd和PhotosFileProvider中的漏洞实现沙盒逃逸。它允许用户读写移动用户目录下的文件，适合进行iOS内核安全审计、越狱研究或漏洞挖掘的专业人士。",
-    "highlights": [
-      "支持iOS 15至27.3广泛版本",
-      "利用XPC接口实现沙盒逃逸",
-      "绕过系统文件访问限制"
-    ],
-    "tags": [
-      "iOS安全",
-      "沙盒逃逸",
-      "漏洞利用"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:33.718368+00:00"
-  },
-  "arnasdon/wacrm": {
-    "one_liner": "基于WhatsApp官方API的自托管开源CRM，支持团队共享收件箱与无代码销售自动化。",
-    "what_it_does": "为中小企业提供数据主权优先的客户关系管理方案，解决第三方SaaS订阅费用高和数据隐私问题。提供共享收件箱、销售管道和广播功能，用户可Fork代码定制品牌并自行部署，适合重视数据安全的电商或销售团队。",
-    "highlights": [
-      "数据存储在用户自有Supabase项目",
-      "无按坐席收费，MIT开源协议",
-      "支持无代码工作流自动化"
-    ],
-    "tags": [
-      "CRM系统",
-      "WhatsApp集成",
-      "自托管软件"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:33.718368+00:00"
-  },
-  "microsoft/freehand": {
-    "one_liner": "极简主义Agent运行框架，仅提供Bash工具与上下文控制，让前沿大模型自主决策。",
-    "what_it_does": "挑战传统Agent预设工作流范式，主张给顶级模型提供最少限制（约200词提示词+Bash工具），由模型自主管理上下文。在基准测试中表现优于Codex等工具，适合使用前沿大模型（如Claude、GPT）的开发者构建高效智能体。",
-    "highlights": [
-      "极简设计，将控制权交给模型",
-      "在多模型基准测试中成本最低",
-      "提供上下文、成本和时间监控器"
-    ],
-    "tags": [
-      "AI Agent",
-      "模型评估",
-      "极简架构"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:33.718368+00:00"
-  },
-  "4lwayz/portwatch-vi": {
-    "one_liner": "实时追踪《GTA6》PC版重编译与模拟社区进展的GitHub Pages看板。",
-    "what_it_does": "解决GTA6 PC玩家等待官方支持期间的信息碎片化问题，自动抓取并展示各社区重编译项目的进度、里程碑和阻塞点。无需维护服务器，通过GitHub Actions每日更新，适合关注游戏移植技术演进的硬核玩家。",
-    "highlights": [
-      "每3小时自动刷新社区项目进度",
-      "统一评分体系展示各项目成熟度",
-      "纯静态部署，无需服务器成本"
-    ],
-    "tags": [
-      "游戏移植",
-      "实时追踪",
-      "静态网站"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:33.718368+00:00"
-  },
-  "tencent/loopforge": {
-    "one_liner": "自托管的智能编码代理编排平台，支持工作流自动化与人工审批",
-    "what_it_does": "解决团队在使用多个AI编码助手（如Claude Code、Codex等）时缺乏统一管理和安全沙箱的痛点。核心功能是将重复性的交付流程保存为可复用的LOOP工作流，包含脚本执行和人工检查点，确保在自有基础设施上安全、可控地交付代码。适合需要标准化AI辅助开发流程并保留最终审核权的工程团队。",
-    "highlights": [
-      "支持编排多种主流AI编码CLI工具",
-      "内置Docker沙箱确保执行安全",
-      "可保存重复流程为标准化LOOP工作流"
-    ],
-    "tags": [
-      "AI代理编排",
-      "DevOps",
-      "工作流自动化"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:41.084628+00:00"
-  },
-  "mengto/skills": {
-    "one_liner": "面向AI编码助手的网页设计与3D交互技能包，含SKILL.md定义",
-    "what_it_does": "解决使用Codex、Claude等AI助手生成高质量网页特效（如3D粒子、视差滚动、水墨动画）时缺乏具体技术指引的痛点。通过提供结构化的SKILL.md文件，让AI助手能够精准实现特定的视觉效果和交互逻辑。适合希望利用AI快速构建高级创意网页、游戏或影片场景的设计者与开发者。",
-    "highlights": [
-      "提供3D交互与网页特效专项技能",
-      "基于开源项目提炼的实用技巧",
-      "兼容多种主流AI编码代理工具"
-    ],
-    "tags": [
-      "AI提示工程",
-      "前端特效",
-      "Web3D"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-17T06:02:41.084628+00:00"
-  },
   "sirillm/siri-llm": {
     "one_liner": "iOS 脚本工具，将 Siri 问答和画图功能切换至自定义大模型",
     "what_it_does": "解决 Apple 原生 Siri 模型固定且不可控的痛点，通过 Surge、Stash 等工具实现本地代理，无需服务器即可将 Siri 的通用问答和绘图请求重定向到 Grok、Claude 或 DeepSeek 等第三方模型。支持联网搜索和图片生成，适合希望在苹果设备上使用私有或特定偏好 LLM 的高级用户。",
@@ -2291,5 +1889,530 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-23T06:12:34.589939+00:00"
+  },
+  "kalil0321/reverse-api-engineer": {
+    "one_liner": "将任意网站逆向分析并自动生成带类型提示的API客户端代码。",
+    "what_it_does": "它解决了手动抓包和拼接API的繁琐痛点。通过驱动AI智能体浏览网站并捕获网络流量，自动读取HAR文件并生成多语言的可用API客户端。适合需要快速对接第三方网站数据但缺乏后端文档的开发者。",
+    "highlights": [
+      "支持AI智能体自动浏览抓包",
+      "自动生成10种主流语言代码",
+      "兼容Claude、Cursor等AI工具"
+    ],
+    "tags": [
+      "开发者工具",
+      "逆向工程",
+      "API生成"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:18:29.274808+00:00"
+  },
+  "southforemancrack/lossless-scaling-desktop": {
+    "one_liner": "无损放大图像和视频的跨平台桌面应用。",
+    "what_it_does": "它利用多种算法在保持画质的前提下放大图片和视频。支持Windows 10及更高版本，无需编译器即可直接运行，适合需要对低分辨率素材进行无损放大的视频剪辑或设计用户。",
+    "highlights": [
+      "支持多种无损放大算法",
+      "兼容Windows 10及以上系统",
+      "免安装直接解压缩运行"
+    ],
+    "tags": [
+      "图像处理",
+      "视频放大",
+      "桌面应用"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:18:29.274808+00:00"
+  },
+  "ruvnet/ruview": {
+    "one_liner": "利用普通WiFi信号实现空间感知、生命体征监测和人员在场检测。",
+    "what_it_does": "它将路由器的WiFi无线电波转化为空间智能传感器，无需摄像头即可穿墙识别人物移动、测量心率呼吸。原生集成主流智能家居系统，适合对隐私敏感且需要无感监测家庭环境的用户。",
+    "highlights": [
+      "基于物理WiFi信号穿墙感知",
+      "无摄像头监测呼吸心率和跌倒",
+      "原生支持HomeKit和Matter协议"
+    ],
+    "tags": [
+      "物联网",
+      "空间计算",
+      "智能家居",
+      "生物特征识别"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:18:29.274808+00:00"
+  },
+  "houlong-xiong/harmonic-reasoning": {
+    "one_liner": "基于物理智能开源项目的反应式视觉-语言-动作策略开源实现。",
+    "what_it_does": "它解决了机器人长时程规划与实时反应无法兼顾的痛点。通过异步连续时间流的谐波推理机制，让模型在单一框架内同时思考和行动，适合研究具身智能和机器人控制的开发者。",
+    "highlights": [
+      "实现思考与动作异步同步",
+      "保持长时程任务连贯性",
+      "基于PyTorch构建的开源实现"
+    ],
+    "tags": [
+      "具身智能",
+      "机器人学",
+      "视觉语言模型",
+      "开源研究"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:18:29.274808+00:00"
+  },
+  "madriztra/madify": {
+    "one_liner": "基于Rust开发、体积仅约1MB的Windows极速轻量浏览器。",
+    "what_it_does": "它解决了主流浏览器臃肿卡顿的问题。采用原生Rust界面搭配WebView2内核，体积小巧且自带广告拦截与隐私自毁无痕标签页，适合配置较低或追求极致隐私与启动速度的Windows用户。",
+    "highlights": [
+      "纯Rust编写极小体积",
+      "自适应休眠控制内存占用",
+      "自动销毁的隐私无痕标签页"
+    ],
+    "tags": [
+      "Web浏览器",
+      "Rust",
+      "轻量应用",
+      "隐私保护"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:18:29.274808+00:00"
+  },
+  "taehnkim/webxtract": {
+    "one_liner": "从HTML中提取文章元数据与正文的轻量级JavaScript库",
+    "what_it_does": "解决网页爬取时解析HTML成本高、依赖多的痛点。它将原始HTML转换为纯文本或Markdown格式，并自动提取标题、作者和发布时间等关键信息。适合需要在Node或浏览器环境下快速清洗网页内容的开发者。",
+    "highlights": [
+      "零运行时依赖，极致轻量",
+      "支持提取正文为Markdown",
+      "压缩后体积小于100KB"
+    ],
+    "tags": [
+      "网页解析",
+      "JavaScript工具库",
+      "内容提取"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:18:39.723212+00:00"
+  },
+  "context-dot-dev/slopsans": {
+    "one_liner": "通过字体自动下划线标记AI陈词滥调的创意写作工具",
+    "what_it_does": "帮助用户在写作时直观识别缺乏个性的“AI味”套话。它利用OpenType上下文替换技术，在输入框中实时将常见的AI短语加上下划线，辅助用户优化文风。适合需要提升文章原创度、去AI化的写作者和内容创作者。",
+    "highlights": [
+      "基于OpenType字体技术的实时反馈",
+      "内置离线编辑器与草稿管理",
+      "支持本地运行保护隐私"
+    ],
+    "tags": [
+      "写作辅助",
+      "字体设计",
+      "去AI化"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:18:39.723212+00:00"
+  },
+  "erfanzar/inferrax": {
+    "one_liner": "基于Rust和Metal的Apple芯片本地LLM推理引擎",
+    "what_it_does": "专为Apple Silicon设计，旨在解决大模型本地部署内存占用高的问题。它通过有界选择性专家驻留技术，仅需约23GB内存即可运行95B参数的MoE模型。适合追求极致本地化、高隐私保护的Mac开发者。",
+    "highlights": [
+      "纯Rust实现，无Python依赖",
+      "高效MoE模型显存管理",
+      "兼容OpenAI与Anthropic接口"
+    ],
+    "tags": [
+      "LLM推理",
+      "Apple Silicon",
+      "Rust系统"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:18:39.723212+00:00"
+  },
+  "n8n-io/n8n": {
+    "one_liner": "可视化构建AI代理与工作流的自动化平台",
+    "what_it_does": "提供低代码画布与自定义代码相结合的界面，让用户轻松连接1500多种服务。它支持从原型设计到生产环境部署的全流程AI工作流管理，适合需要整合复杂业务逻辑并引入AI能力的团队。",
+    "highlights": [
+      "1500+现成集成连接",
+      "可视化拖拽与代码结合",
+      "支持自托管与云端部署"
+    ],
+    "tags": [
+      "工作流自动化",
+      "AI代理平台",
+      "低代码开发"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:18:39.723212+00:00"
+  },
+  "vllm-project/vllm": {
+    "one_liner": "高吞吐率且内存高效的LLM推理与服务平台",
+    "what_it_does": "解决大模型推理服务速度慢、显存占用高的问题。通过PagedAttention技术和连续批处理，实现接近硬件极限的吞吐量。它是目前业界最主流的开源LLM部署方案之一，适合生产级AI应用开发。",
+    "highlights": [
+      "PagedAttention显存管理",
+      "支持多种量化格式",
+      "极高的并发吞吐量"
+    ],
+    "tags": [
+      "LLM推理引擎",
+      "模型部署",
+      "高性能计算"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:18:39.723212+00:00"
+  },
+  "golang/go": {
+    "one_liner": "Go语言官方源码仓库，提供语言规范、编译器和标准库",
+    "what_it_does": "这是Go编程语言的官方项目，包含语言规范、编译器、工具链和标准库的完整实现。它解决了开发者需要获取最新Go工具链、阅读语言底层实现或提交语言级改进的需求，适合所有Go开发者、系统程序员以及希望深入理解Go运行机制的技术人员。",
+    "highlights": [
+      "Go语言唯一官方权威来源",
+      "包含编译器、解释器和标准库全源码",
+      "接受社区贡献以推动语言演进"
+    ],
+    "tags": [
+      "编程语言",
+      "官方实现",
+      "系统工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:18:45.930839+00:00"
+  },
+  "appwrite/appwrite": {
+    "one_liner": "开源后端即服务平台，支持认证、数据库、存储等全套云功能",
+    "what_it_does": "Appwrite是一个面向开发者和AI Agent的开源后端平台，提供认证、数据库、函数、实时通信等一站式服务。它解决了传统自建后端繁琐的问题，允许开发者无需管理服务器即可构建应用，特别适合需要快速原型开发、全栈应用搭建以及将MCP协议集成到AI工作流中的团队。",
+    "highlights": [
+      "支持自托管和云托管两种模式",
+      "原生集成MCP协议支持AI Agent",
+      "涵盖认证、存储、函数等完整后端栈"
+    ],
+    "tags": [
+      "后端即服务",
+      "开源云",
+      "AI集成"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:18:45.930839+00:00"
+  },
+  "pydantic/pydantic": {
+    "one_liner": "基于Python类型提示的高效数据校验与序列化库",
+    "what_it_does": "Pydantic通过原生类型提示进行数据验证，将字符串等原始数据转换为强类型Python对象。它解决了复杂数据结构解析和API入参校验的痛点，兼具高性能与良好的IDE兼容性，是构建Python API服务（如FastAPI）和AI应用数据层的核心基础设施，适合需要严格数据完整性的后端开发人员。",
+    "highlights": [
+      "基于类型提示的直观数据校验",
+      "V2版本性能大幅优化并支持复杂嵌套",
+      "无缝集成FastAPI等主流框架"
+    ],
+    "tags": [
+      "数据校验",
+      "Python库",
+      "API开发"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:18:45.930839+00:00"
+  },
+  "sveltejs/svelte": {
+    "one_liner": "编译时前端框架，将组件转换为精细DOM操作代码",
+    "what_it_does": "Svelte是一个前端编译器，在构建阶段将声明式组件编译为高效的JavaScript，运行时仅更新必要的DOM节点。它解决了传统虚拟DOM带来的性能开销和包体积问题，让开发者能用简单的语法编写出高性能的Web应用，特别适合追求极致性能、小体积和简洁代码的Web前端开发者。",
+    "highlights": [
+      "无虚拟DOM的编译时架构",
+      "生成的代码体积更小运行更快",
+      "语法接近原生HTML/CSS/JS"
+    ],
+    "tags": [
+      "前端框架",
+      "编译器",
+      "Web应用"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:18:45.930839+00:00"
+  },
+  "keycloak/keycloak": {
+    "one_liner": "开源身份与访问管理系统，支持SSO、OAuth2和LDAP联邦",
+    "what_it_does": "Keycloak为现代应用提供企业级的身份认证和授权服务，支持单点登录、用户联合、多因素认证等功能。它解决了开发者自行处理用户存储、会话管理和安全协议的复杂难题，适合需要为内部或面向公众的SaaS平台添加安全登录体验，且具备一定DevOps能力的技术团队。",
+    "highlights": [
+      "支持OAuth2、OIDC、SAML等标准协议",
+      "内置用户管理控制台和LDAP集成",
+      "细粒度的角色与权限控制"
+    ],
+    "tags": [
+      "身份认证",
+      "SSO",
+      "安全基础设施"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:18:45.930839+00:00"
+  },
+  "electron/electron": {
+    "one_liner": "基于Chromium和Node.js的跨平台桌面应用开发框架",
+    "what_it_does": "解决Web技术开发桌面应用的痛点，让开发者使用JavaScript、HTML和CSS构建运行在Windows、macOS和Linux上的原生应用。适合前端团队和独立开发者快速打造类VS Code等本地软件。",
+    "highlights": [
+      "支持三大主流操作系统",
+      "无缝集成Node.js后端能力",
+      "内置Chromium渲染引擎"
+    ],
+    "tags": [
+      "桌面应用",
+      "跨平台",
+      "开发框架"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:18:51.343325+00:00"
+  },
+  "apache/kafka": {
+    "one_liner": "高吞吐分布式事件流处理平台，用于数据管道和实时集成",
+    "what_it_does": "解决海量数据实时传输和日志采集的痛点，提供分布式的发布订阅、数据集成和流分析功能。适合大型互联网公司构建高可用的实时数据基础设施。",
+    "highlights": [
+      "极高吞吐量保证",
+      "分布式架构水平扩展",
+      "持久化日志存储"
+    ],
+    "tags": [
+      "消息队列",
+      "流处理",
+      "数据集成"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:18:51.343325+00:00"
+  },
+  "gohugoio/hugo": {
+    "one_liner": "用Go语言编写的高性能静态网站生成器",
+    "what_it_does": "解决动态网站生成速度慢和部署复杂的痛点，通过快速构建HTML文件生成极速静态站点。适合博客作者、技术文档团队和追求极简部署的开发者。",
+    "highlights": [
+      "极致的构建速度",
+      "灵活的模板系统",
+      "单二进制文件部署"
+    ],
+    "tags": [
+      "静态网站",
+      "内容管理",
+      "Go工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:18:51.343325+00:00"
+  },
+  "mlflow/mlflow": {
+    "one_liner": "开源AI工程平台，用于LLM代理和ML模型的全生命周期管理",
+    "what_it_does": "解决AI应用调试困难和生产监控缺失的痛点，提供模型实验跟踪、评估、提示词管理以及AI网关功能。适合机器学习工程师和AI产品团队构建生产级应用。",
+    "highlights": [
+      "大模型全链路可观测性",
+      "AI网关管理成本控制",
+      "支持自托管部署"
+    ],
+    "tags": [
+      "AI工程",
+      "MLOps",
+      "大模型工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:18:51.343325+00:00"
+  },
+  "mongodb/mongo": {
+    "one_liner": "文档型NoSQL数据库，提供灵活的数据模型和高扩展性",
+    "what_it_does": "解决传统关系型数据库难以应对非结构化数据和水平扩展的痛点，通过JSON样式的文档存储支持高并发读写。适合初创企业快速开发及处理海量动态数据的场景。",
+    "highlights": [
+      "基于文档的数据模型",
+      "原生分片集群扩展",
+      "高可用副本集机制"
+    ],
+    "tags": [
+      "NoSQL",
+      "数据库",
+      "数据存储"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:18:51.343325+00:00"
+  },
+  "dmlc/xgboost": {
+    "one_liner": "支持分布式与多语言接口的通用梯度提升机器学习库",
+    "what_it_does": "解决大规模数据训练慢和模型部署难的问题。它提供高效且可扩展的树模型算法，支持在单机或分布式环境中运行，并拥有Python、R、Java等多语言绑定。适合需要处理大数据量、追求高模型精度且具备工程化部署需求的数据科学家与开发者。",
+    "highlights": [
+      "跨语言支持，提供多套API",
+      "支持Hadoop、Spark等分布式计算",
+      "算法高效且具备抗过拟合能力"
+    ],
+    "tags": [
+      "机器学习",
+      "梯度提升",
+      "大数据"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:19:01.679524+00:00"
+  },
+  "eslint/eslint": {
+    "one_liner": "基于AST解析与插件机制的JavaScript代码质量检测工具",
+    "what_it_does": "帮助开发者发现并修复代码中的错误与风格不一致。它通过语法树精准分析代码模式，支持完全自定义的插件生态，让团队能够制定统一的代码规范。是保障JavaScript与TypeScript项目代码质量的核心开发工具。",
+    "highlights": [
+      "基于AST实现精准检测",
+      "高度可扩展的插件化架构",
+      "支持自动修复常见错误"
+    ],
+    "tags": [
+      "代码质量",
+      "JavaScript",
+      "静态分析"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:19:01.679524+00:00"
+  },
+  "solidjs/solid": {
+    "one_liner": "利用细粒度响应式与编译模板实现的高性能前端UI库",
+    "what_it_does": "解决了传统虚拟DOM架构带来的性能开销问题。它直接在构建阶段将JSX编译为真实的DOM操作，通过细粒度状态更新避免不必要的重渲染，从而提供极致的渲染效率。适合对前端应用性能有极致追求、希望减轻虚拟DOM负担的开发团队。",
+    "highlights": [
+      "编译期直接生成真实DOM操作",
+      "基于表达式级别的细粒度更新",
+      "避免整个组件无差别重渲染"
+    ],
+    "tags": [
+      "前端框架",
+      "响应式编程",
+      "UI库"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:19:01.679524+00:00"
+  },
+  "shanraisshan/claude-code-best-practice": {
+    "one_liner": "全面覆盖智能体配置的Claude Code最佳实践指南库",
+    "what_it_does": "解决开发者在使用Claude Code时配置不规范、效率低下的痛点。它整理了子智能体、自定义命令、技能包、钩子及插件等所有核心模块的标准化配置与实战工作流。适合希望将AI辅助编程工具深度集成进现有工程体系，从而大幅提升开发效率的工程师。",
+    "highlights": [
+      "提供完整的配置文件参考结构",
+      "涵盖命令、技能与智能体配置",
+      "实战导向的智能体工程工作流"
+    ],
+    "tags": [
+      "AI编程",
+      "开发工具",
+      "最佳实践"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:19:01.679524+00:00"
+  },
+  "pyckamil/skyfall": {
+    "one_liner": "基于本地大模型驱动且注重隐私保护的macOS自动操作代理",
+    "what_it_does": "解决用户希望本地自动化操作电脑但不愿数据上传云端的隐私痛点。它通过调用本地Gemma模型与Apple神经网络引擎，实时理解屏幕内容并自主规划操作，全程保持数据本地化。适合对数据隐私要求高、希望在本地实现自然语言控制Mac应用的高级用户。",
+    "highlights": [
+      "零数据上传，纯本地模型推理",
+      "基于苹果系统底层架构开发",
+      "支持语音与文本双模态交互"
+    ],
+    "tags": [
+      "系统自动化",
+      "本地大模型",
+      "隐私保护"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:19:01.679524+00:00"
+  },
+  "julianpatrick73/anime-ai-image-video-generator": {
+    "one_liner": "浏览器端动漫风格AI图像与视频生成及角色聊天工具。",
+    "what_it_does": "该工具允许用户在浏览器中直接创建动漫角色、与其对话并生成动漫风格的图片与视频，无需访问流媒体站点。它主要为希望快速生成二次元内容或进行角色扮演互动的用户提供了便捷的本地化或在线入口。",
+    "highlights": [
+      "支持动漫风格图像与视频生成",
+      "内置AI角色聊天交互功能",
+      "直接在浏览器中运行体验"
+    ],
+    "tags": [
+      "AIGC",
+      "动漫生成",
+      "Python"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:19:09.003281+00:00"
+  },
+  "mksglu/context-mode": {
+    "one_liner": "本地化插件，将工具输出隔离至SQLite，大幅减少编码Agent上下文消耗。",
+    "what_it_does": "解决AI编码助手因工具输出（如文件读取、命令运行）导致上下文窗口迅速耗尽的问题。它在本地沙箱中执行操作，将完整结果存入SQLite索引，仅向Agent提供所需片段，减少99%的字节占用。适合使用Claude Code、Gemini CLI等工具的重度开发者，注重隐私且无遥测。",
+    "highlights": [
+      "本地运行，零遥测保护隐私",
+      "支持11种主流AI编码Agent",
+      "显著降低上下文窗口占用率"
+    ],
+    "tags": [
+      "AI编程工具",
+      "上下文管理",
+      "JavaScript"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:19:09.003281+00:00"
+  },
+  "thesysdev/openui": {
+    "one_liner": "生成式UI开放标准框架，支持多框架及聊天平台原生渲染。",
+    "what_it_does": "为模型生成的UI提供紧凑、流式优先的语言标准，使LLM输出的结构化界面可在React、Vue、SwiftUI等框架中实时渲染。它比JSON节省67%令牌，支持在Slack、Discord等通讯工具中直接展示交互式消息，适合构建生成式UI应用和聊天机器人的开发者。",
+    "highlights": [
+      "框架无关的核心与多端运行时",
+      "流式渲染支持渐进式解析",
+      "兼容主流IM平台原生消息"
+    ],
+    "tags": [
+      "生成式UI",
+      "前端框架",
+      "TypeScript"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:19:09.003281+00:00"
+  },
+  "mengto/skills": {
+    "one_liner": "面向设计者和开发者的AI编码代理技能库，源自实战项目。",
+    "what_it_does": "提供经过实战验证的SKILL.md文件，用于指导Codex、Claude或Cursor等AI代理构建复杂的3D交互、Web设计或游戏场景。它基于作者实际制作的游戏和落地页案例，帮助设计师和开发者更高效地利用AI工具创建高质量交互体验，适合从事创意开发的团队。",
+    "highlights": [
+      "包含3D交互与Web设计技能",
+      "源自实际商业项目案例",
+      "兼容主流AI编码代理"
+    ],
+    "tags": [
+      "AI辅助开发",
+      "设计技能",
+      "HTML/CSS"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-24T06:19:09.003281+00:00"
   }
 }
