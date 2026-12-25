@@ -1,241 +1,4 @@
 {
-  "sirillm/siri-llm": {
-    "one_liner": "iOS 脚本工具，将 Siri 问答和画图功能切换至自定义大模型",
-    "what_it_does": "解决 Apple 原生 Siri 模型固定且不可控的痛点，通过 Surge、Stash 等工具实现本地代理，无需服务器即可将 Siri 的通用问答和绘图请求重定向到 Grok、Claude 或 DeepSeek 等第三方模型。支持联网搜索和图片生成，适合希望在苹果设备上使用私有或特定偏好 LLM 的高级用户。",
-    "highlights": [
-      "免服务器本地运行，隐私安全可控",
-      "兼容主流 iOS 网络代理工具",
-      "支持多模型切换及联网搜索"
-    ],
-    "tags": [
-      "iOS 开发",
-      "LLM 集成",
-      "系统定制"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-18T05:33:19.184618+00:00"
-  },
-  "naklecha/caramel-2": {
-    "one_liner": "苹果芯片本地运行的 1.1B 参数高拟真开源语音合成模型",
-    "what_it_does": "解决离线场景下缺乏高质量自然语音合成工具的问题，Caramel-2 可在 MacBook Apple Silicon 上完全离线运行，生成包含笑声、犹豫和口吃等人类特征的逼真音频。提供男女两种声线及多种语调，适合开发者在隐私敏感或无网络环境下实现语音交互功能。",
-    "highlights": [
-      "Apple Silicon 离线高效运行",
-      "高拟真度，支持情感语调",
-      "开源免费，商用无限制"
-    ],
-    "tags": [
-      "语音合成",
-      "本地 AI",
-      "开源模型"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-18T05:33:19.184618+00:00"
-  },
-  "yushu-ing/macoverseas": {
-    "one_liner": "macOS 原生工具，一键解锁外区 Apple 服务并体检网络纯净度",
-    "what_it_does": "解决国行 Mac 用户无法使用 Siri AI、Apple News 或国际版地图等外区服务的痛点，通过修改区码和定位实现功能解锁，无需关闭 SIP。同时提供六维网络体检，帮助用户排查代理泄漏和模型加载卡顿，适合希望享受完整 Apple 生态的国内用户。",
-    "highlights": [
-      "免关 SIP 安全解锁外区功能",
-      "内置网络纯净度与防泄漏体检",
-      "原生 macOS 应用，液态玻璃界面"
-    ],
-    "tags": [
-      "macOS 工具",
-      "系统解锁",
-      "网络优化"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-18T05:33:19.184618+00:00"
-  },
-  "xzx34/paperdraw": {
-    "one_liner": "AI Agent 驱动的科研论文图表自动绘制与精修框架",
-    "what_it_does": "解决科研论文中复杂图表（如 Figure 1）绘制耗时且美观度难以平衡的痛点，通过多个 AI Agent 并行生成不同风格的图表，再由人工挑选并迭代精修。支持 LaTeX 工作流，自动生成符合学术规范的实验表格和插图，适合科研人员提升论文排版效率。",
-    "highlights": [
-      "多模型并行生成图表",
-      "专为 LaTeX 论文设计",
-      "支持人工迭代精修流程"
-    ],
-    "tags": [
-      "科研辅助",
-      "自动化绘图",
-      "LaTeX 工具"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-18T05:33:19.184618+00:00"
-  },
-  "google-gemini/gemini-skills": {
-    "one_liner": "Gemini API 官方技能库，提升 Agent 代码生成准确性",
-    "what_it_does": "弥补大模型因训练数据滞后导致的 API 使用知识缺口，提供针对 Gemini 最新 SDK 和最佳实践的上下文技能包。通过注入这些“技能”，显著降低 Agent 生成错误 API 代码的概率，适合开发者在构建基于 Gemini 的应用时提升开发效率与代码质量。",
-    "highlights": [
-      "官方维护，覆盖最新 API 变更",
-      "显著提升 Agent 代码正确率",
-      "支持文本、图像及多模态场景"
-    ],
-    "tags": [
-      "API 开发",
-      "Agent 增强",
-      "最佳实践"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-18T05:33:19.184618+00:00"
-  },
-  "commaai/openpilot": {
-    "one_liner": "基于机器人操作系统的开源车载自动驾驶辅助软件",
-    "what_it_does": "它让325种以上的汽车在配备专用硬件（comma four）后，能够升级并运行增强版的自动驾驶辅助系统。通过接管车辆的传感器与执行器，它提供类似L2级或更高级别的自动跟车、车道保持等能力。适合拥有支持车型、愿意折腾硬件安装并追求开源驾驶辅助体验的技术爱好者。",
-    "highlights": [
-      "支持325种以上品牌车型的开放适配",
-      "提供完整的机器人操作系统底层",
-      "支持社区自定义分支与测试版"
-    ],
-    "tags": [
-      "自动驾驶",
-      "车载系统",
-      "开源硬件"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-18T05:33:24.736893+00:00"
-  },
-  "nousresearch/hermes-agent": {
-    "one_liner": "具备自进化能力与多平台接入的通用AI代理",
-    "what_it_does": "这是由Nous Research开发的自进化AI Agent，核心特点是内置学习循环，能根据使用经验自动创建并改进技能，同时通过对话深化对用户的理解。它运行灵活，可从廉价VPS到GPU集群部署，并无缝接入Telegram、Discord等主流即时通讯工具。适合需要构建持久记忆型助手、多端交互体验或低成本部署AI代理的用户。",
-    "highlights": [
-      "内置自进化学习与技能自改进机制",
-      "多平台消息网关与对话连续性",
-      "支持任意模型后端且无平台锁定"
-    ],
-    "tags": [
-      "AI代理",
-      "多模态交互",
-      "自进化系统"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-18T05:33:24.736893+00:00"
-  },
-  "koala73/worldmonitor": {
-    "one_liner": "开源的实时全球地缘政治与风险监控仪表盘",
-    "what_it_does": "这是一个集成全球新闻聚合、地缘政治监控及基础设施追踪的实时可视化平台，提供冲突、航运、网络及市场等多维度的动态图层。它不仅提供免费的在线仪表板，还支持用户自建部署并开放了REST API与MCP服务器接口。适合需要实时掌握全球局势、进行宏观风险分析或情报监控的研究者与分析师。",
-    "highlights": [
-      "统一视角展示冲突、航运及市场风险",
-      "支持开源自托管部署",
-      "提供API及MCP集成支持"
-    ],
-    "tags": [
-      "态势感知",
-      "情报分析",
-      "监控仪表盘"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-18T05:33:24.736893+00:00"
-  },
-  "minimax-ai/minimax-code": {
-    "one_liner": "开源的智能编程代理运行时与多协议适配框架",
-    "what_it_does": "它提供了一套包含终端交互界面、无头CLI、多语言SDK及代理协议的完整编程代理运行时环境。系统内置上下文工程机制与多工作线协调器，并兼容OpenAI、Anthropic等主流模型协议，能在CI/CD流水线或本地终端中完成复杂编码任务。适合希望构建企业级AI编程代理或深度定制代码生成工作流的技术团队。",
-    "highlights": [
-      "支持多工作线协调与子代理并行",
-      "内置缓存友好的上下文自动压缩",
-      "兼容多种模型协议及MCP服务"
-    ],
-    "tags": [
-      "AI编程助手",
-      "多模态代理",
-      "开发工具"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-18T05:33:24.736893+00:00"
-  },
-  "forcedotcom/sf-skills": {
-    "one_liner": "Salesforce官方应用开发AI技能与插件库",
-    "what_it_does": "这是一个包含Salesforce全栈开发（如Lightning、Apex、SOQL等）AI技能的官方库，支持通过自然语言快速生成并部署应用。该库包含可被任意AI工具加载的插件，并与Agentforce系统深度优化集成。适合Salesforce开发者或企业应用架构师使用AI加速开发流程。",
-    "highlights": [
-      "涵盖Salesforce全生命周期开发技能",
-      "支持通过自然语言构建并部署应用",
-      "兼容各类AI开发工具与平台"
-    ],
-    "tags": [
-      "Salesforce",
-      "AI辅助编程",
-      "开发技能库"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-18T05:33:24.736893+00:00"
-  },
-  "baarai/artex": {
-    "one_liner": "开源自托管的AI自主渗透测试系统，生成带证据的安全漏洞报告。",
-    "what_it_does": "ARTEX 是一个去中心化的多智能体网络安全平台，利用 LLM 自动分解测试目标并执行真实的安全扫描工具。它通过记录完整的 HTTP 流量和资产图谱，为每个发现提供可追溯的证据链，解决了传统工具缺乏上下文和自动化程度的痛点，适合专业安全团队进行合规审计和漏洞挖掘。",
-    "highlights": [
-      "模型无关，支持自托管部署",
-      "双图谱系统：资产图与测试过程图关联",
-      "所有漏洞发现均绑定具体的 HTTP 请求/响应证据"
-    ],
-    "tags": [
-      "网络安全",
-      "渗透测试",
-      "LLM应用",
-      "自托管工具"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-18T05:33:29.673095+00:00"
-  },
-  "tiann/idroid": {
-    "one_liner": "在 Android 手机上原生运行未修改 iOS 系统的实验性应用。",
-    "what_it_does": "iDroid 允许用户在无需 Root 或刷机的情况下，直接在 Android 设备上运行原生的 iOS 系统和应用。它通过替代内核模块实现原生 ARM64 运行，避免了 CPU 模拟带来的性能损耗，利用 Vulkan 驱动 GPU 加速，适合极客用户体验跨平台 iOS 应用或进行逆向工程研究。",
-    "highlights": [
-      "无 CPU 模拟，直接运行在 ARM64 硬件上",
-      "无需 Root 权限，作为普通 APK 安装",
-      "支持硬件加速图形渲染，最高可达 120 FPS"
-    ],
-    "tags": [
-      "系统移植",
-      "移动端",
-      "实验性软件",
-      "跨平台运行"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-18T05:33:29.673095+00:00"
-  },
-  "lewisorton/tailremote": {
-    "one_liner": "极速轻量级点对点远程桌面工具，支持 Tailscale 和局域网访问。",
-    "what_it_does": "TailRemote 是一款极简主义的远程桌面客户端，核心程序仅 0.5MB，通过 Tailscale 或局域网实现端到端的屏幕共享。它利用现代浏览器的 WebRTC 和 HEVC 解码能力，提供低延迟、高帧率（最高 120fps）的流畅体验，适合追求极致速度和隐私、不愿使用重型云服务的用户进行跨设备远程办公。",
-    "highlights": [
-      "极小体积（0.5MB）的原生主机程序",
-      "基于 Tailscale 的 P2P 连接，无需中继服务器",
-      "高帧率低延迟，支持 120fps 流畅画面"
-    ],
-    "tags": [
-      "远程桌面",
-      "网络工具",
-      "高性能传输",
-      "点对点连接"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-18T05:33:29.673095+00:00"
-  },
   "anthropics/rattle": {
     "one_liner": "一种支持形式化验证和极速编译的依赖类型化编程语言，旨在构建可证明正确的低层系统软件。",
     "what_it_does": "Rattle 旨在解决现有系统编程语言中性能与正确性验证难以兼顾的痛点。它默认包含内存安全检查，并允许对大型复杂程序进行功能正确性证明，甚至验证到可执行文件的字节级别。此外，它强调极速编译体验，增量编译可在 100ms 内完成，并内置了与 LLVM 性能相当的自托管 O3 后端，非常适合对安全性要求极高的底层操作系统、驱动或分布式系统开发场景。",
@@ -2414,5 +2177,401 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-24T06:19:09.003281+00:00"
+  },
+  "yetone/alma": {
+    "one_liner": "跨平台AI智能体管理中枢，支持多端GUI与移动协同",
+    "what_it_does": "Alma是一款旨在统一管理AI开发智能体（如Claude Code等）的桌面与移动端应用。它解决了开发者在多智能体并行工作时无法实时掌握进度和状态的痛点，通过GUI界面直观展示任务状态并接收移动端推送，支持从办公室或手机上直接回应和指挥智能体。适合需要频繁切换工作场景、同时运行多个AI辅助编程任务的开发者。",
+    "highlights": [
+      "支持macOS、Windows、Linux及iOS/Android全平台原生运行",
+      "将多个AI智能体聚合为聊天窗口，实时高亮需要人工介入的任务",
+      "内置独立智能体引擎、MCP支持、本地记忆及内嵌浏览器功能"
+    ],
+    "tags": [
+      "AI开发工具",
+      "智能体管理",
+      "跨平台桌面应用"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:20:29.935069+00:00"
+  },
+  "cvhris144/uncensored-ai-photo-video-generators": {
+    "one_liner": "聚合多款无限制AI图像与视频生成服务的成人向导航站",
+    "what_it_does": "该仓库并非代码工具，而是一个针对成人内容的AI媒体生成工具导航项目。它通过整合外部商业服务（如AI伴侣应用），为18+用户提供了绕过常规内容限制的图像和视频生成入口，并附带推荐链接和折扣信息。主要服务于寻求特定类型AI生成内容且有付费意愿的成年用户群体。",
+    "highlights": [
+      "专注于成人向的无审查AI图像和视频生成资源聚合",
+      "提供第三方AI伴侣/生成服务的推荐链接与专属折扣",
+      "非代码项目，主要作为资源导航和营销分发渠道"
+    ],
+    "tags": [
+      "AI内容生成",
+      "资源聚合导航",
+      "成人向工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:20:29.935069+00:00"
+  },
+  "xingrui7878-crypto/lokospace-ai-desktop": {
+    "one_liner": "企业级多智能体协同与AI业务插件开发与分发平台",
+    "what_it_does": "LokoSpace面向企业前沿部署工程（FDE），提供多智能体群聊协作环境，允许开发者将行业专家经验固化为可安装、可测试、可订阅的AI业务插件。它支持私有化部署及边缘算力盒子，旨在解决传统软件难以灵活落地复杂业务SOP的问题。适合企业IT部门、FDE工程师及希望将行业知识产品化的专家。",
+    "highlights": [
+      "支持多智能体协同工作流，内置审批机制与SOP封装能力",
+      "提供AI插件市场，支持通过Claude Code、MCP开发并商业化分发",
+      "支持企业级私有化部署及R7边缘AI算力盒子的离线运行"
+    ],
+    "tags": [
+      "AI智能体",
+      "企业级应用",
+      "插件开发平台"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:20:29.935069+00:00"
+  },
+  "khang99kl/ai-pentest": {
+    "one_liner": "面向授权资产的Web安全全链路评估与自动化报告工具包",
+    "what_it_does": "AI渗透是一款基于Python的Web安全评估工具，专为拥有或已获书面授权的目标设计。它通过SPA代码分析、参数模糊测试及OpenAPI测试自动发现越权、XSS、竞态条件等漏洞，并内置验证重放机制以降低误报。核心功能在于能够一键导出多种格式的专业审计报告，适合安全团队进行合规性检查与日常安全维护。",
+    "highlights": [
+      "覆盖SPA/JS AST端点枚举、参数fuzzing、OAuth及竞态条件等13类漏洞检测",
+      "内置验证/重放模块，显著降低扫描误报率",
+      "支持HTML、JSON、DOCX、SARIF及PDF五种格式的报告一键导出"
+    ],
+    "tags": [
+      "安全测试",
+      "Web渗透工具",
+      "自动化审计"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:20:29.935069+00:00"
+  },
+  "adaptyteam/paywall-expert": {
+    "one_liner": "辅助订阅应用定价与付费墙决策的AI智能分析技能插件",
+    "what_it_does": "Paywall Expert是专为订阅制应用设计的AI决策助手，帮助用户判断何时该发布、保持或回滚价格与付费墙策略。它能够根据测试数据（如转化率和用户收入）进行统计学计算，提供基于收入最大化而非单纯转化率的建议。适合需要精细调整应用内购买策略、追求ROI最大化的移动应用开发团队和数据分析师。",
+    "highlights": [
+      "自动分析A/B测试数据，基于净收入指标判断付费墙策略优劣",
+      "提供付费墙截图评分、文案优化及所需样本量计算功能",
+      "深度集成Claude Code、Cursor等主流AI开发环境"
+    ],
+    "tags": [
+      "移动应用",
+      "订阅经济",
+      "AI数据分析"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:20:29.935069+00:00"
+  },
+  "farmerjiang/cyber-museum-zihan-meng": {
+    "one_liner": "整理并公开了一位大学生因疾病与遭遇不幸的自述材料汇编。",
+    "what_it_does": "该仓库收录了当事人孟子涵发给各界的信、寄给巡视组的版本、相关图片及遗书等文档。内容详细记录了他/她患病、求医无果及遭遇不公对待的经历，旨在引发公众关注并留存相关社会事件记录。",
+    "highlights": [
+      "包含第一人称自述与官方申诉文档",
+      "记录罕见病患者的生存困境",
+      "具有社会监督与舆论见证性质"
+    ],
+    "tags": [
+      "社会事件",
+      "个人叙事",
+      "维权记录"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:20:55.192022+00:00"
+  },
+  "reukix/reloc2": {
+    "one_liner": "利用证书漏洞绕过SSL，在iOS端模拟Wi-Fi网络定位的代理工具。",
+    "what_it_does": "这是一个纯Go语言编写的代理工具，通过特定CVE漏洞实现中间人攻击，仅拦截Apple定位服务域名以改写返回位置，不影响其他网络流量。它解决了在无GPS环境或需要隐私保护时，通过Wi-Fi或基站伪装地理位置的技术痛点，无需在设备上安装描述文件。",
+    "highlights": [
+      "纯标准库实现，零第三方依赖",
+      "无需安装CA证书或开启客户端MITM",
+      "支持多平台代理与透明分流配置"
+    ],
+    "tags": [
+      "网络安全",
+      "位置欺骗",
+      "Go语言工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:20:55.192022+00:00"
+  },
+  "google-gemini/demolab": {
+    "one_liner": "Gemini团队用于构建前端演示的Agent技能与提示词集合。",
+    "what_it_does": "该仓库提供了一套轻量级“技能”（Skills），帮助编码代理在设计网站、Web应用或交互式演示时，获取关于设计方向、工作流引导及创意技巧的可复用指导。它避免了在每次提示中灌输过多细节，通过预置的专业技能（如深度研究、前端设计、视差故事）提升生成代码的质量与一致性。",
+    "highlights": [
+      "提供可复用的设计工作流指导",
+      "包含多智能体协同的深度研究技能",
+      "专注于高质量前端与创意演示生成"
+    ],
+    "tags": [
+      "AI代理",
+      "前端开发",
+      "提示词工程"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:20:55.192022+00:00"
+  },
+  "anthropics/sandbox-runtime": {
+    "one_liner": "无需容器即可在操作系统层面限制进程权限的轻量级沙箱工具。",
+    "what_it_does": "srt 利用原生操作系统原语（如 macOS 的 sandbox-exec 或 Linux 的 bubblewrap）对任意进程实施文件系统与网络访问控制。它专为 AI 代理和本地 MCP 服务器设计，遵循“默认安全”原则，允许开发者明确指定权限白名单，从而在不隔离整个系统的前提下防止恶意或错误的代码执行越权操作。",
+    "highlights": [
+      "基于OS原生机制，无需Docker等容器",
+      "细粒度控制文件读写与网络访问",
+      "作为CLI工具或库集成至AI工作流"
+    ],
+    "tags": [
+      "系统安全",
+      "AI基础设施",
+      "沙箱技术"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:20:55.192022+00:00"
+  },
+  "thysrael/horizon": {
+    "one_liner": "基于AI的个人化新闻雷达，生成每日中英双语简报。",
+    "what_it_does": "Horizon 能够聚合 RSS、Hacker News、Reddit 等多源信息，通过去重和自定义评分标准筛选出有价值的内容。它利用 AI 为不同类别的内容（如突发新闻或技术深潜）生成包含背景、摘要及社区讨论的定制化简报，并通过邮件、微信等渠道推送，帮助用户在有限注意力内获取高质量资讯。",
+    "highlights": [
+      "支持自定义处理配置文件与评分体系",
+      "整合多源信息并进行智能去重",
+      "提供多渠道通知与交互式简报"
+    ],
+    "tags": [
+      "资讯聚合",
+      "自动化工作流",
+      "个人效率"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:20:55.192022+00:00"
+  },
+  "f/prompts.chat": {
+    "one_liner": "全球最大的开源AI提示词库，支持跨模型通用。",
+    "what_it_does": "这是一个由社区驱动的提示词集合，不仅限于ChatGPT，还兼容Claude、Gemini等多种主流AI模型。它提供在线浏览、CSV/MD下载以及自托管选项，适合需要寻找高质量提示灵感或搭建私有提示词系统的开发者和AI用户。",
+    "highlights": [
+      "跨模型通用，兼容ChatGPT/Claude等",
+      "支持自托管以保护数据隐私",
+      "全球最大开源提示词库，获福布斯推荐"
+    ],
+    "tags": [
+      "提示工程",
+      "AI资源库",
+      "开源社区"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:21:04.477533+00:00"
+  },
+  "pydantic/monty": {
+    "one_liner": "基于Rust构建的极速Python沙箱，用于安全运行AI代码。",
+    "what_it_does": "该工具解决了运行LLM生成代码时的安全性与延迟痛点。通过纯Rust实现且无文件系统/网络隔离，它能在亚毫秒级启动沙箱，比传统容器快上千倍。适合需要在本地或云环境中快速、安全执行AI生成Python代码的智能体应用。",
+    "highlights": [
+      "Rust编写，启动延迟低于1ms",
+      "完全隔离文件、网络和主机环境",
+      "支持Python/JS/Rust多语言SDK接入"
+    ],
+    "tags": [
+      "代码沙箱",
+      "AI安全",
+      "Rust开发"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:21:04.477533+00:00"
+  },
+  "berriai/litellm": {
+    "one_liner": "高性能AI网关，统一调用100+家LLM提供商API。",
+    "what_it_does": "LiteLLM提供了一个统一接口来调用OpenAI、Anthropic等百余家LLM服务，极大简化了多模型管理成本。它作为Python SDK或代理服务器使用，内置负载均衡、成本追踪和日志功能，是构建多模型AI应用的理想中间件，深受Netflix等企业采用。",
+    "highlights": [
+      "统一OpenAI格式，无缝切换供应商",
+      "Rust核心实现，P95延迟仅8ms",
+      "内置虚拟密钥、支出追踪和管理后台"
+    ],
+    "tags": [
+      "AI网关",
+      "LLM中间件",
+      "统一API"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:21:04.477533+00:00"
+  },
+  "x119/openihu": {
+    "one_liner": "沃尔沃汽车Sensus车机系统的开源应用开发社区。",
+    "what_it_does": "针对沃尔沃官方废弃车机应用且无替代的情况，该项目旨在重建Sensus平台的应用生态。它提供SDK工具链和逆向工程文档，支持在驾驶显示器上运行全屏CarPlay等自定义功能，适合汽车黑客和车载开发爱好者探索车机潜力。",
+    "highlights": [
+      "恢复沃尔沃官方已废弃的车机功能",
+      "提供Sensus应用开发SDK与模拟器",
+      "支持全屏CarPlay及仪表屏导航显示"
+    ],
+    "tags": [
+      "车载系统",
+      "逆向工程",
+      "开源社区"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:21:04.477533+00:00"
+  },
+  "taichu-ai/zdtaichu5.1-4b": {
+    "one_liner": "开源4B多模态模型，专攻物理世界理解与具身操作。",
+    "what_it_does": "该模型结合Qwen语言解码器与动态视觉编码器，能处理图文视频输入并生成可执行的机器人控制代码。它打通了仿真与真机环境，适合研究具身智能、机器人操作及长时序规划任务的开发者使用。",
+    "highlights": [
+      "支持多视角空间推理与长时序动作规划",
+      "直接输出可执行的Python机器人控制代码",
+      "开源完整训练管线及4大仿真评测基准"
+    ],
+    "tags": [
+      "具身智能",
+      "多模态模型",
+      "机器人控制"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:21:04.477533+00:00"
+  },
+  "google-gemini/gemini-skills": {
+    "one_liner": "Gemini API 技能库，为 AI 代理提供最新 API 用法和最佳实践上下文。",
+    "what_it_does": "该工具库专门解决大模型因知识截止日期导致的 API 调用知识滞后问题。它通过为 AI 代理注入轻量级的技能文件，显著提升其生成符合最新规范的 Gemini API 代码的能力。适合需要自动化构建或维护 Gemini 应用的开发者和 AI 代理编排系统。",
+    "highlights": [
+      "通过注入上下文将 API 代码正确率提升至 96%",
+      "轻量级技能机制，不改变模型本身",
+      "覆盖文本、图像、音乐等多种 API 调用场景"
+    ],
+    "tags": [
+      "AI代理",
+      "API开发",
+      "大模型工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:21:13.119733+00:00"
+  },
+  "commaai/openpilot": {
+    "one_liner": "开源自动驾驶系统，支持在325多款量产车上实现辅助驾驶升级。",
+    "what_it_does": "openpilot 是一个专为汽车设计的操作系统，能够将普通车辆的驾驶员辅助系统升级为具备自动驾驶能力的系统。它需要配合官方硬件使用，支持丰富的车型生态，适合热衷于自动驾驶技术和车辆改装的高级用户。",
+    "highlights": [
+      "支持325+款量产车的自动驾驶功能",
+      "基于机器人操作系统的架构设计",
+      "拥有活跃的开源社区和完整的开发流程"
+    ],
+    "tags": [
+      "自动驾驶",
+      "嵌入式系统",
+      "开源硬件"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:21:13.119733+00:00"
+  },
+  "baarai/artex": {
+    "one_liner": "自主 AI 渗透测试系统，提供有证据支撑的自托管安全审计。",
+    "what_it_does": "ARTEX 是一个基于 LLM 的多代理渗透测试平台，通过规划者和执行者闭环实现自动化漏洞发现。它强调“证据留存”，将发现的安全问题与真实的 HTTP 流量证据绑定，并包含严格的安全控制机制。适合企业安全团队进行自托管的自动化红队测试。",
+    "highlights": [
+      "模型无关，支持自托管部署",
+      "双图谱系统，提供完整的审计追踪",
+      "具备人工审批、范围限制等安全闸门"
+    ],
+    "tags": [
+      "网络安全",
+      "LLM应用",
+      "自动化测试"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:21:13.119733+00:00"
+  },
+  "tiann/idroid": {
+    "one_liner": "无需模拟即可在安卓设备上本地运行未修改的 iOS 系统。",
+    "what_it_does": "iDroid 利用 ARM 架构的兼容性，通过一个替代苹果 XNU 内核的小程序，使 iOS、iPadOS 和 macOS 等系统能在安卓手机上原生运行。用户无需越狱或使用 CPU 模拟，即可在普通 APP 内体验完整的苹果操作系统。适合苹果系统爱好者和开发测试人员。",
+    "highlights": [
+      "无模拟、无越狱，直接运行原生 ARM64",
+      "支持 iOS 27.2 及 macOS 等多个系统",
+      "通过应用内直接下载固件并并行管理多系统"
+    ],
+    "tags": [
+      "操作系统",
+      "跨平台",
+      "移动开发"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:21:13.119733+00:00"
+  },
+  "lewisorton/tailremote": {
+    "one_liner": "极简 0.5MB 极速远程桌面，基于 Tailscale 的点对点低延迟方案。",
+    "what_it_does": "TailRemote 是一款基于 WebRTC 和 WireGuard 的轻量化远程桌面客户端，旨在取代体积庞大且依赖云服务的传统软件。它通过原生 0.5MB 的主机程序和浏览器解码实现高达 120fps 的流畅体验。适合追求极致性能和隐私、偏好 P2P 架构的远程办公用户。",
+    "highlights": [
+      "主机端程序仅 0.5MB，支持 macOS/Win/Linux",
+      "基于 Tailscale 实现点对点低延迟连接",
+      "无需云账号或第三方中继，支持多平台原生客户端"
+    ],
+    "tags": [
+      "远程桌面",
+      "网络工具",
+      "高性能"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:21:13.119733+00:00"
+  },
+  "langbot-app/langbot": {
+    "one_liner": "让AI智能体直接嵌入聊天软件，处理客服、社群及日常任务",
+    "what_it_does": "LangBot将AI助手接入Discord、Slack、微信等主流沟通平台，帮助用户管理社群、回答用户提问并执行自动化流程。它支持集成DeepSeek、ChatGPT等多个大模型，适合需要高效运营线上社区或企业内部沟通的团队使用。",
+    "highlights": [
+      "支持微信、Slack、Discord等数十款聊天软件",
+      "可对接多个主流大模型和自动化工作流",
+      "提供开源自托管和云端部署选项"
+    ],
+    "tags": [
+      "AI代理",
+      "聊天机器人",
+      "跨平台"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:21:19.070651+00:00"
+  },
+  "wondelai/skills": {
+    "one_liner": "提供67个基于畅销书的AI专家技能，辅助商业、设计与代码",
+    "what_it_does": "该仓库将知名商业、营销、UX设计和编程书籍的核心方法论转化为AI智能体可用的技能包。它支持Claude、ChatGPT等主流AI工具，内置14个分步指导项目，能跨会话保持进度，适合需要系统性提升业务、产品设计或代码质量的开发者与企业。",
+    "highlights": [
+      "将畅销书方法论转化为AI可用的专家技能",
+      "包含14个分步指导的自动化项目流程",
+      "支持多轮会话状态保存与代码质量自动优化"
+    ],
+    "tags": [
+      "AI技能",
+      "方法论框架",
+      "自动化工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-25T06:21:19.070651+00:00"
   }
 }
