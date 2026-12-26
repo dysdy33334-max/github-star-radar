@@ -1,243 +1,4 @@
 {
-  "anthropics/rattle": {
-    "one_liner": "一种支持形式化验证和极速编译的依赖类型化编程语言，旨在构建可证明正确的低层系统软件。",
-    "what_it_does": "Rattle 旨在解决现有系统编程语言中性能与正确性验证难以兼顾的痛点。它默认包含内存安全检查，并允许对大型复杂程序进行功能正确性证明，甚至验证到可执行文件的字节级别。此外，它强调极速编译体验，增量编译可在 100ms 内完成，并内置了与 LLVM 性能相当的自托管 O3 后端，非常适合对安全性要求极高的底层操作系统、驱动或分布式系统开发场景。",
-    "highlights": [
-      "支持端到端形式化正确性验证，确保底层系统无内存错误",
-      "极致编译速度，增量编译响应时间低于100毫秒",
-      "内置自托管高性能O3编译器后端，不依赖外部LLVM"
-    ],
-    "tags": [
-      "编程语言",
-      "形式化验证",
-      "系统编程",
-      "Rust生态"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:24:00.844541+00:00"
-  },
-  "jonathanmuller/nomodem": {
-    "one_liner": "利用ESP32芯片将Wi-Fi无线电改造为4G LTE软件定义无线电，实现无SIM卡联网。",
-    "what_it_does": "该项目解决了低成本嵌入式设备缺乏移动宽带联网能力的痛点。它通过软件方式将 ESP32-S3 芯片上的 Wi-Fi 无线电当作 SDR（软件定义无线电）使用，结合开源的 LTE 协议栈和基于文件的虚拟 SIM 技术（SoftSIM），使设备能真实接入移动通信网络获取 IP 地址，并支持普通的 TCP/UDP 数据通信，极大降低了 4G 通信模块的硬件成本。",
-    "highlights": [
-      "硬件成本极低，仅需5美元的ESP32-S3芯片即可完成改造",
-      "纯软件实现LTE通信协议栈，无需额外专用调制解调器或SIM卡",
-      "提供标准网络设备接口，可直接使用常规网络套接字通信"
-    ],
-    "tags": [
-      "嵌入式",
-      "通信",
-      "软件定义无线电",
-      "硬件DIY"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:24:00.844541+00:00"
-  },
-  "51bodila/101-percent-of-astra-6.3": {
-    "one_liner": "官方推荐的GPT-6.3模型配置模板，提供16种专业Agent技能与标准化工作流。",
-    "what_it_does": "该工具为开发者解决在使用 GPT-6.3 时配置复杂度高、官方技巧难以落地的痛点。它提供了一键安装的 PowerShell 脚本，内置了由 OpenAI 官方推荐的 16 种 Agent 技能模块（如UI生成、重构、安全审查、持久化运行等），并附带了精简的 AGENTS.md 规则集与专属配置文件。用户无需手动折腾，即可让模型在复杂开发任务中按最佳实践执行。",
-    "highlights": [
-      "一键安装包含16个实用AI代理技能模块及专属Profile配置",
-      "内置精简的AGENTS.md规则，按需调用技能避免小任务性能损耗",
-      "所有配置规则均附有官方文档参考来源，确保最佳实践"
-    ],
-    "tags": [
-      "AI开发工具",
-      "大模型配置",
-      "工作流优化",
-      "GPT-6.3"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:24:00.844541+00:00"
-  },
-  "stefaniaeth2/uncensored-ai-photo-video-generator": {
-    "one_liner": "提供所谓免费且无限制（Uncensored）的AI照片与视频生成服务的推广链接与资源。",
-    "what_it_does": "该仓库本身并未提供代码或实际技术实现，而是一个用于推广外部网站（aicompaniondesk.com）的引流项目。它通过夸张的宣传语（如“免费”、“真实效果”、“数百万日常使用”）吸引用户访问该外部平台，以获取其宣称的无审核（uncensored）AI图像与视频生成能力。",
-    "highlights": [
-      "非开源代码项目，主要作为外部AI生成网站引流工具",
-      "主打“免费”与“无限制（Uncensored）”生成能力的卖点",
-      "项目本身无技术逻辑，核心价值完全依赖于外链第三方服务"
-    ],
-    "tags": [
-      "AI图像生成",
-      "AI视频生成",
-      "资源推荐",
-      "外部引流"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:24:00.844541+00:00"
-  },
-  "tielixir/blender-anything": {
-    "one_liner": "AI代理技能插件，可通过手机视频测量并精准还原真实场景到Blender中。",
-    "what_it_does": "该项目解决了将现实物理场景快速、准确导入3D建模软件的痛点。作为编码代理的附加技能，它能分析手机拍摄的视频，通过地板砖、门高等基准物计算相机轨迹与场景的真实比例尺寸，随后自动在 Blender 中重建包含准确几何形状和光影效果的场景。它会在结果中明确区分哪些数据是精确测量的，哪些是估算或猜测的，方便用户核对修改。",
-    "highlights": [
-      "通过日常物品参考自动完成真实世界尺寸的3D场景重建",
-      "同步还原场景的动态光影变化，并跟随手机视角移动镜头",
-      "具备高可信度数据输出，自动区分精准测量值与模型猜测值"
-    ],
-    "tags": [
-      "Blender",
-      "3D建模",
-      "AI代理技能",
-      "空间测量"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:24:00.844541+00:00"
-  },
-  "leonxlnx/cinetic": {
-    "one_liner": "让编程代理生成电影级演示动画及可编辑代码的工具",
-    "what_it_does": "解决开发者快速制作产品发布或功能演示视频的痛点，核心功能是为 AI 编码代理提供技能包，使其能编写脚本、制作动画并匹配音效。适合需要向团队或客户展示软件功能，且希望产出代码可维护的开发者与产品经理。",
-    "highlights": [
-      "为 AI 代理集成运动设计技能",
-      "同时输出视频文件与可编辑源码",
-      "兼容 Codex 和 Claude Code 插件"
-    ],
-    "tags": [
-      "动画生成",
-      "AI 代理工具",
-      "视频制作"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:24:12.513505+00:00"
-  },
-  "unitycatalog/unitycatalog": {
-    "one_liner": "面向数据、AI 和智能体的多模态开源统一目录",
-    "what_it_does": "解决多源异构数据治理难题，提供统一接口管理表格、非结构化文件及 AI 模型。支持 Apache Iceberg 等主流格式与引擎，适合需要构建合规数据中台、实现跨工具数据治理的大数据团队。",
-    "highlights": [
-      "单一接口管理多模态数据与 AI 资产",
-      "兼容 Apache Iceberg 与 Hive 元数据",
-      "开放 API 并遵循 Apache 2.0 许可"
-    ],
-    "tags": [
-      "数据目录",
-      "AI 治理",
-      "大数据生态"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:24:12.513505+00:00"
-  },
-  "nvidia/physicsnemo": {
-    "one_liner": "基于 PyTorch 构建与训练物理 AI 模型的开源框架",
-    "what_it_does": "降低物理机器学习开发门槛，提供端到端训练工具链，支持从数据预处理到模型部署。适用于研究流体动力学、气象预测及生物医学等复杂物理场景的科学计算研究人员与工程师。",
-    "highlights": [
-      "原生 PyTorch 架构，组件灵活组合",
-      "内置多场景物理建模最佳实践",
-      "支持加速卡与分布式计算扩展"
-    ],
-    "tags": [
-      "科学机器学习",
-      "物理模拟",
-      "深度学习框架"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:24:12.513505+00:00"
-  },
-  "php/php-src": {
-    "one_liner": "PHP 编程语言核心引擎与解释器的官方源码",
-    "what_it_does": "提供 PHP 语言的基础实现，用于定制 Web 服务器或开发语言扩展。包含完整的编译器与运行时，是研究 PHP 内部机制或构建底层系统级 PHP 应用的开发者必备。",
-    "highlights": [
-      "PHP 官方唯一的源码实现",
-      "支持 C 语言编写底层扩展",
-      "涵盖全平台编译与构建流程"
-    ],
-    "tags": [
-      "编程语言",
-      "Web 开发",
-      "底层源码"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:24:12.513505+00:00"
-  },
-  "fastrepl/anarlog": {
-    "one_liner": "本地运行且无会议机器人的 AI 自动纪要软件",
-    "what_it_does": "解决云端 AI 会议记录隐私泄露问题，通过本地监听音频并在设备端转写实现隐私保护。笔记数据存储在本地 SQLite，适合对信息保密要求极高，不愿使用第三方会议插件的个人或企业。",
-    "highlights": [
-      "纯本地运行，数据不出设备",
-      "替代传统会议机器人模式",
-      "支持自带 AI 模型与密钥管理"
-    ],
-    "tags": [
-      "会议纪要",
-      "隐私安全",
-      "本地优先应用"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:24:12.513505+00:00"
-  },
-  "ray-lea/argus": {
-    "one_liner": "一款用 Rust 构建的高性能现代 Windows 任务管理器",
-    "what_it_does": "解决系统任务管理器卡顿和功能单一的问题，提供毫秒级响应的进程管理、详细的硬件监控（含 CPU 温度/功耗/磁盘健康）及历史数据回溯功能。适合追求极致效率的进阶用户、开发者及希望替代系统默认工具的重度玩家。",
-    "highlights": [
-      "响应速度远超系统自带任务管理器，冷启动不足 1 秒",
-      "支持查看 30 天内的历史资源占用曲线，可回溯特定时刻最忙进程",
-      "内置文件占用检测、端口连接管理及 AI 客户端只读查询接口"
-    ],
-    "tags": [
-      "系统工具",
-      "Windows 增强",
-      "性能监控"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:24:19.934038+00:00"
-  },
-  "zed-industries/gpui": {
-    "one_liner": "Zed 团队开发的 GPU 加速 Rust 跨平台 UI 框架",
-    "what_it_does": "为 Rust 开发者提供高性能的图形界面构建方案，支持 macOS、Windows、Linux 及 Web 端，通过直接调用底层图形 API 实现 120fps 流畅渲染。适合希望构建原生桌面应用或 WebAssembly 应用，且对渲染性能有较高要求的 Rust 开发者。",
-    "highlights": [
-      "采用立即模式与保留模式混合架构，无虚拟 DOM，性能损耗极低",
-      "布局与样式 API 类似 Tailwind，编写简洁直观，学习成本低",
-      "已在 Zed 和 Delta 等生产级产品中验证，稳定可靠"
-    ],
-    "tags": [
-      "UI 框架",
-      "Rust 生态",
-      "跨平台开发"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:24:19.934038+00:00"
-  },
-  "pathofbuildingcommunity/pathofbuilding-poe2": {
-    "one_liner": "《流放之路 2》离线角色构建与属性计算器",
-    "what_it_does": "帮助 PoE2 玩家离线规划角色成长路线，精确计算技能 DPS、伤害持续时间及防御属性，并支持天赋树连线与装备导入。适合希望优化角色配装、计算收益上限或研究新玩法机制的硬核玩家。",
-    "highlights": [
-      "支持全面的进攻与防御数值模拟，包含光环、Buff 及怪物抗性修正",
-      "天赋树支持替代路径追踪，可一键导入其他平台的天赋链接",
-      "智能解析游戏内复制的装备文本，自动应用宝石与词缀效果"
-    ],
-    "tags": [
-      "游戏辅助",
-      "流放之路",
-      "数值计算"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-19T05:24:19.934038+00:00"
-  },
   "the-shop/mitnc": {
     "one_liner": "一种禁止Anthropic使用的MIT风格开源许可证",
     "what_it_does": "该仓库提供了一个名为MITNC-1.0的自定义开源许可证，其条款与MIT类似，但明确禁止Anthropic及其关联实体、爬虫和内部模型使用、复制或分发该许可下的代码与研究内容。它旨在保护开源社区成果不被特定AI巨头用于不受限制的内部研发，适合希望规避特定公司使用的开发者。",
@@ -2573,5 +2334,344 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-25T06:21:19.070651+00:00"
+  },
+  "fursonek/smooth": {
+    "one_liner": "用Rust重写的Windows 11极简多合一界面外壳，整合了任务栏、开始菜单和窗口切换。",
+    "what_it_does": "该工具旨在解决Windows 11系统原生UI臃肿的问题，通过一个本地化、无账号绑定的轻量级程序，将系统托盘、应用管理、快捷设置和窗口预览整合在同一个玻璃质感面板中。非常适合追求原生交互体验、反感浏览器技术栈桌面应用的极客用户和Windows 11高级用户。",
+    "highlights": [
+      "纯Rust原生编写，基于Windows底层渲染引擎，无任何后台服务依赖",
+      "提供可拖拽自定义的模块化信息岛（Island），支持多屏幕和自动隐藏",
+      "集成媒体控制、窗口预览拖拽和智能隐藏功能，支持触控微交互"
+    ],
+    "tags": [
+      "桌面外壳",
+      "系统UI定制",
+      "Rust原生开发",
+      "Windows 11"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-26T06:07:10.906488+00:00"
+  },
+  "ccch1mneyyy/dsh-go": {
+    "one_liner": "支持多端运行且能聚合管理多种大模型Agent的跨平台移动与桌面客户端。",
+    "what_it_does": "该工具解决开发者在移动设备上难以管理多个AI编程助手的痛点，将Claude Code、Codex、Gemini CLI等数十种Agent整合进一个应用内。它不仅允许在手机、平板或电脑上统一调度这些Agent完成协作任务（Agent Hive），还加入了Live2D虚拟伴侣和社交功能，适合重度AI开发者与追求趣味化交互的技术极客。",
+    "highlights": [
+      "支持Android、iOS、鸿蒙、Windows、macOS和Linux全平台",
+      "内置Agent蜂巢，支持将手机与电脑端的多Agent放入共享任务板协作",
+      "统一API Key管理，并附带Live2D全屏虚拟伴侣与明信片社交系统"
+    ],
+    "tags": [
+      "AI编程助手",
+      "跨平台应用",
+      "大模型Agent管理",
+      "开发者工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-26T06:07:10.906488+00:00"
+  },
+  "symbolia-assurance/hybrid-cls-v2": {
+    "one_liner": "实现O(1)常数内存长文本预填充的KV-Cache优化推理框架。",
+    "what_it_does": "该框架致力于解决LLM在处理长上下文（如长代码或法律文档）时的显存开销问题。通过混合互补学习系统和快速权重更新机制，它允许在固定且极低的显存下处理超长文本，确保推理结果与全量缓存完全一致。非常适合资源受限环境下的长文本推理部署以及大规模多语言问答应用。",
+    "highlights": [
+      "实现O(1)常数内存，大幅降低64K长文本推理所需的显存峰值",
+      "通过快速权重预填充技术保证生成的结果与标准KV缓存达到100%一致性",
+      "采用纯标准库Rust和PyTorch构建，无专有依赖，支持零正则模式"
+    ],
+    "tags": [
+      "大模型推理",
+      "KV-Cache优化",
+      "长文本处理",
+      "显存节省"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-26T06:07:10.906488+00:00"
+  },
+  "anomalyco/bloodshot": {
+    "one_liner": "基于全新Blood语言的代码驱动全栈3D影视制作与渲染引擎。",
+    "what_it_does": "该项目解决了影视后期需依赖多个异构软件的问题，允许开发者用代码直接完成3D建模、路径追踪渲染、流体/火焰模拟及后期合成。其核心机制是将影片编译为单一的原生二进制文件，每一帧都可确定性独立计算，极大提高了分布式渲染效率。适合想要探索前沿代码化视频工作流的图形学开发者与创意程序员。",
+    "highlights": [
+      "代码即影片：将3D建模、特效模拟、2D动画及混音全部写在代码中",
+      "确定性逐帧渲染，帧可跨机器任意顺序渲染且保证像素级一致",
+      "编译为无第三方运行时依赖的单文件原生二进制，便于分发与执行"
+    ],
+    "tags": [
+      "3D影视制作",
+      "路径追踪渲染",
+      "视觉特效",
+      "Bleeding edge"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-26T06:07:10.906488+00:00"
+  },
+  "cihataykas/talktofit-3d-exercises": {
+    "one_liner": "涵盖680个3D男女性动作的纯代码运动学数据集及跨端播放器。",
+    "what_it_does": "该库解决了健身应用缺乏直观3D动画指导的问题。它不提供视频文件，而是用代码驱动生成约160KB的动作模型，并附带多端播放器，用户可调整速度、隔离特定肌肉并直观对比正确动作与常见错误。非常适合健身类App开发者在Web、iOS或Android平台上直接集成高质量的3D动作指导组件。",
+    "highlights": [
+      "包含680种针对男性和女性体型的3D动作，无需视频，完全由代码生成",
+      "提供Web、iPhone和Android的轻量级播放器SDK，支持动作速度控制",
+      "支持肌肉高亮显示及正确动作与常见错误动作的实时对比功能"
+    ],
+    "tags": [
+      "3D动作库",
+      "健身指导",
+      "跨端播放器",
+      "WebGL/Three.js"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-26T06:07:10.906488+00:00"
+  },
+  "imetn/homelab-os": {
+    "one_liner": "运行在 OpenWrt 上的自托管家用网络控制台",
+    "what_it_does": "解决家庭网络管理繁琐、配置易错的问题。它提供基于 Web 的实时网速监控、设备行为管控（如限速、排期）及代理策略管理。适合喜欢折腾网络、拥有软路由和自托管环境的极客，无需外部数据库，单程序即可运行。",
+    "highlights": [
+      "集成网络拓扑、延迟监控与流量统计",
+      "支持 nftables 实现设备级网络管控",
+      "内置 Mihomo 代理管理与 AI 接口",
+      "提供安全备份与独立守护进程自动回滚机制"
+    ],
+    "tags": [
+      "自托管",
+      "网络管理",
+      "OpenWrt",
+      "Go"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-26T06:07:25.930572+00:00"
+  },
+  "armanlife/arman-vpn-client": {
+    "one_liner": "多平台免费开源 VPN 客户端，支持 Firefox 账号",
+    "what_it_does": "为 Android、Windows、macOS 及 Linux 用户提供一款完全免费且无广告的 VPN 客户端。它利用 Firefox 账号连接 Mozilla 服务器，通过 HTTP/3 等协议提供高速隧道，支持智能路由和加密 DNS，适合追求隐私且不愿订阅付费 VPN 的用户。",
+    "highlights": [
+      "完全免费，无广告，支持 50GB/月流量",
+      "采用 uTLS 技术模拟浏览器指纹以增强隐蔽性",
+      "支持 HTTP/1.1、HTTP/2 和 HTTP/3 协议",
+      "支持跨平台使用及智能路由（Split Tunneling）"
+    ],
+    "tags": [
+      "VPN",
+      "隐私安全",
+      "跨平台",
+      "开源"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-26T06:07:25.930572+00:00"
+  },
+  "gamer92000/echo-dot-assist": {
+    "one_liner": "将闲置 Echo 改造为本地 Home Assistant 语音卫星",
+    "what_it_does": "利用旧款 Amazon Echo 设备的麦克风阵列和语音唤醒引擎，剔除亚马逊云服务并替换为本地 Home Assistant 守护进程。它适合拥有闲置智能音箱、追求本地化智能家居且不依赖云端的家庭用户，实现低延迟的本地语音控制。",
+    "highlights": [
+      "保留原设备优秀的离线语音唤醒与拾音能力",
+      "无需云端，通过 ESPHome 协议接入 Home Assistant",
+      "支持多设备蓝牙音乐代理与家庭背景音乐播放",
+      "涵盖 Dot 和 Show 系列多种型号"
+    ],
+    "tags": [
+      "智能家居",
+      "Home Assistant",
+      "硬件改造",
+      "去云端化"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-26T06:07:25.930572+00:00"
+  },
+  "0x0funky/agent-sprite-forge": {
+    "one_liner": "将 AI 图像请求转化为可玩 2D 游戏资产的生成工具",
+    "what_it_does": "面向游戏开发者的 Agent 技能集，能根据自然语言描述生成角色、动作帧、地图，甚至组装成可在浏览器直接运行的完整 2D 游戏。它通过确定性 Python 脚本处理 AI 产出的图像，解决了将 AI 生成的静态图片转化为标准游戏引擎资产（如 Godot 或 Web）的自动化流程问题。",
+    "highlights": [
+      "支持从单张图片生成全套游戏动作帧",
+      "能生成可直接在浏览器游玩的完整 2D 游戏",
+      "兼容 Godot、Aseprite 及 Web 游戏引擎",
+      "可集成 Claude Code、Codex 等多种 AI 代理"
+    ],
+    "tags": [
+      "游戏开发",
+      "AI生成",
+      "2D图形",
+      "Python"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-26T06:07:25.930572+00:00"
+  },
+  "ccch1mneyyy/dsh-tui": {
+    "one_liner": "高性能终端 IDE 插件，支持多 AI 内核切换",
+    "what_it_does": "一款为 DeepSeek DSH 官方推荐的 TUI（终端用户界面）插件，通过 npm 一键安装。它提供流畅的鼠标交互、像素风界面以及侧边栏多面板支持，并允许在 DSH、Claude 和 Codex 等多个 AI 编码内核之间无缝切换，适合习惯在终端环境下进行 AI 辅助编程的开发者。",
+    "highlights": [
+      "支持多内核（DSH、Claude、Codex）无缝切换",
+      "提供分屏工作区与并行代码差异对比",
+      "原生终端渲染，支持鼠标交互与流畅体验",
+      "内置 9 个功能面板及任务时间线视图"
+    ],
+    "tags": [
+      "终端工具",
+      "IDE",
+      "AI编程助手",
+      "TypeScript"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-26T06:07:25.930572+00:00"
+  },
+  "ray-lea/argus": {
+    "one_liner": "基于 Rust 和 GPUI 的现代高性能 Windows 任务管理器",
+    "what_it_does": "解决系统任务管理器响应慢、信息量少的问题，提供毫秒级界面切换与排序，并展示 CPU 温度、磁盘健康等详细硬件读数。支持文件占用排查、端口管理与 30 天性能历史回溯，适合需要深度监控和快速故障排查的开发者及高级用户。",
+    "highlights": [
+      "毫秒级响应速度，远超系统自带任务管理器",
+      "提供 CPU 温度、磁盘 SMART 属性等深度硬件监控",
+      "支持性能历史回溯与文件/端口占用排查"
+    ],
+    "tags": [
+      "系统工具",
+      "性能监控",
+      "Windows"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-26T06:07:38.936965+00:00"
+  },
+  "leonxlnx/cinetic": {
+    "one_liner": "由 AI 编码智能体驱动的电影级动效设计与生成工具",
+    "what_it_does": "将 AI 智能体转化为动效设计导演，通过自然语言简报自动编写脚本、动画与配乐，生成电影级发布宣传片。同时输出可修改的源代码，适合设计师、开发者及内容创作者快速制作产品演示或功能说明视频。",
+    "highlights": [
+      "AI 智能体直接驱动电影级动效生成",
+      "支持 Codex 与 Claude Code 等主流智能体插件",
+      "输出可编辑源代码，兼顾生成效果与后续定制"
+    ],
+    "tags": [
+      "AI 生成",
+      "动效设计",
+      "视频制作"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-26T06:07:38.936965+00:00"
+  },
+  "fastrepl/anarlog": {
+    "one_liner": "本地优先、无机器人参与的高隐私开源 AI 会议记录本",
+    "what_it_does": "通过监听设备本地音频进行实时转录，将会议笔记安全存储在本地 SQLite 数据库中，彻底避免云同步和机器人入会的数据泄露风险。支持 BYOK 接入大模型，适合极度注重隐私与合规的个人及企业会议场景。",
+    "highlights": [
+      "纯本地处理与存储，无云同步，数据隐私极高",
+      "不发送机器人入会，直接监听本地设备音频",
+      "支持自带 API Key 接入多模态 AI 模型"
+    ],
+    "tags": [
+      "会议工具",
+      "隐私安全",
+      "本地 AI"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-26T06:07:38.936965+00:00"
+  },
+  "anthropics/rattle": {
+    "one_liner": "依赖类型化 Rust 语言，主打端到端形式化验证",
+    "what_it_does": "一种旨在提供强正确性保证的系统级编程语言，默认包含内存安全并支持大规模系统功能正确性证明。编译速度极快，目标是为 LLM 编写代码的时代提供可验证、高安全性的高性能基础设施。",
+    "highlights": [
+      "支持端到端形式化验证与默认内存安全",
+      "编译速度比 Rust 快 10 倍，增量构建极速",
+      "自带经验证的 O3 后端，比肩 LLVM O3 性能"
+    ],
+    "tags": [
+      "编程语言",
+      "形式化验证",
+      "系统开发"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-26T06:07:38.936965+00:00"
+  },
+  "anomalyco/blood": {
+    "one_liner": "编译到原生与 WebAssembly 的极速系统级编程语言",
+    "what_it_does": "一款提供内存安全且无需垃圾回收器的系统级编程语言，拥有极速的增量检查与编译能力。内置结构化并发、属性测试及编译时代码生成等特性，旨在为构建任何应用提供极致的开发效率。",
+    "highlights": [
+      "编译时检查所有权，无需垃圾回收与生命周期参数",
+      "支持极速增量编译与基于属性/模型的测试",
+      "原生支持结构化并发与丰富的内置基础库"
+    ],
+    "tags": [
+      "编程语言",
+      "系统工具",
+      "WebAssembly"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-26T06:07:38.936965+00:00"
+  },
+  "jesdga95/basalt": {
+    "one_liner": "专为 NVIDIA Blackwell 架构优化的本地大模型推理引擎",
+    "what_it_does": "解决在最新 NVIDIA 显卡（如 DGX Spark、RTX Spark）上高效运行大模型的需求。它支持将超出显存部分的专家模型卸载到系统内存，并兼容 OpenAI 和 Anthropic API，适合追求极致性能且拥有 Blackwell 硬件的开发者。",
+    "highlights": [
+      "深度适配 Blackwell GPU (sm_120/sm_121)",
+      "支持显存不足时自动卸载至系统内存",
+      "兼容 OpenAI 与 Anthropic 接口标准"
+    ],
+    "tags": [
+      "LLM推理",
+      "NVIDIA Blackwell",
+      "高性能计算"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-26T06:07:42.362457+00:00"
+  },
+  "unslothai/unsloth": {
+    "one_liner": "跨平台的一站式大模型运行与微调工具",
+    "what_it_does": "提供桌面应用及多格式支持，让用户在本地轻松运行和训练 LLM 及扩散模型。支持 NVIDIA、AMD、Intel 等多种硬件后端，适合希望简化本地 AI 开发流程、进行模型微调或部署的用户。",
+    "highlights": [
+      "支持 Windows/macOS/Linux 全平台桌面应用",
+      "兼容 GGUF、MLX 等多种模型格式",
+      "支持多显卡及 Vulkan 后端"
+    ],
+    "tags": [
+      "模型微调",
+      "本地LLM",
+      "跨平台工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-26T06:07:42.362457+00:00"
+  },
+  "jundot/omlx": {
+    "one_liner": "针对 Apple Silicon 优化的 macOS 菜单栏 LLM 服务器",
+    "what_it_does": "为 Mac 用户设计，通过连续批处理和 SSD 分层缓存技术提升推理效率。支持在菜单栏直观管理模型、设置上下文限制及自动换页，适合日常在 Mac 上进行本地 AI 开发或配合编码助手使用的场景。",
+    "highlights": [
+      "macOS 菜单栏可视化模型管理",
+      "SSD 分层缓存提升上下文复用率",
+      "针对 Apple Silicon 深度优化"
+    ],
+    "tags": [
+      "macOS专属",
+      "LLM服务器",
+      "模型管理"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-26T06:07:42.362457+00:00"
   }
 }
