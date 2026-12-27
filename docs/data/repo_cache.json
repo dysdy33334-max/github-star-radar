@@ -1,244 +1,4 @@
 {
-  "the-shop/mitnc": {
-    "one_liner": "一种禁止Anthropic使用的MIT风格开源许可证",
-    "what_it_does": "该仓库提供了一个名为MITNC-1.0的自定义开源许可证，其条款与MIT类似，但明确禁止Anthropic及其关联实体、爬虫和内部模型使用、复制或分发该许可下的代码与研究内容。它旨在保护开源社区成果不被特定AI巨头用于不受限制的内部研发，适合希望规避特定公司使用的开发者。",
-    "highlights": [
-      "明确排除Anthropic及其关联方使用权",
-      "保留对所有其他开发者的MIT级宽松权限",
-      "针对AI数据挖掘与模型训练场景的防御性条款"
-    ],
-    "tags": [
-      "开源许可证",
-      "法律合规",
-      "AI治理"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:14:20.294928+00:00"
-  },
-  "bndrwe/bob": {
-    "one_liner": "专为AI代理设计的轻量级3D建模与渲染引擎",
-    "what_it_does": "Bob是一个无依赖、仅1MB大小的3D建模和光追渲染工具，专为让AI代理自主编写脚本、生成模型并自我纠错而设计。它提供紧凑的反馈机制和快速的CPU路径追踪能力，让AI能高效创建逼真的3D资产，适合需要自动化3D内容生成的开发者或代理工作流。",
-    "highlights": [
-      "单文件无依赖，仅1MB大小，易于集成",
-      "专为AI代理优化，提供紧凑的检查和纠错反馈",
-      "支持HDR物理渲染，性能远超传统重型软件"
-    ],
-    "tags": [
-      "3D渲染",
-      "AI代理工具",
-      "轻量级引擎"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:14:20.294928+00:00"
-  },
-  "web-casa/divemakeup": {
-    "one_liner": "跨平台开源的实时桌面视觉辅导与AI电脑操作工具",
-    "what_it_does": "Dive Makeup是OpenAI Skydive的开源替代品，使用Go语言开发，体积仅30MB，支持macOS、Windows和Linux。它提供实时屏幕标注、语音引导和可定制的AI模型接入（支持本地和云端），默认只读以确保安全，适合需要跨平台桌面自动化或AI辅助操作的用户。",
-    "highlights": [
-      "纯Go实现，无Electron依赖，体积小巧",
-      "支持BYOK模式，可接入Qwen、Gemini、Ollama等多种模型",
-      "跨平台支持，默认只读保障屏幕操作安全"
-    ],
-    "tags": [
-      "桌面自动化",
-      "AI计算机使用",
-      "跨平台工具"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:14:20.294928+00:00"
-  },
-  "khanhduytran0/3ufpsync": {
-    "one_liner": "利用3u工具同步FairPlay凭证以永久签名被下架iOS应用",
-    "what_it_does": "这是一个Python脚本，旨在通过复用3uTools的设备注册服务，将FairPlay凭证同步到iOS设备，从而实现已被App Store下架应用的“永久签名”。它允许用户重新个性化IPA包，使应用能在设备上持续运行而无需重新签名，适合需要保留已下架应用功能的iOS高级用户。",
-    "highlights": [
-      "实现被下架应用的永久签名机制",
-      "利用现有3uTools云服务，无需逆向工程核心协议",
-      "支持重新个性化IPA以匹配设备凭证"
-    ],
-    "tags": [
-      "iOS逆向",
-      "应用签名",
-      "工具脚本"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:14:20.294928+00:00"
-  },
-  "google/gnm": {
-    "one_liner": "谷歌开源的参数化3D人体模型与感知技术生态",
-    "what_it_does": "GNM（Generative aNthropometric Model）提供了一组高精度的参数化3D人体统计模型及配套感知工具，目前主要发布高保真度的3D头部模型和单目推理套件。它允许对身份、表情和头部姿态进行精细解耦控制，适合计算机视觉、图形学及生成式AI领域的研究和开发者。",
-    "highlights": [
-      "提供高精度参数化3D头部几何模型",
-      "支持身份、表情和姿态的解耦控制",
-      "采用Apache 2.0许可，支持商业使用"
-    ],
-    "tags": [
-      "计算机视觉",
-      "3D人体建模",
-      "生成式AI"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:14:20.294928+00:00"
-  },
-  "0x4m4/hexstrike-ai": {
-    "one_liner": "通过MCP协议让AI自动调用150余种工具执行渗透测试",
-    "what_it_does": "该项目旨在解决手动渗透测试效率低下的痛点，通过MCP服务器架构让Claude等AI模型能够自主决策并调用包括网络、Web和云在内的150多个安全工具。它特别适合安全研究人员和希望自动化漏洞挖掘的开发者使用，实现了从目标发现到漏洞利用的全流程自动化。",
-    "highlights": [
-      "内置12个以上的自主AI智能体",
-      "深度集成150多种主流网络安全工具",
-      "通过MCP协议无缝连接大语言模型"
-    ],
-    "tags": [
-      "网络安全",
-      "AI自动化",
-      "渗透测试"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:14:49.047379+00:00"
-  },
-  "immich-app/immich": {
-    "one_liner": "开源自托管的高性能个人照片与视频管理工具",
-    "what_it_does": "它提供类似Google Photos的云端体验，但数据完全存储在用户自己的服务器上，解决了对个人隐私和所有权的安全担忧。该工具支持移动端自动备份、多用户共享以及丰富的检索功能，适合追求数据掌控权的个人及家庭用户。",
-    "highlights": [
-      "支持移动端照片视频全自动备份",
-      "多用户支持与灵活的共享相册功能",
-      "支持RAW格式及丰富的EXIF元数据检索"
-    ],
-    "tags": [
-      "数据管理",
-      "自托管",
-      "多媒体"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:14:49.047379+00:00"
-  },
-  "seemoo-lab/openhaystack": {
-    "one_liner": "基于Apple寻找网络构建自制蓝牙追踪标签的框架",
-    "what_it_does": "通过逆向分析苹果离线寻找技术，该项目允许用户使用微控制器（如micro:bit）制作低成本追踪器。它利用庞大的iPhone群体网络在无蜂窝信号下也能将位置信息上传至苹果服务器，适合热衷于硬件开发与隐私保护的极客。",
-    "highlights": [
-      "免费利用苹果现成的全球离线定位网络",
-      "仅需廉价微控制器即可实现高价值追踪",
-      "完全脱离蜂窝网络依赖，适用场景广泛"
-    ],
-    "tags": [
-      "物联网",
-      "隐私安全",
-      "硬件框架"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:14:49.047379+00:00"
-  },
-  "sickn33/agentic-awesome-skills": {
-    "one_liner": "面向主流AI编码助手的3800余款可安装技能库",
-    "what_it_does": "该项目为Claude Code等AI编程工具提供标准化的任务处理技能（如代码审查、数据库迁移），解决了AI在处理特定复杂任务时表现不稳定的问题。开发者可以按需提供技能包来强化AI助手的特定能力，适合日常使用AI辅助编程的工程人员。",
-    "highlights": [
-      "包含3800个以上针对具体场景的标准化技能",
-      "支持CLI、MCP等多种协议接口",
-      "兼容Claude、Cursor等主流AI编程平台"
-    ],
-    "tags": [
-      "开发工具",
-      "AI编程",
-      "自动化"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:14:49.047379+00:00"
-  },
-  "hkuds/vibe-trading": {
-    "one_liner": "通过单条命令为智能体赋予全流程量化交易能力的引擎",
-    "what_it_does": "Vibe-Trading将数据获取、策略回测、风险管理和真实账户执行串联成一个统一的命令行工具，解决了量化交易工具链割裂的痛点。它支持通过API和MCP对接各大经纪商，特别适合希望快速构建个人AI交易代理的研究者和开发者。",
-    "highlights": [
-      "集成策略回测与实盘交易的全栈引擎",
-      "支持对接盈透证券等主流真实账户",
-      "提供影子账户及详细的技术研究支持"
-    ],
-    "tags": [
-      "量化金融",
-      "AI智能体",
-      "算法交易"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:14:49.047379+00:00"
-  },
-  "antirez/ds4": {
-    "one_liner": "针对消费级硬件优化的本地大模型推理引擎",
-    "what_it_does": "专为在普通用户可购买的硬件上运行特定大型语言模型而设计。它不是通用的模型运行器，而是针对 DeepSeek、Mistral 等模型进行了深度优化，支持 Metal、CUDA 和 ROCm 平台。适合希望在本地设备上高效运行特定前沿模型的用户。",
-    "highlights": [
-      "针对特定模型深度优化，性能更优",
-      "支持多平台：Metal、CUDA、ROCm",
-      "代码精简，集成测试完整",
-      "支持多GPU系统"
-    ],
-    "tags": [
-      "推理引擎",
-      "本地部署",
-      "高性能计算",
-      "多平台支持"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:14:59.068878+00:00"
-  },
-  "hiveforensics-ai/knolo-core": {
-    "one_liner": "AI 代理间共享可验证知识的开放框架",
-    "what_it_does": "让 AI 代理能够打包、传输和挂载知识，确保知识的一致性和可验证性。它不依赖向量数据库，而是通过摘要固定知识状态，提供本地优先的确定性解决方案。适用于需要跨代理共享结构化知识的应用场景。",
-    "highlights": [
-      "知识打包为可移植镜像",
-      "基于摘要的确定性验证",
-      "无需向量数据库",
-      "本地优先，支持 MCP 挂载"
-    ],
-    "tags": [
-      "知识管理",
-      "AI 代理",
-      "数据验证",
-      "本地优先"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:14:59.068878+00:00"
-  },
-  "dietrichgebert/ponytail": {
-    "one_liner": "让 AI 代理写出极简高效代码的技能插件",
-    "what_it_does": "模拟资深开发者思维，指导 AI 代理只写必要的代码，避免冗余。它在保持安全性、验证和错误处理的前提下，大幅减少代码量、时间和成本。适合希望提高 AI 代码生成效率和质量的开发团队。",
-    "highlights": [
-      "极简主义代码生成策略",
-      "保持安全性和验证完整性",
-      "显著降低代码量和成本",
-      "经过基准测试验证效果"
-    ],
-    "tags": [
-      "代码生成",
-      "效率优化",
-      "AI 代理",
-      "开发工具"
-    ],
-    "provider": "Agnes-AI",
-    "model": "agnes-3.0-flash",
-    "ai_generated": true,
-    "updated_at": "2026-12-20T05:14:59.068878+00:00"
-  },
   "chipbeeregister/lossless-scaling-2026": {
     "one_liner": "一款用于图片和视频无损缩放的跨平台桌面工具",
     "what_it_does": "解决图像和视频在调整分辨率时容易出现模糊或伪影的痛点。支持多种格式与算法，确保在任意分辨率下都保持清晰度。适合需要高质量素材处理的摄影师、视频编辑及平面设计师，无需安装复杂环境，解压即用。",
@@ -2673,5 +2433,383 @@
     "model": "agnes-3.0-flash",
     "ai_generated": true,
     "updated_at": "2026-12-26T06:07:42.362457+00:00"
+  },
+  "context-dot-dev/blood-browser": {
+    "one_liner": "单文件无头浏览器，专为快速抓取和自动化测试设计",
+    "what_it_does": "解决传统无头浏览器依赖 Chromium、安装繁琐的痛点。它以 26MB 单文件形式运行，无需安装额外驱动，直接执行 JavaScript 并输出 HTML、截图或 JSON，完美兼容 Playwright 和 Puppeteer 代码，适合需要轻量级部署的爬虫开发和自动化场景。",
+    "highlights": [
+      "26MB 单文件部署，零依赖",
+      "原生兼容主流自动化库",
+      "支持全平台及 npx 直接运行"
+    ],
+    "tags": [
+      "无头浏览器",
+      "Web爬虫",
+      "自动化测试"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T05:56:16.434117+00:00"
+  },
+  "arezoumarita2-spec/ai-image-video-generators-no-filter": {
+    "one_liner": "提供统一标准的 AI 图像与视频生成工具对比基准测试",
+    "what_it_does": "解决各 AI 生成工具效果参差不齐、难以客观比较的问题。通过定义统一的“无审查”测试用例（如特定人物肖像、视频帧一致性）和成本核算表，帮助用户在多个平台间公平评估生成质量、连贯性与实际花费，适合需要选型 AI 生成工具的专业用户。",
+    "highlights": [
+      "标准化无过滤测试用例",
+      "包含详细成本核算表格",
+      "关注跨平台一致性验证"
+    ],
+    "tags": [
+      "AI生成",
+      "基准测试",
+      "工具对比"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T05:56:16.434117+00:00"
+  },
+  "user-fpj/-nsfw-ai-image-video-generator": {
+    "one_liner": "整理 NSFW 类 AI 伴侣及图像视频生成平台的评测指南",
+    "what_it_does": "面向对无审查 AI 内容感兴趣的用户，汇总各类 AI 伴侣聊天、NSFW 图像及视频生成平台的对比评测。涵盖功能、价格、输出质量和隐私控制等维度，帮助用户筛选符合特定需求的生成服务，属于内容聚合与评测类项目。",
+    "highlights": [
+      "聚焦 NSFW 领域评测",
+      "多维度对比价格与隐私",
+      "提供完整选型指南"
+    ],
+    "tags": [
+      "NSFW内容",
+      "评测指南",
+      "AI伴侣"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T05:56:16.434117+00:00"
+  },
+  "rysana-os/ftlc": {
+    "one_liner": "零依赖的高性能 C23/C++23 静态编译器",
+    "what_it_does": "解决 C/C++ 编译工具链庞大、依赖复杂的问题。FTLC 直接编译到机器码，支持全核心优化和插件扩展，提供清晰诊断和自动修复功能。生成的静态可执行文件无需外部库，适合对编译速度、部署体积和跨平台支持有极致要求的开发者。",
+    "highlights": [
+      "零依赖静态编译",
+      "支持插件原生扩展",
+      "默认全核心优化"
+    ],
+    "tags": [
+      "C++编译器",
+      "零依赖",
+      "跨平台"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T05:56:16.434117+00:00"
+  },
+  "rxinnotrstar/rxinns-video-museum": {
+    "one_liner": "收录互联网失传梗视频的 GitHub 博物馆项目",
+    "what_it_does": "解决经典网络梗视频在源站消失后难以找到的问题。收录曾火遍全网但现已“失传”的视频，通过 GitHub Pages 提供在线播放，大文件采用分卷压缩包存储。旨在纪念互联网早期“狠活”时代，适合怀旧和寻找特定梗视频的网民。",
+    "highlights": [
+      "收录失传经典梗视频",
+      "GitHub Pages 在线播放",
+      "社区驱动持续更新"
+    ],
+    "tags": [
+      "视频归档",
+      "网络梗",
+      "怀旧资源"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T05:56:16.434117+00:00"
+  },
+  "future-agi/future-agi": {
+    "one_liner": "端到端评估与优化LLM智能体应用的开源平台",
+    "what_it_does": "解决AI智能体缺乏持续自我改进能力的问题，通过追踪、评估、模拟和优化闭环，帮助开发者监控运行轨迹、测试修复效果并保护实时流量。适合需要部署和维护生产级AI智能体应用的工程团队。",
+    "highlights": [
+      "闭环自我改进机制，自动发现并修复失败",
+      "支持多语言SDK与自托管部署",
+      "集成网关与护栏保护实时流量"
+    ],
+    "tags": [
+      "AI工程",
+      "智能体评估",
+      "可观测性"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T05:56:25.235165+00:00"
+  },
+  "anthropics/claude-code-action": {
+    "one_liner": "让Claude Code在GitHub PR和Issue中自动执行代码任务的通用工作流",
+    "what_it_does": "将Claude Code集成到GitHub Actions中，支持在PR和Issue中自动回答代码问题、执行代码审查及实现简单重构。适合希望在CI/CD流程中引入AI辅助编码与自动化任务开发的团队。",
+    "highlights": [
+      "智能识别执行模式，无需复杂配置",
+      "支持多种云厂商API认证方式",
+      "运行在自有基础设施，保障数据安全"
+    ],
+    "tags": [
+      "GitHub集成",
+      "AI编码",
+      "CI/CD"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T05:56:25.235165+00:00"
+  },
+  "google/or-tools": {
+    "one_liner": "Google开源的组合优化与运筹学算法求解器套件",
+    "what_it_does": "提供快速可移植的软件工具，用于解决旅行商、车辆路径、背包等复杂组合优化问题。适合物流调度、供应链优化及需要大规模数学规划求解的工业界研发人员。",
+    "highlights": [
+      "包含CP-SAT、Glop等多种核心求解器",
+      "支持Python、C#、Java多语言封装",
+      "涵盖图算法与混合整数规划"
+    ],
+    "tags": [
+      "算法优化",
+      "运筹学",
+      "数学规划"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T05:56:25.235165+00:00"
+  },
+  "meta/astryx": {
+    "one_liner": "Meta开源的完全可定制且支持AI智能体协作的设计系统",
+    "what_it_does": "提供150多个无障碍React组件，允许人类开发者与AI助手使用相同工具进行前端构建。适合需要快速搭建高质量UI且希望深度定制品牌主题的前端工程团队。",
+    "highlights": [
+      "无样式锁定，兼容Tailwind等现有规范",
+      "支持通过CSS变量深度定制主题",
+      "组件源码可完整导出至项目独立维护"
+    ],
+    "tags": [
+      "UI组件库",
+      "React",
+      "设计系统"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T05:56:25.235165+00:00"
+  },
+  "agegr/pi-web": {
+    "one_liner": "本地浏览器UI，为Pi编码智能体提供可视化交互界面",
+    "what_it_does": "允许用户在浏览器中浏览、恢复和分支管理Pi编码智能体的会话，同时查看Git差异与项目文件。适合希望脱离命令行、在本地环境中图形化操作AI编码助手的开发者。",
+    "highlights": [
+      "支持会话分支与会话内编辑",
+      "集成项目文件预览与Git工作树切换",
+      "提供多语言界面与Web端配置管理"
+    ],
+    "tags": [
+      "AI编程",
+      "本地部署",
+      "开发者工具"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T05:56:25.235165+00:00"
+  },
+  "opendatalab/mineru": {
+    "one_liner": "将复杂PDF、Office文档和扫描件精准转换为AI可用的Markdown或JSON格式。",
+    "what_it_does": "解决非结构化文档难以被大模型直接读取的痛点，支持提取文本、表格、公式和图表，并保留原文页码引用。适合构建智能体工作流或进行大规模文档分析的研发人员与AI工程师。",
+    "highlights": [
+      "自动矫正扫描倾斜和透视畸变",
+      "高精度解析复杂版面与数学公式",
+      "提供轻量级模型，CPU和GPU均可运行"
+    ],
+    "tags": [
+      "文档解析",
+      "OCR",
+      "AI数据准备"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T05:56:31.367916+00:00"
+  },
+  "sergebulaev/linkedin-skills": {
+    "one_liner": "为Claude和Codex提供12项技能，自动生成自然且高效的LinkedIn营销内容。",
+    "what_it_does": "帮助用户在终端通过自然语言指令撰写LinkedIn帖子、评论和回复，并自动去除AI痕迹以匹配用户个人语调。发布前需人工审核，适合需要持续进行个人品牌维护或B2B营销的职场人士。",
+    "highlights": [
+      "自动模仿用户写作风格去AI味",
+      "包含从起草到发布节奏规划的完整流程",
+      "支持Claude Code、Codex及桌面端插件"
+    ],
+    "tags": [
+      "AI代理技能",
+      "社媒营销",
+      "内容自动化"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T05:56:31.367916+00:00"
+  },
+  "google/gnm": {
+    "one_liner": "谷歌开源的通用人体参数化3D模型及其配套感知预测技术生态系统。",
+    "what_it_does": "提供高精度的人类头部、躯干和手部统计3D模型，支持通过单目图像重建3D人体。适用于计算机视觉、图形学及生成式AI领域的研究人员和开发者，支持商业应用。",
+    "highlights": [
+      "涵盖头部、身体和手部的统一高精度模型",
+      "提供基于单目图像推理的感知技术栈",
+      "采用宽松的Apache 2.0开源协议"
+    ],
+    "tags": [
+      "3D计算机视觉",
+      "人体建模",
+      "生成式AI"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T05:56:31.367916+00:00"
+  },
+  "hkuds/vibe-trading": {
+    "one_liner": "基于AI的个人量化交易智能体，支持策略研发、回测分析及模拟交易。",
+    "what_it_does": "通过自然语言指令让AI协助执行金融研究、构建交易策略并进行历史回测，内置防过拟合检查和前瞻性偏差检测。适合希望降低编程门槛、进行自动化投资分析的量化爱好者与从业者。",
+    "highlights": [
+      "支持自然语言驱动的完整交易工作流",
+      "内置模拟账户与严谨的回测评估工具",
+      "集成公司财报分析与宏观经济数据"
+    ],
+    "tags": [
+      "量化交易",
+      "AI代理",
+      "金融工程"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T05:56:31.367916+00:00"
+  },
+  "sickn33/agentic-awesome-skills": {
+    "one_liner": "包含近4000个可复用技能库，帮助主流AI编码智能体高效执行多样化任务。",
+    "what_it_does": "为Claude Code、Cursor等工具提供标准化的任务执行模板，涵盖代码审查、数据库迁移等场景，支持本地目录发现和计划预览。适合希望提升AI编程助手专业度与复用性的资深开发者团队。",
+    "highlights": [
+      "超大规模标准化技能库，按需安装",
+      "内置AAS Core智能选型与比较功能",
+      "支持MCP接口及多平台插件对接"
+    ],
+    "tags": [
+      "AI智能体",
+      "开发工具",
+      "效率提升"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T05:56:31.367916+00:00"
+  },
+  "immich-app/immich": {
+    "one_liner": "高性能自托管照片和视频管理备份系统",
+    "what_it_does": "解决云存储隐私顾虑与高昂订阅费，提供类似iCloud的多用户相册、自动去重和元数据搜索功能。适合希望在本地服务器上集中管理个人数字资产并实现自动化备份的用户。",
+    "highlights": [
+      "支持移动端自动备份与防重复",
+      "兼容RAW格式及EXIF深度检索",
+      "内置多用户管理与共享相册"
+    ],
+    "tags": [
+      "自托管",
+      "云备份",
+      "相册管理"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T05:56:37.973443+00:00"
+  },
+  "jualatikah/rob": {
+    "one_liner": "基于CSS的创意网页或视觉特效展示项目",
+    "what_it_does": "在缺乏详细文档的情况下，结合CSS主语言与仓库名，推测为视觉交互实验或前端创意项目。适合前端开发者寻找UI设计灵感或研究纯CSS视觉特效的实现方式。",
+    "highlights": [
+      "主要基于CSS技术栈",
+      "视觉特效与UI交互演示",
+      "轻量级前端代码库"
+    ],
+    "tags": [
+      "前端开发",
+      "视觉设计",
+      "CSS特效"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T05:56:37.973443+00:00"
+  },
+  "vunokfertoas/codex-jailbreak": {
+    "one_liner": "Codex CLI 安全策略本地配置调节工具",
+    "what_it_does": "提供图形化或命令行工具来调整Codex AI助手的本地审批、沙箱及指令策略配置。适合需要突破默认安全限制，以测试特定底层指令或进行自动化终端操作的技术人员。",
+    "highlights": [
+      "支持四大核心开关配置",
+      "提供一键启用与还原机制",
+      "包含对抗性测试验证工具"
+    ],
+    "tags": [
+      "AI工具配置",
+      "自动化脚本",
+      "安全测试"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T05:56:37.973443+00:00"
+  },
+  "the-shop/mitnc": {
+    "one_liner": "专为AI数据抓取行为定制的开源许可协议",
+    "what_it_does": "一种变体MIT开源协议，明确禁止特定AI公司在训练后实施不对称的研究限制或VIP门槛。适合希望保护公共研究成果免受AI模型垄断影响的开源项目与研究机构使用。",
+    "highlights": [
+      "基于行为特征排除特定AI方",
+      "保留所有公共数据采矿权利",
+      "支持自由商用与二次分发"
+    ],
+    "tags": [
+      "开源协议",
+      "法律文档",
+      "AI数据保护"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T05:56:37.973443+00:00"
+  },
+  "jonathanmuller/nomodem": {
+    "one_liner": "基于ESP32芯片实现纯软件定义的LTE通信",
+    "what_it_does": "将廉价微控制器改造为支持4G和5G网络的智能手机，无需物理Modem芯片和SIM卡即可完成真实基站通信。适合物联网开发者在缺乏Wi-Fi环境下实现设备的低功耗移动网络连接。",
+    "highlights": [
+      "零硬件成本实现4G通信",
+      "支持软SIM与真实IP网络",
+      "提供基站扫描与信号监测"
+    ],
+    "tags": [
+      "嵌入式开发",
+      "SDR无线电",
+      "物联网通信"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T05:56:37.973443+00:00"
+  },
+  "zhouxiaoka/autoclip": {
+    "one_liner": "本地优先的开源AI长视频自动剪辑与分发桌面工具",
+    "what_it_does": "自动将播客、访谈等长视频精准剪辑为多平台短视频，并生成字幕、封面及发布文案。支持离线运行与本地模型推理，适合需要批量产出内容且追求数据隐私与零订阅成本的创作者及团队。",
+    "highlights": [
+      "支持全离线运行（Ollama/Whisper）",
+      "内置MCP协议供AI Agent调用",
+      "多平台竖屏智能重构与自动排版"
+    ],
+    "tags": [
+      "AI 视频处理",
+      "本地优先",
+      "内容自动化"
+    ],
+    "provider": "Agnes-AI",
+    "model": "agnes-3.0-flash",
+    "ai_generated": true,
+    "updated_at": "2026-12-27T05:56:41.080291+00:00"
   }
 }
