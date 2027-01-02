@@ -1,0 +1,2359 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T14:39:08.651505+08:00",
+  "site": {
+    "title": "GitHub 星标飙升雷达",
+    "subtitle": "每日自动追踪当天 / 7天 / 30天星级快速增长的开源项目"
+  },
+  "meta": {
+    "daily_count": 23,
+    "weekly_count": 22,
+    "monthly_count": 28,
+    "unique_count": 68,
+    "ai_providers_used": [
+      "Agnes-AI"
+    ]
+  },
+  "periods": {
+    "daily": [
+      {
+        "full_name": "DeadInternetStudios/wet-pixels",
+        "url": "https://github.com/DeadInternetStudios/wet-pixels",
+        "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+        "language": "Python",
+        "stars": 5505,
+        "forks": 279,
+        "period_stars": 5505,
+        "period": "daily",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-30T17:21:59Z",
+        "rank": 1,
+        "summary": {
+          "one_liner": "为像素游戏提供实时3D光照与天气的AI技能工具包",
+          "what_it_does": "解决像素游戏中光照僵硬、阴影静态及动画抖动等痛点。它允许开发者在Godot等引擎中实现真实的3D动态光照、天气效果和昼夜更替，同时保持像素艺术的风格一致性。适合追求高品质视觉表现的2D像素游戏开发者。",
+          "highlights": [
+            "支持实时3D光照与天气系统",
+            "专为Godot引擎优化并兼容其他引擎",
+            "通过AI Agent指令直接生成场景效果"
+          ],
+          "tags": [
+            "游戏开发",
+            "像素艺术",
+            "光照系统",
+            "AI集成"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-31T06:40:46.043209+00:00"
+        }
+      },
+      {
+        "full_name": "physicsdolphin/nv-uefi-unlocker",
+        "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+        "language": "Rust",
+        "stars": 9996,
+        "forks": 664,
+        "period_stars": 1564,
+        "period": "daily",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 2,
+        "summary": {
+          "one_liner": "在驱动加载前解锁N显卡Tensor算力限制的UEFI工具",
+          "what_it_does": "针对NVIDIA显卡出厂时被限制的Tensor计算核心，通过UEFI预启动阶段注入补丁，恢复GTX/RTX系列显卡被锁死的CUDA核心与算力。无需刷写VBIOS，断电即恢复原状，显著提升AI推理、游戏DLSS及光追性能。适合追求极致硬件性能的DIY玩家。",
+          "highlights": [
+            "无需刷写VBIOS，断电自动复原",
+            "显著提升FP16/FP8等张量计算吞吐量",
+            "支持Windows/Linux/Hackintosh多系统"
+          ],
+          "tags": [
+            "硬件解锁",
+            "NVIDIA显卡",
+            "UEFI",
+            "AI性能优化"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-31T06:40:46.043209+00:00"
+        }
+      },
+      {
+        "full_name": "yasirnoori/unslop-dashboard",
+        "url": "https://github.com/yasirnoori/unslop-dashboard",
+        "description": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+        "language": "CSS",
+        "stars": 1411,
+        "forks": 77,
+        "period_stars": 1411,
+        "period": "daily",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-31T07:01:02Z",
+        "rank": 3,
+        "summary": {
+          "one_liner": "Claude技能插件，一键将粗糙的仪表盘代码重设计为专业级视觉",
+          "what_it_does": "解决AI生成前端界面布局混乱、配色生硬的痛点，通过预设的设计规则（间距、色彩、图标、字体）对现有代码进行分层修复，适合希望快速提升UI质感的开发者。",
+          "highlights": [
+            "分层修复逻辑：依次处理间距、色彩、图标等维度，保留原有数据逻辑",
+            "基于真实设计系统：源自Figma设计的Fintrack仪表盘规则，非盲目美化",
+            "多端接入：支持Claude Code本地安装及Claude应用直接上传技能包"
+          ],
+          "tags": [
+            "AI代理",
+            "前端设计",
+            "Claude",
+            "UI优化"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:39:23.262431+00:00"
+        }
+      },
+      {
+        "full_name": "34306/jinsb",
+        "url": "https://github.com/34306/jinsb",
+        "description": "a random injection tool for sb and apps",
+        "language": "Assembly",
+        "stars": 1398,
+        "forks": 145,
+        "period_stars": 1398,
+        "period": "daily",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-30T14:23:02Z",
+        "rank": 4,
+        "summary": {
+          "one_liner": "iOS 27专用随机注入工具，为SpringBoard和App提供深度个性化魔改",
+          "what_it_does": "针对iOS 27系统提供底层注入功能，允许用户自定义状态栏、Dock栏、键盘及主屏幕布局，并支持向特定App注入去广告、无水印等插件，适合喜欢折腾系统的极客用户。",
+          "highlights": [
+            "系统级深度定制：支持主屏幕布局、状态栏网速显示、剪贴板历史等高级功能",
+            "应用插件注入：内置Facebook、YouTube等Lite版去广告及功能增强补丁",
+            "资源化管理：支持从文件App直接导入主题、字体和键盘背景图片"
+          ],
+          "tags": [
+            "iOS系统",
+            "越狱工具",
+            "插件注入",
+            "个性化定制"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:39:23.262431+00:00"
+        }
+      },
+      {
+        "full_name": "Accio-org/SkyCUA",
+        "url": "https://github.com/Accio-org/SkyCUA",
+        "description": "⚡ SkyCUA | Real-time computer use — act fast, think when needed.",
+        "language": "Python",
+        "stars": 1272,
+        "forks": 82,
+        "period_stars": 1272,
+        "period": "daily",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-30T15:14:54Z",
+        "rank": 5,
+        "summary": {
+          "one_liner": "实时计算机使用智能体框架，实现秒级响应的人机交互操作",
+          "what_it_does": "解决传统AI智能体操作电脑速度慢、延迟高的问题，通过实时推理让AI像人一样快速点击、输入和控制游戏/网页，适用于需要高并发、低延迟的桌面自动化与游戏测试场景。",
+          "highlights": [
+            "极速响应：比同类模型（Skydive）快3.65至8.7倍，支持实时游戏与操作",
+            "全平台覆盖：支持桌面、Web、移动端及游戏引擎的实时控制",
+            "开源完整生态：提供27B模型、训练数据及完整的推理与评估代码"
+          ],
+          "tags": [
+            "AI智能体",
+            "计算机视觉",
+            "桌面自动化",
+            "大模型"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:39:23.262431+00:00"
+        }
+      },
+      {
+        "full_name": "AffPapa/Kaban",
+        "url": "https://github.com/AffPapa/Kaban",
+        "description": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+        "language": "Swift",
+        "stars": 1267,
+        "forks": 10,
+        "period_stars": 1267,
+        "period": "daily",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-30T10:28:40Z",
+        "rank": 6,
+        "summary": {
+          "one_liner": "Mac系统下的多配置文件浏览器及包含文档、笔记的工作台",
+          "what_it_does": "Kaban是基于WebKit引擎的Mac浏览器，其核心特色是每个窗口即为一个独立配置文件，拥有独立的Cookie、代理和登录状态，方便多账号并行使用。它集成了文档编辑、电子表格、邮件阅读和笔记功能，旨在为Mac用户提供一体化的浏览与工作空间。",
+          "highlights": [
+            "每个窗口对应独立的代理和Cookie配置",
+            "内置支持Word/Excel格式文档及邮件管理",
+            "基于Safari的WebKit引擎，深度适配Mac系统"
+          ],
+          "tags": [
+            "Mac应用",
+            "浏览器",
+            "办公套件",
+            "多账号管理"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-01T07:08:01.736683+00:00"
+        }
+      },
+      {
+        "full_name": "xraymemory/shrooms.md",
+        "url": "https://github.com/xraymemory/shrooms.md",
+        "description": "LOG IN, TURN ON, FREAK OUT",
+        "language": "Unknown",
+        "stars": 1169,
+        "forks": 45,
+        "period_stars": 1169,
+        "period": "daily",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-30T15:46:02Z",
+        "rank": 7,
+        "summary": {
+          "one_liner": "通过随机文本重组刺激AI代理创造力的恶搞插件",
+          "what_it_does": "这是一种幽默的提示词技巧文件，旨在解决AI代理在长对话中陷入循环或输出僵化的问题。它通过向模型注入看似无厘头但结构化的随机词汇（如“乌帕尼沙德”、“洗碗机说明书”等），打破AI的思维定势，激发其产生更具创意和非线性的回答。",
+          "highlights": [
+            "以娱乐的方式解决AI上下文疲劳和逻辑死循环",
+            "提供不同“剂量”的随机词表以调节发散程度",
+            "无需编程，直接作为Markdown文件引入对话即可"
+          ],
+          "tags": [
+            "AI提示工程",
+            "创意激发",
+            "LLM插件",
+            "趣味工具"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-01T07:08:01.736683+00:00"
+        }
+      },
+      {
+        "full_name": "Momentumicompact/Lossless-Scaling-Desktop",
+        "url": "https://github.com/Momentumicompact/Lossless-Scaling-Desktop",
+        "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+        "language": "HTML",
+        "stars": 1150,
+        "forks": 0,
+        "period_stars": 1150,
+        "period": "daily",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2027-01-01T22:44:30Z",
+        "rank": 8,
+        "summary": {
+          "one_liner": "无损放大桌面应用，跨平台支持图像与视频分辨率无损调整",
+          "what_it_does": "提供桌面端工具，让用户在不损失画质的前提下将低分辨率图片或视频放大至高分辨率，支持多种格式与算法，适合设计师、视频创作者及需要提升屏幕显示效果的用户。",
+          "highlights": [
+            "无损缩放技术：支持多种算法，在改变分辨率时保持画面清晰度",
+            "跨平台格式支持：兼容多种图像和视频格式，满足多场景需求",
+            "桌面端直接运行：提供Windows安装包，无需复杂配置即可使用"
+          ],
+          "tags": [
+            "图像处理",
+            "视频处理",
+            "桌面工具",
+            "无损放大"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:39:23.262431+00:00"
+        }
+      },
+      {
+        "full_name": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "stars": 365189,
+        "forks": 30868,
+        "period_stars": 1051,
+        "period": "daily",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 9,
+        "summary": {
+          "one_liner": "资深工程师编写的可复用 AI 编程代理实战工作流与技能包",
+          "what_it_does": "作者将其日常真实工程开发中使用的 AI 代理技巧整理为轻量、可组合的代码文件，支持 Claude、Codex 和 Copilot 等多种主流工具。它旨在让 AI 辅助编程脱离低质感的盲目生成，帮助开发者建立严谨、可控且具备工程深度的自动化工作流。",
+          "highlights": [
+            "基于多年实战经验的工程级提示词",
+            "轻量且易修改，兼容各类主流 AI 工具",
+            "支持通过插件市场一键安装和自动更新"
+          ],
+          "tags": [
+            "AI编程",
+            "工程实践",
+            "代理工作流"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-30T06:43:54.274049+00:00"
+        }
+      },
+      {
+        "full_name": "achimala/superdream",
+        "url": "https://github.com/achimala/superdream",
+        "description": "An iOS emulator that gives classic games modern graphics.",
+        "language": "Swift",
+        "stars": 983,
+        "forks": 245,
+        "period_stars": 983,
+        "period": "daily",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2027-01-01T05:02:37Z",
+        "rank": 10,
+        "summary": {
+          "one_liner": "iOS端经典游戏模拟器，为老游戏提供现代3D图形与触控菜单",
+          "what_it_does": "让经典GBA游戏（如宝可梦绿宝石）在iPhone上以现代3D画面和触控菜单运行，无需越狱即可通过免费账户安装，适合怀旧玩家和希望在移动端体验重制级画面的用户。",
+          "highlights": [
+            "现代图形升级：在原版ROM基础上渲染3D世界与动画战斗场景",
+            "低门槛安装：无需越狱，支持Windows/Mac通过USB连接安装IPA",
+            "本地运行隐私：ROM与存档保存在设备本地，不依赖云端"
+          ],
+          "tags": [
+            "游戏模拟器",
+            "iOS应用",
+            "宝可梦",
+            "图形渲染"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:39:23.262431+00:00"
+        }
+      },
+      {
+        "full_name": "firecrawl/firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl",
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "language": "TypeScript",
+        "stars": 228607,
+        "forks": 11932,
+        "period_stars": 909,
+        "period": "daily",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 11,
+        "summary": {
+          "one_liner": "为AI智能体提供网页抓取与多源数据接入的基础设施",
+          "what_it_does": "它将复杂的网页（包括动态渲染页面）转化为干净的Markdown，让AI能直接阅读和理解。它还连接了名为Alexandria的数据源，提供公司文件、司法记录等结构化数据，一站式解决AI获取实时外部信息的难题。",
+          "highlights": [
+            "支持本地、云端及自托管三种部署模式",
+            "能处理JavaScript重度页面和动态应用",
+            "集成Alexandria获取权威源数据"
+          ],
+          "tags": [
+            "RAG基础设施",
+            "网页抓取",
+            "数据集成"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-31T06:40:54.482633+00:00"
+        }
+      },
+      {
+        "full_name": "soxoj/maigret",
+        "url": "https://github.com/soxoj/maigret",
+        "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+        "language": "Python",
+        "stars": 43938,
+        "forks": 3639,
+        "period_stars": 684,
+        "period": "daily",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 12,
+        "summary": {
+          "one_liner": "基于用户名的全网账号及信息聚合搜索引擎。",
+          "what_it_does": "解决调查目标数字足迹需手动查询的痛点。通过单一无知名用户名的查询，自动检索3万个网站的账号注册情况及页面上可见的个人信息。适合开源情报（OSINT）分析师使用。",
+          "highlights": [
+            "支持30000个网站的账号聚合",
+            "基于网页抓取，无需API Key",
+            "提供AI分析用户画像辅助"
+          ],
+          "tags": [
+            "OSINT",
+            "信息搜索",
+            "安全审计"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-01T07:08:13.519596+00:00"
+        }
+      },
+      {
+        "full_name": "KeygraphHQ/shannon",
+        "url": "https://github.com/KeygraphHQ/shannon",
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "language": "TypeScript",
+        "stars": 56565,
+        "forks": 6660,
+        "period_stars": 444,
+        "period": "daily",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 13,
+        "summary": {
+          "one_liner": "基于AI的自动安全渗透测试工具，验证真实漏洞。",
+          "what_it_does": "解决安全团队人工审计代码成本高的痛点。通过分析源码并执行真实的攻击载荷（Exploit）来证明漏洞存在，确保修复有效。适合开发者和安全工程师集成到CI/CD流程。",
+          "highlights": [
+            "执行真实漏洞利用验证，非静态分析",
+            "支持Web应用及API的安全检测",
+            "提供CLI本地运行及云集成"
+          ],
+          "tags": [
+            "应用安全",
+            "漏洞扫描",
+            "DevSecOps"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-01T07:08:13.519596+00:00"
+        }
+      },
+      {
+        "full_name": "DavidHDev/react-bits",
+        "url": "https://github.com/DavidHDev/react-bits",
+        "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+        "language": "JavaScript",
+        "stars": 56922,
+        "forks": 2968,
+        "period_stars": 397,
+        "period": "daily",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 14,
+        "summary": {
+          "one_liner": "最大的开源 React 动画组件库，专为打造令人难忘的前端体验而设计。",
+          "what_it_does": "提供 220+ 可定制的动画组件、背景及微交互，支持 CSS 和 Tailwind 双风格，内置实时演示与参数调节面板。适合希望快速提升网站视觉吸引力且不愿从头开发复杂动效的前端开发者。",
+          "highlights": [
+            "提供超过 220 个开箱即用的动画组件",
+            "每个组件支持 JavaScript/TypeScript 及 CSS/Tailwind 四种组合",
+            "提供 MCP 服务端点，支持 AI 代理直接查找与安装组件"
+          ],
+          "tags": [
+            "React",
+            "UI 组件",
+            "动效",
+            "开源"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:39:35.134862+00:00"
+        }
+      },
+      {
+        "full_name": "OpenBMB/MiniCPM-o",
+        "url": "https://github.com/OpenBMB/MiniCPM-o",
+        "description": "See, listen, and speak while thinking and acting.",
+        "language": "Python",
+        "stars": 28443,
+        "forks": 2235,
+        "period_stars": 362,
+        "period": "daily",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 15,
+        "summary": {
+          "one_liner": "全双工多模态AI智能体模型，支持边思考边交互。",
+          "what_it_does": "解决AI在语音和视频交互中需要停顿的痛点。核心是能同时处理视频、音频、语言和工具调用，允许用户随时打断并实时调整。适合需要高响应多模态智能体的开发者。",
+          "highlights": [
+            "全球首个原生全双工多模态智能体",
+            "采用35B-A3B MoE高效架构",
+            "支持TDM时分复用实时交互"
+          ],
+          "tags": [
+            "多模态AI",
+            "大语言模型",
+            "边缘计算"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-01T07:08:13.519596+00:00"
+        }
+      },
+      {
+        "full_name": "hatchet-dev/hatchet",
+        "url": "https://github.com/hatchet-dev/hatchet",
+        "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "language": "Go",
+        "stars": 9222,
+        "forks": 626,
+        "period_stars": 309,
+        "period": "daily",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 16,
+        "summary": {
+          "one_liner": "针对分布式任务、AI智能体及可靠工作流的编排引擎。",
+          "what_it_does": "解决长运行任务和AI Agent缺乏可靠执行环境的痛点。提供高可靠的队列、重试、监控及基于Postgres的持久化层。适合需要构建大规模、可扩展后台处理系统的Go、Python等开发者。",
+          "highlights": [
+            "支持多语言任务（Go/Python/TS）",
+            "提供水平可扩展的持久化层",
+            "内置监控、告警及日志功能"
+          ],
+          "tags": [
+            "任务队列",
+            "工作流编排",
+            "后端基础设施"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-01T07:08:13.519596+00:00"
+        }
+      },
+      {
+        "full_name": "unslothai/unsloth",
+        "url": "https://github.com/unslothai/unsloth",
+        "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "stars": 86691,
+        "forks": 8139,
+        "period_stars": 200,
+        "period": "daily",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 17,
+        "summary": {
+          "one_liner": "本地运行与微调大语言模型及扩散模型的全能桌面应用。",
+          "what_it_does": "跨 Windows、macOS 和 Linux 平台，支持 Nvidia、AMD、Intel 显卡及 CPU，内置快速安装与 Docker 集成。帮助用户在本地高效运行和微调 Qwen、DeepSeek 等最新开源模型，无需依赖云端算力。",
+          "highlights": [
+            "支持 LLM 与扩散模型微调，适配 GGUF、MLX、NVFP4 等格式",
+            "提供图形化桌面应用，多系统一键安装并内置 Docker 镜像",
+            "全面兼容 Nvidia、AMD、Intel 显卡及 CPU，支持多卡配置"
+          ],
+          "tags": [
+            "大语言模型",
+            "本地微调",
+            "推理加速",
+            "桌面应用"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:39:35.134862+00:00"
+        }
+      },
+      {
+        "full_name": "huggingface/speech-to-speech",
+        "url": "https://github.com/huggingface/speech-to-speech",
+        "description": "Build voice agents with open-source models",
+        "language": "Python",
+        "stars": 14881,
+        "forks": 1820,
+        "period_stars": 195,
+        "period": "daily",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 18,
+        "summary": {
+          "one_liner": "完全本地运行、基于开源模型的超低延迟语音代理开发框架。",
+          "what_it_does": "整合 Silero VAD、Parakeet 等开源组件，构建语音对话闭环，支持 WebSocket 和 WebRTC 协议。开发者无需云端服务即可在本地机器部署语音交互机器人，极大提升数据隐私安全性。",
+          "highlights": [
+            "单命令启动本地语音对话，完全脱机运行无需云端 API",
+            "兼容 OpenAI Realtime 协议，方便替换现有云端语音后端",
+            "流水线各环节可自由替换，默认已集成最新开源 TTS 模型"
+          ],
+          "tags": [
+            "语音识别",
+            "本地部署",
+            "开源模型",
+            "AI 代理"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:39:35.134862+00:00"
+        }
+      },
+      {
+        "full_name": "NVIDIA/SkillEvaluator",
+        "url": "https://github.com/NVIDIA/SkillEvaluator",
+        "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+        "language": "Python",
+        "stars": 6041,
+        "forks": 531,
+        "period_stars": 177,
+        "period": "daily",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 19,
+        "summary": {
+          "one_liner": "AI 代理技能与插件的质量、安全及性能综合评估工具框架。",
+          "what_it_does": "提供多级测试流水线，用于检测智能体技能包中的安全漏洞、语义重叠与兼容性缺陷。通过提供 CI 模板和静态规则扫描，帮助开发者在合并前保障 AI 插件的可靠性与一致性。",
+          "highlights": [
+            "内置 500+ 静态规则，无需 LLM API 即可完成基础质量检测",
+            "支持生成合成数据集并度量技能对 Agent 实际任务的影响",
+            "提供可复用的 CI 模板，轻松集成到任意代码库"
+          ],
+          "tags": [
+            "AI 代理",
+            "安全扫描",
+            "代码质量",
+            "测试评估"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:39:35.134862+00:00"
+        }
+      },
+      {
+        "full_name": "LadybirdBrowser/ladybird",
+        "url": "https://github.com/LadybirdBrowser/ladybird",
+        "description": "Truly independent web browser",
+        "language": "Rust",
+        "stars": 73705,
+        "forks": 3566,
+        "period_stars": 161,
+        "period": "daily",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 20,
+        "summary": {
+          "one_liner": "使用 Rust 构建的真正独立、基于现代 Web 标准的开源浏览器。",
+          "what_it_does": "采用多进程沙盒架构，分离渲染、网络与图像解码以提升抗恶意内容能力。作为 SerenityOS 项目的一部分，致力于打造完全不受制于现有浏览器商业垄断的现代独立浏览体验。",
+          "highlights": [
+            "底层引擎完全自主开发，基于现代 Web 标准构建",
+            "采用多进程沙盒架构，核心组件由独立进程运行以隔离风险",
+            "支持 Linux、macOS 及 Windows 多平台运行与编译"
+          ],
+          "tags": [
+            "Web 浏览器",
+            "Rust",
+            "开源",
+            "沙盒架构"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:39:35.134862+00:00"
+        }
+      },
+      {
+        "full_name": "google/osv-scanner",
+        "url": "https://github.com/google/osv-scanner",
+        "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+        "language": "Go",
+        "stars": 12733,
+        "forks": 983,
+        "period_stars": 144,
+        "period": "daily",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 21,
+        "summary": {
+          "one_liner": "基于 OSV.dev 数据库的开源依赖漏洞扫描工具",
+          "what_it_does": "解决开发人员在项目依赖中识别安全漏洞的痛点。它支持 Go、Python、Java 等主流语言及 npm、Maven 等包管理器，并能扫描 Linux 系统和容器镜像。适合需要在 CI/CD 流程中集成安全审计的开发者与安全团队。",
+          "highlights": [
+            "支持多种语言和包管理器",
+            "基于权威的 OSV.dev 漏洞数据库",
+            "提供具体的修复建议"
+          ],
+          "tags": [
+            "安全扫描",
+            "依赖管理",
+            "DevSecOps"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:39:45.187781+00:00"
+        }
+      },
+      {
+        "full_name": "t8y2/motty",
+        "url": "https://github.com/t8y2/motty",
+        "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+        "language": "Go",
+        "stars": 7083,
+        "forks": 642,
+        "period_stars": 124,
+        "period": "daily",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 22,
+        "summary": {
+          "one_liner": "集 SSH、SFTP、远程桌面及 AI 助手于一体的原生桌面客户端",
+          "what_it_does": "整合终端、文件传输、端口转发及 AI 辅助功能，消除运维人员在多个应用间切换的麻烦。通过 Docker 运行时无需安装即可在浏览器使用，支持 VNC/RDP 连接及本地 AI 模型，适合需要高效管理服务器且追求隐私的运维人员。",
+          "highlights": [
+            "原生窗口集成多种协议",
+            "内置 AI 助手与 MCP 支持",
+            "AES-256-GCM 加密凭证存储"
+          ],
+          "tags": [
+            "SSH客户端",
+            "远程运维",
+            "桌面应用"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:39:45.187781+00:00"
+        }
+      },
+      {
+        "full_name": "AlexsJones/llmfit",
+        "url": "https://github.com/AlexsJones/llmfit",
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "language": "Rust",
+        "stars": 42575,
+        "forks": 2816,
+        "period_stars": 45,
+        "period": "daily",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 23,
+        "summary": {
+          "one_liner": "检测硬件配置以推荐可运行的大语言模型工具",
+          "what_it_does": "解决用户在本地部署或推理大模型前不确定硬件是否匹配的问题。它自动检测 CPU、内存及 GPU 配置，推荐支持不同量化方式的模型，并支持 Kubernetes 集群模式规划模型服务，适合 AI 工程师与硬件规划者。",
+          "highlights": [
+            "自动识别 NVIDIA/AMD/Intel/Apple 硬件",
+            "支持集群模式下的模型调度",
+            "提供实际测速与社区基准数据"
+          ],
+          "tags": [
+            "大模型部署",
+            "硬件兼容性",
+            "集群管理"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:39:45.187781+00:00"
+        }
+      }
+    ],
+    "weekly": [
+      {
+        "full_name": "BitterSecurity/Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "stars": 34483,
+        "forks": 6102,
+        "period_stars": 9949,
+        "period": "weekly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 1,
+        "summary": {
+          "one_liner": "开源自主红队智能体，用于自动化渗透测试与模拟网络攻击。",
+          "what_it_does": "该工具旨在替代传统人工红队测试，通过自主智能体自动化执行侦察、漏洞利用及报告生成。它采用模块化架构，支持命令行及桌面端使用，适合安全团队进行大规模自动化防御评估或红蓝对抗演练。",
+          "highlights": [
+            "完全自主的渗透测试与攻击模拟能力",
+            "支持 Docker Compose 快速部署与离线运行",
+            "正逐步从 Python 架构向 Rust 进行性能迁移"
+          ],
+          "tags": [
+            "网络安全",
+            "红队工具",
+            "AI 智能体"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-29T07:19:39.550455+00:00"
+        }
+      },
+      {
+        "full_name": "0x0funky/agent-sprite-forge",
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+        "language": "Python",
+        "stars": 16830,
+        "forks": 1360,
+        "period_stars": 9273,
+        "period": "weekly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 2,
+        "summary": {
+          "one_liner": "利用 AI 生成 2D 游戏素材、动画及可玩网页游戏的工具",
+          "what_it_does": "通过简单的自然语言交互生成像素角色、精灵表及完整游戏，支持多种视觉风格与角色动画。可直接导出到 Godot、Unity 等引擎，大幅降低独立游戏开发中美术资源的制作门槛，适合独立开发者与游戏创意者。",
+          "highlights": [
+            "支持多种 AI 助手平台",
+            "八种风格的游戏素材生成",
+            "支持导出至主流游戏引擎"
+          ],
+          "tags": [
+            "游戏开发",
+            "AI生成素材",
+            "2D动画"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:39:45.187781+00:00"
+        }
+      },
+      {
+        "full_name": "Panniantong/Agent-Reach",
+        "url": "https://github.com/Panniantong/Agent-Reach",
+        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "language": "Python",
+        "stars": 132329,
+        "forks": 11882,
+        "period_stars": 8655,
+        "period": "weekly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 3,
+        "summary": {
+          "one_liner": "为AI智能体提供读取主流社交平台与视频网站内容的本地CLI工具",
+          "what_it_does": "该工具解决AI智能体难以获取登录内容、视频字幕及中文社区信息的痛点。它支持无API费用地提取Twitter、Reddit、Bilibili、小红书等平台内容，并支持一键集成到主流AI开发工具中。适合需要增强AI联网获取能力的开发者及高级用户。",
+          "highlights": [
+            "零API费用，本地化部署",
+            "深度支持B站、小红书等中文平台",
+            "支持YouTube与播客字幕提取"
+          ],
+          "tags": [
+            "AI基础设施",
+            "爬虫工具",
+            "智能体扩展"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T06:51:45.418704+00:00"
+        }
+      },
+      {
+        "full_name": "Thysrael/Horizon",
+        "url": "https://github.com/Thysrael/Horizon",
+        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "language": "Python",
+        "stars": 25344,
+        "forks": 3244,
+        "period_stars": 7767,
+        "period": "weekly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 4,
+        "summary": {
+          "one_liner": "个人AI新闻雷达，自动聚合过滤并生成简报。",
+          "what_it_does": "解决信息过载和新闻分散的痛点。自动爬取、去重并根据设定的用户偏好（Profile）生成带有背景分析和社区讨论的每日双语简报。适合追求高效获取信息的个人知识工作者。",
+          "highlights": [
+            "支持高度自定义的新闻处理规则",
+            "多语言每日简报生成（中英）",
+            "支持邮件、飞书、微信等多端推送"
+          ],
+          "tags": [
+            "信息聚合",
+            "效率工具",
+            "AI应用"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-01T07:08:13.519596+00:00"
+        }
+      },
+      {
+        "full_name": "kalil0321/reverse-api-engineer",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "language": "Python",
+        "stars": 18579,
+        "forks": 1704,
+        "period_stars": 7012,
+        "period": "weekly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 5,
+        "summary": {
+          "one_liner": "将无官方API的网站逆向解析为类型化API客户端",
+          "what_it_does": "用户只需指定目标网站，工具会自动分析其底层网络请求，生成类型安全的API客户端代码并验证可用性。它支持在本地运行，默认隐藏敏感凭证，让开发者无需官方支持即可自动化访问封闭网站的数据。",
+          "highlights": [
+            "自动生成类型安全的API客户端",
+            "兼容Claude Code、Codex等主流代理",
+            "内置凭证隐藏机制保护隐私"
+          ],
+          "tags": [
+            "逆向工程",
+            "网络爬虫",
+            "API自动化"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-31T06:40:54.482633+00:00"
+        }
+      },
+      {
+        "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "language": "Python",
+        "stars": 178113,
+        "forks": 18385,
+        "period_stars": 6816,
+        "period": "weekly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 6,
+        "summary": {
+          "one_liner": "AI驱动的设计智能工具，为多平台生成专业UI/UX方案",
+          "what_it_does": "解决开发者缺乏专业设计能力、跨平台UI风格不统一的痛点。通过AI推理引擎分析项目需求，秒级生成定制化设计系统（包含配色、排版、交互模式）。适合独立开发者、初创团队及需要快速产出高保真界面的工程人员。",
+          "highlights": [
+            "AI智能设计系统生成器",
+            "跨框架与平台适配",
+            "多语言文档支持",
+            "秒级输出完整设计令牌"
+          ],
+          "tags": [
+            "UI/UX设计",
+            "AI辅助开发",
+            "设计系统",
+            "前端开发"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-30T06:44:13.858286+00:00"
+        }
+      },
+      {
+        "full_name": "zhinea/tinydroid",
+        "url": "https://github.com/zhinea/tinydroid",
+        "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+        "language": "Rust",
+        "stars": 5663,
+        "forks": 578,
+        "period_stars": 5663,
+        "period": "weekly",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-28T04:20:34Z",
+        "rank": 7,
+        "summary": {
+          "one_liner": "极简 Android 兼容性层，仅需几 MB 内存即可在 PC 上运行 Android 应用。",
+          "what_it_does": "不同于传统的安卓模拟器，Tinydroid 是一种类似 Wine 的兼容性技术，无需启动虚拟内核即可在 Windows、Linux 或浏览器中直接运行 Android 应用。它极大降低了运行安卓环境的硬件开销，非常适合在资源受限的设备上测试应用或进行轻量级运行。",
+          "highlights": [
+            "极低资源占用，单应用运行仅需约 6MB 内存",
+            "无需虚拟机或完整内核，采用轻量级兼容性技术",
+            "跨平台支持 Windows、Linux 及 Web 环境"
+          ],
+          "tags": [
+            "安卓运行",
+            "兼容性层",
+            "轻量级工具"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-29T07:19:39.550455+00:00"
+        }
+      },
+      {
+        "full_name": "DeadInternetStudios/wet-pixels",
+        "url": "https://github.com/DeadInternetStudios/wet-pixels",
+        "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+        "language": "Python",
+        "stars": 5505,
+        "forks": 279,
+        "period_stars": 5505,
+        "period": "weekly",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-30T17:21:59Z",
+        "rank": 8,
+        "summary": {
+          "one_liner": "为像素游戏提供实时3D光照与天气的AI技能工具包",
+          "what_it_does": "解决像素游戏中光照僵硬、阴影静态及动画抖动等痛点。它允许开发者在Godot等引擎中实现真实的3D动态光照、天气效果和昼夜更替，同时保持像素艺术的风格一致性。适合追求高品质视觉表现的2D像素游戏开发者。",
+          "highlights": [
+            "支持实时3D光照与天气系统",
+            "专为Godot引擎优化并兼容其他引擎",
+            "通过AI Agent指令直接生成场景效果"
+          ],
+          "tags": [
+            "游戏开发",
+            "像素艺术",
+            "光照系统",
+            "AI集成"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-31T06:40:46.043209+00:00"
+        }
+      },
+      {
+        "full_name": "everettjf/PocketNT",
+        "url": "https://github.com/everettjf/PocketNT",
+        "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+        "language": "C++",
+        "stars": 5460,
+        "forks": 410,
+        "period_stars": 5460,
+        "period": "weekly",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-26T01:02:34Z",
+        "rank": 9,
+        "summary": {
+          "one_liner": "在Android上免虚拟机直接运行Windows程序的NT内核",
+          "what_it_does": "PocketNT是一个用户态NT内核，允许在安卓设备上通过原生ARM64直接运行未修改的Windows程序，并支持通过Windows自带的Prism转译器运行x64架构程序。适合希望在手机上直接体验PC应用的极客用户。",
+          "highlights": [
+            "免虚拟机原生运行Windows",
+            "支持x64及32位程序转译",
+            "加载未修改的Windows系统DLL"
+          ],
+          "tags": [
+            "安卓跨平台",
+            "系统内核",
+            "模拟器替代"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T06:51:45.418704+00:00"
+        }
+      },
+      {
+        "full_name": "opendatalab/MinerU",
+        "url": "https://github.com/opendatalab/MinerU",
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "language": "Python",
+        "stars": 91086,
+        "forks": 7313,
+        "period_stars": 5320,
+        "period": "weekly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 10,
+        "summary": {
+          "one_liner": "将复杂PDF、Office文档和扫描件精准转换为AI可用的Markdown或JSON格式。",
+          "what_it_does": "解决非结构化文档难以被大模型直接读取的痛点，支持提取文本、表格、公式和图表，并保留原文页码引用。适合构建智能体工作流或进行大规模文档分析的研发人员与AI工程师。",
+          "highlights": [
+            "自动矫正扫描倾斜和透视畸变",
+            "高精度解析复杂版面与数学公式",
+            "提供轻量级模型，CPU和GPU均可运行"
+          ],
+          "tags": [
+            "文档解析",
+            "OCR",
+            "AI数据准备"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-27T05:56:31.367916+00:00"
+        }
+      },
+      {
+        "full_name": "NarYuki/Droidmony",
+        "url": "https://github.com/NarYuki/Droidmony",
+        "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+        "language": "Kotlin",
+        "stars": 3702,
+        "forks": 345,
+        "period_stars": 3702,
+        "period": "weekly",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-28T08:05:24Z",
+        "rank": 11,
+        "summary": {
+          "one_liner": "在安卓手机上无虚拟化直接运行华为鸿蒙系统的实验性应用",
+          "what_it_does": "一款无需 Root 或虚拟机即可在 arm64 安卓手机上启动 HarmonyOS 的应用，其运行时直接接管内核功能，使系统程序能运行在真机 CPU 上。支持多容器隔离、GPU 渲染和安装非签名应用，适合极客和开发者测试跨系统兼容性。",
+          "highlights": [
+            "绕过虚拟机和 Root 限制运行鸿蒙",
+            "支持安装未签名的 Hap 应用",
+            "完整调用手机 GPU、传感器和音频接口"
+          ],
+          "tags": [
+            "移动端系统",
+            "跨系统兼容",
+            "实验项目"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-30T06:43:54.274049+00:00"
+        }
+      },
+      {
+        "full_name": "shinyobjectz/raea",
+        "url": "https://github.com/shinyobjectz/raea",
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "language": "TypeScript",
+        "stars": 10401,
+        "forks": 737,
+        "period_stars": 3557,
+        "period": "weekly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 12,
+        "summary": {
+          "one_liner": "本地GPU驱动的AI视频与图形渲染引擎，支持按语义剪辑。",
+          "what_it_does": "Raea是一个在用户本地GPU上运行的TypeScript渲染引擎，旨在让AI代理通过自然语言指令直接生成视频、动态图形或游戏。它通过“按词语剪辑”和画面注释等功能，大幅简化视频编辑流程，适合使用AI代理制作广告、短视频或需要批量生成多版本营销素材的创作者。",
+          "highlights": [
+            "本地渲染，无需云端，保护隐私且速度快",
+            "支持按对话内容自动匹配剪辑点，而非手动选时间码",
+            "单次渲染复用，支持批量生成不同规格的视频版本"
+          ],
+          "tags": [
+            "视频生成",
+            "本地渲染",
+            "AI代理工具"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-30T06:44:06.035856+00:00"
+        }
+      },
+      {
+        "full_name": "constantterm/gln",
+        "url": "https://github.com/constantterm/gln",
+        "description": "",
+        "language": "Lean",
+        "stars": 3163,
+        "forks": 663,
+        "period_stars": 3163,
+        "period": "weekly",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-29T06:10:22Z",
+        "rank": 13,
+        "summary": {
+          "one_liner": "基于 Lean 4 形式化证明系统探索高阶解析数论难题的科研库",
+          "what_it_does": "该仓库利用 Lean 证明助手，对朗兰格对偶、素数分布和黎曼猜想等经典数论命题进行数学形式化验证。它不仅包含严谨的定理推演，还涵盖了自守形式等前沿数学结构的计算探索，主要面向专业数学家和定理证明研究者。",
+          "highlights": [
+            "覆盖朗兰格与黎曼猜想等核心理论",
+            "提供严谨的机器可验证形式化证明",
+            "包含自守形式等实验性数学计算"
+          ],
+          "tags": [
+            "形式化验证",
+            "解析数论",
+            "科研工具"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-30T06:43:54.274049+00:00"
+        }
+      },
+      {
+        "full_name": "sergebulaev/linkedin-skills",
+        "url": "https://github.com/sergebulaev/linkedin-skills",
+        "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "language": "Python",
+        "stars": 10003,
+        "forks": 1249,
+        "period_stars": 3072,
+        "period": "weekly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 14,
+        "summary": {
+          "one_liner": "为Claude和Codex提供12项技能，自动生成自然且高效的LinkedIn营销内容。",
+          "what_it_does": "帮助用户在终端通过自然语言指令撰写LinkedIn帖子、评论和回复，并自动去除AI痕迹以匹配用户个人语调。发布前需人工审核，适合需要持续进行个人品牌维护或B2B营销的职场人士。",
+          "highlights": [
+            "自动模仿用户写作风格去AI味",
+            "包含从起草到发布节奏规划的完整流程",
+            "支持Claude Code、Codex及桌面端插件"
+          ],
+          "tags": [
+            "AI代理技能",
+            "社媒营销",
+            "内容自动化"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-27T05:56:31.367916+00:00"
+        }
+      },
+      {
+        "full_name": "anhao/ai-pose-gallery-zh",
+        "url": "https://github.com/anhao/ai-pose-gallery-zh",
+        "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+        "language": "TypeScript",
+        "stars": 14054,
+        "forks": 3509,
+        "period_stars": 2851,
+        "period": "weekly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 15,
+        "summary": {
+          "one_liner": "开源AI角色参考库，含万级姿势、服装与三视图素材",
+          "what_it_does": "将分散的日文姿势、服装和人像图库整合为统一中文工作台，解决AI绘图参考素材查找难、版权模糊的痛点。内置ComfyUI插件与AI合成功能，适合需要快速生成角色立绘、服装设计的创作者。",
+          "highlights": [
+            "收录7000+参考数据与1.4万高清本地图",
+            "支持ComfyUI插件与多语言界面",
+            "提供角色卡创作台与深度图资源"
+          ],
+          "tags": [
+            "AI绘画",
+            "参考图库",
+            "ComfyUI",
+            "角色设计"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-31T06:41:03.800263+00:00"
+        }
+      },
+      {
+        "full_name": "mino-minomushi/NatuPy",
+        "url": "https://github.com/mino-minomushi/NatuPy",
+        "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+        "language": "Python",
+        "stars": 2701,
+        "forks": 256,
+        "period_stars": 2701,
+        "period": "weekly",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-29T07:20:14Z",
+        "rank": 16,
+        "summary": {
+          "one_liner": "用于在3D角色中模拟真实胸部运动的轻量级Python物理库",
+          "what_it_does": "该库基于有限元分析原理，通过轻量级方程替代耗时的仿真计算，能在毫秒级内根据胸腔运动数据计算出胸部19个关键点的位置。它专为3D动画和游戏开发者设计，用于解决角色在动作中胸部摆动不自然的问题。",
+          "highlights": [
+            "计算极快，单帧耗时仅约1毫秒",
+            "纯Python实现，无需外部依赖",
+            "支持多种围度和穿着状态（如内衣、运动服等）"
+          ],
+          "tags": [
+            "3D动画",
+            "物理仿真",
+            "Python库",
+            "游戏开发"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-01T07:08:01.736683+00:00"
+        }
+      },
+      {
+        "full_name": "colombo-77/Trapman",
+        "url": "https://github.com/colombo-77/Trapman",
+        "description": "Endless honeypot maze for AI attack agents",
+        "language": "JavaScript",
+        "stars": 2659,
+        "forks": 371,
+        "period_stars": 2659,
+        "period": "weekly",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-28T20:59:58Z",
+        "rank": 17,
+        "summary": {
+          "one_liner": "用于消耗AI攻击代理时间与资源的蜜罐陷阱网络",
+          "what_it_does": "构建一个确定性的低交互蜜罐网络，模拟货运公司服务场景。它通过不断泄露虚假令牌和线索，诱导AI代理陷入无限循环，从而消耗其计算资源和Token，保护真实后端系统免受自动化攻击。适合安全研究员测试AI代理的鲁棒性。",
+          "highlights": [
+            "无外部连接依赖，仅需Node 20运行",
+            "通过无限线索诱导AI代理耗尽资源",
+            "支持本地局域网及Cloudflare部署"
+          ],
+          "tags": [
+            "网络安全",
+            "蜜罐技术",
+            "AI防御",
+            "Node.js"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-31T06:40:46.043209+00:00"
+        }
+      },
+      {
+        "full_name": "OpenBMB/VoxCPM",
+        "url": "https://github.com/OpenBMB/VoxCPM",
+        "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+        "language": "Python",
+        "stars": 47316,
+        "forks": 5339,
+        "period_stars": 2621,
+        "period": "weekly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 18,
+        "summary": {
+          "one_liner": "无需分词器的多语言语音合成与音色克隆模型",
+          "what_it_does": "VoxCPM2利用扩散自回归架构直接生成连续语音表示，支持30种语言及48kHz高保真输出。它允许用户用自然语言描述生成全新音色，或基于短片段进行带情绪控制的音色克隆，适合构建高拟真度的语音应用。",
+          "highlights": [
+            "免分词器设计，语音更自然流畅",
+            "支持自然语言描述生成全新音色",
+            "基于200万小时数据训练的2B参数模型"
+          ],
+          "tags": [
+            "语音合成",
+            "TTS模型",
+            "多语言处理"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-31T06:40:54.482633+00:00"
+        }
+      },
+      {
+        "full_name": "anomalyco/bleed",
+        "url": "https://github.com/anomalyco/bleed",
+        "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+        "language": "Unknown",
+        "stars": 2241,
+        "forks": 126,
+        "period_stars": 2241,
+        "period": "weekly",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-29T14:47:44Z",
+        "rank": 19,
+        "summary": {
+          "one_liner": "一款支持布局、修图、着色和代码的浏览器全能设计工具",
+          "what_it_does": "Bleed将界面布局、照片编辑、实时着色器（Shaders）和代码编写整合在同一个画布中，允许设计师、开发者和AI代理在同一文件中协同工作。它无需注册，文件完全存储在本地，适合需要高效切换设计、开发与视觉效果的创意人员。",
+          "highlights": [
+            "支持布局、修图、Shaders和代码在同一画布操作",
+            "完全免费，无需账号，文件本地存储",
+            "支持导入/导出PSD、SVG、React代码及多种格式"
+          ],
+          "tags": [
+            "设计工具",
+            "Web应用",
+            "图像编辑",
+            "代码生成"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-01T07:08:01.736683+00:00"
+        }
+      },
+      {
+        "full_name": "bytedance/deer-flow",
+        "url": "https://github.com/bytedance/deer-flow",
+        "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+        "language": "Python",
+        "stars": 88673,
+        "forks": 12713,
+        "period_stars": 1784,
+        "period": "weekly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 20,
+        "summary": {
+          "one_liner": "字节跳动开源的长任务自动化研究、编码与创作智能体框架",
+          "what_it_does": "DeerFlow是一个超级智能体框架，通过沙箱环境、记忆系统和可插拔技能，协调多个子智能体来完成从数分钟到数小时的高难度复杂任务。它适用于需要深度研究、大规模代码开发或多步骤内容生成的场景，能处理比单轮对话更复杂的业务需求。",
+          "highlights": [
+            "2.0版本全面重写，支持子智能体协同与消息网关",
+            "提供沙箱和持久化记忆以处理长周期任务",
+            "开源免费，配套提供桌面原型设计与调试工具"
+          ],
+          "tags": [
+            "AI Agent",
+            "智能体编排",
+            "自动化工作流",
+            "字节跳动"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-01T07:08:01.736683+00:00"
+        }
+      },
+      {
+        "full_name": "NVIDIA/warp",
+        "url": "https://github.com/NVIDIA/warp",
+        "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+        "language": "Python",
+        "stars": 9109,
+        "forks": 903,
+        "period_stars": 1550,
+        "period": "weekly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 21,
+        "summary": {
+          "one_liner": "NVIDIA 推出的 GPU 加速 Python 仿真与机器人计算框架",
+          "what_it_does": "将普通 Python 函数即时编译为高效的 CPU 或 GPU 内核，提供物理仿真、几何处理和机器人控制等丰富原语。其内核支持微分计算，可无缝集成到 PyTorch 等机器学习流水线中，适合需要大规模并行计算和可微仿真的研究人员及工程师。",
+          "highlights": [
+            "支持将 Python 代码即时编译为 GPU 内核",
+            "内置丰富的物理仿真与机器人原语",
+            "内核可微分，兼容主流机器学习框架"
+          ],
+          "tags": [
+            "GPU 加速",
+            "物理仿真",
+            "机器人技术",
+            "可微计算"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T06:51:55.858566+00:00"
+        }
+      },
+      {
+        "full_name": "Gamer92000/echo-dot-assist",
+        "url": "https://github.com/Gamer92000/echo-dot-assist",
+        "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+        "language": "C",
+        "stars": 4971,
+        "forks": 442,
+        "period_stars": 1356,
+        "period": "weekly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 22,
+        "summary": {
+          "one_liner": "将闲置 Echo 设备改造为本地 Home Assistant 语音卫星",
+          "what_it_does": "保留 Amazon Echo 优秀的麦克风阵列与本地唤醒引擎，用轻量级 C 守护进程替换云端 Alexa，实现语音指令在本地 Home Assistant 处理。支持多房间音乐播放，适合追求数据隐私、希望本地化智能语音控制的智能家居用户。",
+          "highlights": [
+            "完全本地化运行无云端依赖",
+            "复用 Echo 高质量麦克风阵列",
+            "支持多种 Echo 及 Show 型号"
+          ],
+          "tags": [
+            "智能家居",
+            "本地语音助手",
+            "Home Assistant"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:39:45.187781+00:00"
+        }
+      }
+    ],
+    "monthly": [
+      {
+        "full_name": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca",
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "language": "TypeScript",
+        "stars": 230347,
+        "forks": 15095,
+        "period_stars": 81861,
+        "period": "monthly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 1,
+        "summary": {
+          "one_liner": "允许用户在自己的IDE或远程机器上运行多个AI编码代理的开源平台",
+          "what_it_does": "它解决开发者希望在本地或远程环境中管理多个AI编码工具（如Claude Code、Codex）的痛点。核心功能包括通过Slack或手机发起任务、在聊天和终端间无缝切换、以及多代理协同编排。适合需要高效管理AI开发工作流的专业开发者和团队。",
+          "highlights": [
+            "支持自有订阅的AI编码代理",
+            "支持桌面、移动及远程运行时",
+            "可编排多个代理协同工作"
+          ],
+          "tags": [
+            "AI编码工具",
+            "开发者平台",
+            "多代理编排"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T06:52:04.645639+00:00"
+        }
+      },
+      {
+        "full_name": "ccch1mneyyy/dsh-Go",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+        "language": "Dart",
+        "stars": 89117,
+        "forks": 3643,
+        "period_stars": 54919,
+        "period": "monthly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 2,
+        "summary": {
+          "one_liner": "全平台AI编程Agent统一客户端，支持手机遥控电脑与多智能体协作。",
+          "what_it_does": "这是一个基于Dart开发的社区客户端，旨在将DeepSeek、Claude Code、Codex等主流AI编程代理装进手机口袋。它解决了用户在移动端无法便捷管理多台电脑和多种AI工具痛点，支持通过SSH连接远程机器，并内置“Agent Hive”功能让多个AI平等协作完成任务，附带Live2D虚拟伴侣增加交互趣味性。",
+          "highlights": [
+            "支持Android/iOS/Linux等全平台运行",
+            "单一API密钥跨多个AI代理共享",
+            "多智能体平等协作的蜂巢模式",
+            "内置Live2D虚拟伴侣与趣味功能"
+          ],
+          "tags": [
+            "AI客户端",
+            "多平台应用",
+            "智能体协作",
+            "移动办公"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:39:59.799265+00:00"
+        }
+      },
+      {
+        "full_name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "language": "Python",
+        "stars": 48869,
+        "forks": 7927,
+        "period_stars": 48869,
+        "period": "monthly",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-15T00:03:35Z",
+        "rank": 3,
+        "summary": {
+          "one_liner": "开源语音屏幕Agent，边说边操作，兼容任意LLM模型",
+          "what_it_does": "解决传统电脑操作依赖文字输入效率低的问题。通过语音指令和屏幕流实时理解用户意图，在用户说话的同时开始执行点击等动作。适合追求极致效率的Mac/Win/Linux用户及需要本地化模型隐私保护的开发者。",
+          "highlights": [
+            "语音边说边执行",
+            "屏幕流实时理解",
+            "兼容OpenAI/Anthropic/本地模型",
+            "快慢模型分离决策"
+          ],
+          "tags": [
+            "AI Agent",
+            "语音交互",
+            "屏幕自动化",
+            "跨平台"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-30T06:44:13.858286+00:00"
+        }
+      },
+      {
+        "full_name": "anomalyco/blood",
+        "url": "https://github.com/anomalyco/blood",
+        "description": "A stupidly fast language for building anything.",
+        "language": "C",
+        "stars": 36409,
+        "forks": 1917,
+        "period_stars": 36409,
+        "period": "monthly",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-12T01:26:58Z",
+        "rank": 4,
+        "summary": {
+          "one_liner": "极速通用编程语言，编译至原生与WASM，强调内存安全与增量检查。",
+          "what_it_does": "Blood是一个处于预Alpha阶段的通用编程语言，主打“快”和“安全”。它通过编译期所有权检查实现内存安全，无需垃圾回收，并采用结构化并发模型。其核心优势在于极快的增量编译速度（修改一行代码仅需0.2秒）和内置的丰富标准库，适合追求高性能且注重开发效率的系统级应用开发。",
+          "highlights": [
+            "编译期内存安全检查，无GC",
+            "极速增量编译与测试",
+            "内置原生UI、SQL等标准库",
+            "生成的WebAssembly体积更小"
+          ],
+          "tags": [
+            "编程语言",
+            "系统编程",
+            "高性能",
+            "内存安全"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:39:59.799265+00:00"
+        }
+      },
+      {
+        "full_name": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "",
+        "language": "Rust",
+        "stars": 34877,
+        "forks": 2937,
+        "period_stars": 34877,
+        "period": "monthly",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-17T15:10:54Z",
+        "rank": 5,
+        "summary": {
+          "one_liner": "类Rust依赖类型语言，实现程序全链路形式化验证与极速编译。",
+          "what_it_does": "Rattle是Anthropic推出的研究型语言，旨在通过依赖类型实现从头到执行字节码的全程正确性验证。它解决了在LLM大量生成代码时代，软件安全与正确性的验证难题，同时保持接近Rust的表达力且编译速度更快（比Rust快10倍），适合对安全性有极高要求的操作系统内核或分布式系统开发。",
+          "highlights": [
+            "端到端形式化正确性验证",
+            "默认包含内存安全检查",
+            "编译速度比Rust快10倍",
+            "自托管O3后端性能强劲"
+          ],
+          "tags": [
+            "形式化验证",
+            "编程语言",
+            "系统安全",
+            "学术研究"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:39:59.799265+00:00"
+        }
+      },
+      {
+        "full_name": "BaaRai/ARTEX",
+        "url": "https://github.com/BaaRai/ARTEX",
+        "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
+        "language": "Go",
+        "stars": 62055,
+        "forks": 22425,
+        "period_stars": 34058,
+        "period": "monthly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 6,
+        "summary": {
+          "one_liner": "自托管的AI驱动自主渗透测试系统，提供证据支持的漏洞发现与审计。",
+          "what_it_does": "它利用多智能体规划与执行真实安全工具，模拟攻击者探索目标并记录完整证据链。每个发现都绑定具体的网络流量和资产信息，并具备严格的人工审批与预算控制机制。适合安全团队部署私有的、可审计且模型无关的自动化攻防演练环境。",
+          "highlights": [
+            "双图结构记录资产状态与测试进度",
+            "发现结果强制绑定真实请求与响应证据",
+            "内置人工审批与Token预算控制",
+            "支持自托管且兼容多种大语言模型"
+          ],
+          "tags": [
+            "渗透测试",
+            "多智能体",
+            "网络安全",
+            "自动化红队"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-01T07:08:21.788693+00:00"
+        }
+      },
+      {
+        "full_name": "the-shop/mitnc",
+        "url": "https://github.com/the-shop/mitnc",
+        "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+        "language": "Unknown",
+        "stars": 26821,
+        "forks": 786,
+        "period_stars": 26821,
+        "period": "monthly",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-19T13:24:49Z",
+        "rank": 7,
+        "summary": {
+          "one_liner": "专为AI数据抓取行为定制的开源许可协议",
+          "what_it_does": "一种变体MIT开源协议，明确禁止特定AI公司在训练后实施不对称的研究限制或VIP门槛。适合希望保护公共研究成果免受AI模型垄断影响的开源项目与研究机构使用。",
+          "highlights": [
+            "基于行为特征排除特定AI方",
+            "保留所有公共数据采矿权利",
+            "支持自由商用与二次分发"
+          ],
+          "tags": [
+            "开源协议",
+            "法律文档",
+            "AI数据保护"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-27T05:56:37.973443+00:00"
+        }
+      },
+      {
+        "full_name": "BitterSecurity/Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "stars": 34483,
+        "forks": 6102,
+        "period_stars": 26819,
+        "period": "monthly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 8,
+        "summary": {
+          "one_liner": "开源自主红队智能体，用于自动化渗透测试与模拟网络攻击。",
+          "what_it_does": "该工具旨在替代传统人工红队测试，通过自主智能体自动化执行侦察、漏洞利用及报告生成。它采用模块化架构，支持命令行及桌面端使用，适合安全团队进行大规模自动化防御评估或红蓝对抗演练。",
+          "highlights": [
+            "完全自主的渗透测试与攻击模拟能力",
+            "支持 Docker Compose 快速部署与离线运行",
+            "正逐步从 Python 架构向 Rust 进行性能迁移"
+          ],
+          "tags": [
+            "网络安全",
+            "红队工具",
+            "AI 智能体"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-29T07:19:39.550455+00:00"
+        }
+      },
+      {
+        "full_name": "tiann/iDroid",
+        "url": "https://github.com/tiann/iDroid",
+        "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+        "language": "C++",
+        "stars": 25750,
+        "forks": 2774,
+        "period_stars": 25750,
+        "period": "monthly",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-09T12:52:57Z",
+        "rank": 9,
+        "summary": {
+          "one_liner": "原生运行未修改iOS及苹果生态系统的Android应用，无需Root或模拟。",
+          "what_it_does": "该应用通过轻量的ikernel替代XNU内核，使得用户可以在安卓手机的arm64架构上直接运行iOS、iPadOS、macOS甚至visionOS。它绕过了传统虚拟机的性能瓶颈，让苹果设备生态在非苹果硬件上原生运行。适合想在安卓手机上体验苹果系统界面的技术爱好者与极客。",
+          "highlights": [
+            "无CPU模拟，直接运行于arm64硬件",
+            "支持iOS 27、macOS 27及visionOS等",
+            "完全开源且从Apple官方直接下载固件",
+            "作为普通APK运行，无需Root或刷写"
+          ],
+          "tags": [
+            "跨平台",
+            "系统移植",
+            "极客工具",
+            "移动端"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-01T07:08:21.788693+00:00"
+        }
+      },
+      {
+        "full_name": "VoltAgent/awesome-design-md",
+        "url": "https://github.com/VoltAgent/awesome-design-md",
+        "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+        "language": "Unknown",
+        "stars": 150474,
+        "forks": 15882,
+        "period_stars": 20557,
+        "period": "monthly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 10,
+        "summary": {
+          "one_liner": "提供知名网站设计系统分析的Markdown文件供AI代理生成一致UI",
+          "what_it_does": "它解决AI生成界面视觉风格不一致的痛点。通过提供基于真实网站设计的DESIGN.md文件，让AI代理能直接读取并生成符合特定品牌视觉语言的UI。适合希望利用AI快速构建高保真界面的开发者和设计师。",
+          "highlights": [
+            "基于真实知名网站的设计分析",
+            "纯Markdown格式，AI易读",
+            "支持自定义设计系统请求"
+          ],
+          "tags": [
+            "UI设计资源",
+            "AI编程辅助",
+            "设计系统"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-28T06:52:04.645639+00:00"
+        }
+      },
+      {
+        "full_name": "fursonek/smooth",
+        "url": "https://github.com/fursonek/smooth",
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "language": "Rust",
+        "stars": 15772,
+        "forks": 1708,
+        "period_stars": 15772,
+        "period": "monthly",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-24T22:29:12Z",
+        "rank": 11,
+        "summary": {
+          "one_liner": "Rust编写的Windows 11原生外壳，整合任务栏、开始菜单与Alt+Tab。",
+          "what_it_does": "Smooth用Rust重写了Windows 11的桌面交互层，用一个浮动的“玻璃岛”栏取代传统的任务栏、开始菜单和窗口切换器。它直接调用Windows合成器渲染，无浏览器引擎且无需后台服务，提供了高度自定义的交互体验和系统监控功能，适合追求极简、高效且不愿使用Electron类框架的Windows深度用户。",
+          "highlights": [
+            "原生Rust编写，无Electron依赖",
+            "高度可自定义的玻璃拟态界面",
+            "整合系统监控与媒体控制",
+            "支持多屏跟随与自动隐藏"
+          ],
+          "tags": [
+            "桌面增强",
+            "Windows系统工具",
+            "UI框架",
+            "Rust应用"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:39:59.799265+00:00"
+        }
+      },
+      {
+        "full_name": "Leonxlnx/cinetic",
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
+        "stars": 17430,
+        "forks": 1130,
+        "period_stars": 15627,
+        "period": "monthly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 12,
+        "summary": {
+          "one_liner": "通过代码驱动AI代理，自动生成品级电影感动态演示视频。",
+          "what_it_does": "Cinetic是一个为AI编程代理设计的“电影制作”技能包。用户只需给代理提供简短的脚本需求，它就能自动编写代码来生成动画、匹配音乐节奏并导出视频，同时交付可修改的源代码。它解决了非专业人士制作高质量产品宣传片或解释性动画的门槛问题，让动态设计像写代码一样可被迭代。",
+          "highlights": [
+            "代码即视频，交付可修改源码",
+            "支持AI代理自动剪辑与配乐",
+            "基于Remotion技术的Web动画",
+            "适合产品发布与功能演示"
+          ],
+          "tags": [
+            "动态设计",
+            "视频生成",
+            "AI工作流",
+            "前端动画"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:39:59.799265+00:00"
+        }
+      },
+      {
+        "full_name": "cursor/plugins",
+        "url": "https://github.com/cursor/plugins",
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "stars": 34560,
+        "forks": 3680,
+        "period_stars": 13642,
+        "period": "monthly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 13,
+        "summary": {
+          "one_liner": "Cursor 官方插件规范与各类开发者工具插件的开源仓库。",
+          "what_it_does": "提供 Cursor IDE 的官方插件生态系统，包含代码审查、团队工作流、CLI 设计规范等插件及其开发规范。帮助开发者快速集成热门 SaaS 产品或框架，通过统一的结构规范提升 Cursor 扩展生态的稳定性与互操作性。",
+          "highlights": [
+            "提供官方插件目录结构与 plugin.json 清单规范",
+            "内置团队代码审查、CI 自动化与 CLI 工具设计实战插件",
+            "支持技能映射、持续学习与 Ralph Loop 等 AI 增强功能"
+          ],
+          "tags": [
+            "Cursor IDE",
+            "官方插件",
+            "开发者工具",
+            "AI工作流"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-30T06:44:25.690222+00:00"
+        }
+      },
+      {
+        "full_name": "kalil0321/reverse-api-engineer",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "language": "Python",
+        "stars": 18579,
+        "forks": 1704,
+        "period_stars": 13093,
+        "period": "monthly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 14,
+        "summary": {
+          "one_liner": "将无官方API的网站逆向解析为类型化API客户端",
+          "what_it_does": "用户只需指定目标网站，工具会自动分析其底层网络请求，生成类型安全的API客户端代码并验证可用性。它支持在本地运行，默认隐藏敏感凭证，让开发者无需官方支持即可自动化访问封闭网站的数据。",
+          "highlights": [
+            "自动生成类型安全的API客户端",
+            "兼容Claude Code、Codex等主流代理",
+            "内置凭证隐藏机制保护隐私"
+          ],
+          "tags": [
+            "逆向工程",
+            "网络爬虫",
+            "API自动化"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-31T06:40:54.482633+00:00"
+        }
+      },
+      {
+        "full_name": "jonathanmuller/NoModem",
+        "url": "https://github.com/jonathanmuller/NoModem",
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+        "language": "C",
+        "stars": 12597,
+        "forks": 1734,
+        "period_stars": 12597,
+        "period": "monthly",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-17T08:51:46Z",
+        "rank": 15,
+        "summary": {
+          "one_liner": "基于ESP32芯片实现纯软件定义的LTE通信",
+          "what_it_does": "将廉价微控制器改造为支持4G和5G网络的智能手机，无需物理Modem芯片和SIM卡即可完成真实基站通信。适合物联网开发者在缺乏Wi-Fi环境下实现设备的低功耗移动网络连接。",
+          "highlights": [
+            "零硬件成本实现4G通信",
+            "支持软SIM与真实IP网络",
+            "提供基站扫描与信号监测"
+          ],
+          "tags": [
+            "嵌入式开发",
+            "SDR无线电",
+            "物联网通信"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-27T05:56:37.973443+00:00"
+        }
+      },
+      {
+        "full_name": "mksglu/context-mode",
+        "url": "https://github.com/mksglu/context-mode",
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "stars": 45676,
+        "forks": 3006,
+        "period_stars": 11168,
+        "period": "monthly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 16,
+        "summary": {
+          "one_liner": "本地编码Agent插件，压缩上下文降低Token消耗",
+          "what_it_does": "通过本地沙箱运行工具并索引输出，解决长会话中工具结果挤占AI上下文窗口的问题。支持Claude Code等11款主流编码工具，适合追求极致效率与隐私的开发者。",
+          "highlights": [
+            "本地SQLite存储，零遥测隐私安全",
+            "上下文消耗降低99%",
+            "兼容多家主流AI编码助手"
+          ],
+          "tags": [
+            "AI编码工具",
+            "上下文管理",
+            "效率提升",
+            "本地插件"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-31T06:41:03.800263+00:00"
+        }
+      },
+      {
+        "full_name": "saadkamal/opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+        "language": "JavaScript",
+        "stars": 10338,
+        "forks": 1567,
+        "period_stars": 10338,
+        "period": "monthly",
+        "source": "new_rising",
+        "is_new_rising": true,
+        "created_at": "2026-12-14T22:23:08Z",
+        "rank": 17,
+        "summary": {
+          "one_liner": "跨平台语音/文本桌面 AI 助手，可操控电脑应用。",
+          "what_it_does": "它是 OpenAI Skydive 的开源替代品，让用户通过语音或文字指令控制桌面应用（如点击、滚动、打字）。支持使用 ChatGPT、Gemini 或本地模型（Ollama/Whisper）运行，适合需要无障碍辅助或自动化办公的人群。",
+          "highlights": [
+            "支持 macOS、Windows 和 Linux 全平台",
+            "可连接云端或本地 AI 模型",
+            "具备语音交互和屏幕操作能力"
+          ],
+          "tags": [
+            "桌面自动化",
+            "AI 助手",
+            "跨平台"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:40:05.338834+00:00"
+        }
+      },
+      {
+        "full_name": "0x0funky/agent-sprite-forge",
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+        "language": "Python",
+        "stars": 16830,
+        "forks": 1360,
+        "period_stars": 10223,
+        "period": "monthly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 18,
+        "summary": {
+          "one_liner": "利用 AI 生成 2D 游戏素材、动画及可玩网页游戏的工具",
+          "what_it_does": "通过简单的自然语言交互生成像素角色、精灵表及完整游戏，支持多种视觉风格与角色动画。可直接导出到 Godot、Unity 等引擎，大幅降低独立游戏开发中美术资源的制作门槛，适合独立开发者与游戏创意者。",
+          "highlights": [
+            "支持多种 AI 助手平台",
+            "八种风格的游戏素材生成",
+            "支持导出至主流游戏引擎"
+          ],
+          "tags": [
+            "游戏开发",
+            "AI生成素材",
+            "2D动画"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:39:45.187781+00:00"
+        }
+      },
+      {
+        "full_name": "Thysrael/Horizon",
+        "url": "https://github.com/Thysrael/Horizon",
+        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "language": "Python",
+        "stars": 25344,
+        "forks": 3244,
+        "period_stars": 9857,
+        "period": "monthly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 19,
+        "summary": {
+          "one_liner": "个人AI新闻雷达，自动聚合过滤并生成简报。",
+          "what_it_does": "解决信息过载和新闻分散的痛点。自动爬取、去重并根据设定的用户偏好（Profile）生成带有背景分析和社区讨论的每日双语简报。适合追求高效获取信息的个人知识工作者。",
+          "highlights": [
+            "支持高度自定义的新闻处理规则",
+            "多语言每日简报生成（中英）",
+            "支持邮件、飞书、微信等多端推送"
+          ],
+          "tags": [
+            "信息聚合",
+            "效率工具",
+            "AI应用"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-01T07:08:13.519596+00:00"
+        }
+      },
+      {
+        "full_name": "langbot-app/LangBot",
+        "url": "https://github.com/langbot-app/LangBot",
+        "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "language": "Python",
+        "stars": 28484,
+        "forks": 2666,
+        "period_stars": 9245,
+        "period": "monthly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 20,
+        "summary": {
+          "one_liner": "支持全平台集成的开源多智能体对话工作流与客服机器人框架。",
+          "what_it_does": "它将AI代理接入Discord、Slack、微信、飞书等各类聊天工具，使团队能在沟通界面中直接完成问答、文档搜索及任务自动化。支持视觉化工作流编排，并能对接Dify、n8n、Claude等主流AI平台。适合需要为现有沟通渠道部署定制化AI助手与客服系统的团队。",
+          "highlights": [
+            "支持Discord、微信、Slack等十余种平台",
+            "内置视觉化工作流与知识库引擎",
+            "无缝对接Dify、n8n等主流AI工具",
+            "可自托管部署或在线使用"
+          ],
+          "tags": [
+            "AI Agent",
+            "客服机器人",
+            "工作流引擎",
+            "全平台支持"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-01T07:08:21.788693+00:00"
+        }
+      },
+      {
+        "full_name": "jesdga95/basalt",
+        "url": "https://github.com/jesdga95/basalt",
+        "description": "Local inference engine optimized for NVIDIA Blackwell",
+        "language": "C++",
+        "stars": 11705,
+        "forks": 2084,
+        "period_stars": 9088,
+        "period": "monthly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 21,
+        "summary": {
+          "one_liner": "专为 NVIDIA Blackwell 显卡优化的本地 LLM 推理引擎。",
+          "what_it_does": "这是一个 C++ 编写的高性能推理服务器，针对最新的 NVIDIA Blackwell 架构（sm_120/121）进行了深度优化。它支持多种主流大模型，允许将超出显存的部分卸载到内存，并提供兼容 OpenAI 和 Anthropic 的 API 接口，适合追求极致本地推理性能的技术团队。",
+          "highlights": [
+            "深度适配 NVIDIA Blackwell GPU",
+            "支持 MoE 模型显存/内存混合加载",
+            "提供 OpenAI/Anthropic 兼容 API"
+          ],
+          "tags": [
+            "LLM 推理",
+            "高性能计算",
+            "NVIDIA"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:40:05.338834+00:00"
+        }
+      },
+      {
+        "full_name": "google-gemini/demolab",
+        "url": "https://github.com/google-gemini/demolab",
+        "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "language": "JavaScript",
+        "stars": 12528,
+        "forks": 768,
+        "period_stars": 8586,
+        "period": "monthly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 22,
+        "summary": {
+          "one_liner": "Gemini官方团队用于构建前沿交互式演示的开源技能提示词库。",
+          "what_it_does": "它提供了一套轻量级的前端设计、深度研究与视觉渲染等Agent技能脚本，可直接用于指导编程助手构建高质量的网站与交互应用。它内置了处理复杂研究和生成高保真UI界面的特定方法论。适合希望学习并复制Google Gemini官方前沿演示构建技巧的开发者。",
+          "highlights": [
+            "包含官方深度研究与前端设计专属技能",
+            "支持并行子智能体编排与验证",
+            "内置4K视差滚动等高阶特效生成工具",
+            "提供多轮评估测试过的提示词脚本"
+          ],
+          "tags": [
+            "Prompt库",
+            "前端开发",
+            "AI工作流",
+            "演示脚本"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-01T07:08:21.788693+00:00"
+        }
+      },
+      {
+        "full_name": "MengTo/Skills",
+        "url": "https://github.com/MengTo/Skills",
+        "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+        "language": "HTML",
+        "stars": 15032,
+        "forks": 1518,
+        "period_stars": 6186,
+        "period": "monthly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 23,
+        "summary": {
+          "one_liner": "开源AI交互技能库，辅助生成复杂网页与3D",
+          "what_it_does": "将设计师的网页交互经验沉淀为Markdown技能文件，解决AI生成前端效果生硬、缺乏细节的问题。支持Codex、Cursor等工具，适合追求高质量UI体验的独立开发者。",
+          "highlights": [
+            "包含3D交互与粒子特效技能",
+            "直接适配主流AI编码工具",
+            "源自真实设计项目的实战技巧"
+          ],
+          "tags": [
+            "前端开发",
+            "AI技能",
+            "交互设计",
+            "3D特效"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-31T06:41:03.800263+00:00"
+        }
+      },
+      {
+        "full_name": "fastrepl/anarlog",
+        "url": "https://github.com/fastrepl/anarlog",
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "stars": 15593,
+        "forks": 1135,
+        "period_stars": 5578,
+        "period": "monthly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 24,
+        "summary": {
+          "one_liner": "基于本地 SQLite 的开源 AI 会议笔记工具。",
+          "what_it_does": "它是 Granola 的开源替代方案，主打隐私和本地优先。通过监听设备音频进行转录和笔记生成，但不向会议发送机器人，数据存储在本地 SQLite 数据库中。支持自定义 API 密钥，适合对隐私安全有极高要求的个人和企业用户。",
+          "highlights": [
+            "数据本地存储，不上传云端",
+            "无机器人参会，保护会议隐私",
+            "原生 Rust 编写，性能高效"
+          ],
+          "tags": [
+            "会议记录",
+            "隐私工具",
+            "本地优先"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-02T06:40:05.338834+00:00"
+        }
+      },
+      {
+        "full_name": "openai/plugins",
+        "url": "https://github.com/openai/plugins",
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "stars": 13845,
+        "forks": 1598,
+        "period_stars": 5453,
+        "period": "monthly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 25,
+        "summary": {
+          "one_liner": "OpenAI Codex 官方插件示例库与多领域技能集成集。",
+          "what_it_does": "展示如何构建 OpenAI Codex 扩展插件，提供从 Figma 设计对接、SwiftUI 开发到部署流程的现成示例与配套文件。适合希望丰富 Codex 智能体能力、打通外部工具链或参考标准插件架构的前端与全栈开发者。",
+          "highlights": [
+            "包含 Figma、Notion、iOS/macOS/Web 等常用工具的插件实现",
+            "支持 MCP 服务集成与智能体市场配置规范",
+            "提供 Expo 升级、UI 构建与数据库工作流等高级示例"
+          ],
+          "tags": [
+            "OpenAI Codex",
+            "插件开发",
+            "MCP协议",
+            "AI智能体"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2026-12-30T06:44:25.690222+00:00"
+        }
+      },
+      {
+        "full_name": "google-gemini/gemini-skills",
+        "url": "https://github.com/google-gemini/gemini-skills",
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "language": "Python",
+        "stars": 9002,
+        "forks": 868,
+        "period_stars": 3993,
+        "period": "monthly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 26,
+        "summary": {
+          "one_liner": "官方Gemini API技能库，补齐模型知识盲区，提升代码生成准确率",
+          "what_it_does": "解决大模型因训练截止导致无法知晓最新API变更和最佳实践的痛点。提供轻量级上下文技能，帮助智能体正确调用Gemini API，支持文本、图像、音乐等多种生成任务。适合需要构建Gemini应用并希望提高代码生成成功率的开发者。",
+          "highlights": [
+            "官方出品，紧跟API最新变化",
+            "显著提升代码生成正确率（最高达96%）",
+            "覆盖多模态生成与决策任务"
+          ],
+          "tags": [
+            "API开发",
+            "智能体增强",
+            "Google生态"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-01T07:08:28.956800+00:00"
+        }
+      },
+      {
+        "full_name": "artemnovitckii/claude-animation-skills",
+        "url": "https://github.com/artemnovitckii/claude-animation-skills",
+        "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
+        "language": "HTML",
+        "stars": 5095,
+        "forks": 785,
+        "period_stars": 3323,
+        "period": "monthly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 27,
+        "summary": {
+          "one_liner": "通过Claude Code一键生成多种复古与流行风格的竖屏动画视频",
+          "what_it_does": "解决短视频创作需要拍摄和复杂剪辑的难题。用户只需输入文字指令和风格名称（如PS2、模拟人生、Minecraft），即可在本地自动渲染出垂直格式的动画短片。适合内容创作者快速制作社交媒体 reels 和演示动画，无需专业软件。",
+          "highlights": [
+            "16种独特视觉风格（如PS2、低多边形）",
+            "纯文字驱动，无需素材和剪辑",
+            "本地渲染，生成垂直短视频"
+          ],
+          "tags": [
+            "视频生成",
+            "创意工具",
+            "Claude Code"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-01T07:08:28.956800+00:00"
+        }
+      },
+      {
+        "full_name": "wondelai/skills",
+        "url": "https://github.com/wondelai/skills",
+        "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+        "language": "Shell",
+        "stars": 5134,
+        "forks": 455,
+        "period_stars": 2209,
+        "period": "monthly",
+        "source": "trending",
+        "is_new_rising": false,
+        "rank": 28,
+        "summary": {
+          "one_liner": "将商业与编程经典书籍方法论转化为AI智能体可执行的操作技能",
+          "what_it_does": "解决AI助手缺乏专业领域方法论指导的问题。基于《精益创业》等畅销书封装了67个专业技能，包含14个分阶段引导项目，帮助自动优化业务、营销、UX设计和代码架构。适合希望利用AI进行系统化业务改进或代码重构的团队和个人。",
+          "highlights": [
+            "源自畅销书的专业方法论框架",
+            "支持多步骤引导式项目执行",
+            "兼容Claude、ChatGPT等主流AI代理"
+          ],
+          "tags": [
+            "业务方法论",
+            "代码架构",
+            "AI代理插件"
+          ],
+          "provider": "Agnes-AI",
+          "model": "agnes-3.0-flash",
+          "ai_generated": true,
+          "updated_at": "2027-01-01T07:08:28.956800+00:00"
+        }
+      }
+    ]
+  }
+}
